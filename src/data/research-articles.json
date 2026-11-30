@@ -5,7 +5,7 @@
     "status": "published",
     "publishedAt": "2026-10-24T08:29:28.843Z",
     "updatedAt": "2026-10-24T08:59:21.741Z",
-    "lastSourceCheck": "2026-11-29T02:03:13.926Z",
+    "lastSourceCheck": "2026-11-30T02:43:16.802Z",
     "title": "허리 통증, 전 세계 진료지침은 어떤 치료를 권고할까요?",
     "summary": "허리가 아플 때 쉬어야 할까요, 움직여야 할까요? 15개국의 진료지침 22개를 비교한 연구에서 운동·침·도수치료의 권고와 차이를 살펴봅니다.",
     "question": "허리 통증이 생겼을 때 전 세계 의료 지침들은 어떤 치료를 권고하고 있으며, 지침마다 차이가 있나요?",
@@ -215,7 +215,7 @@
     "status": "published",
     "publishedAt": "2026-10-24T08:54:20.207Z",
     "updatedAt": "2026-10-24T09:03:20.640Z",
-    "lastSourceCheck": "2026-11-29T02:03:14.225Z",
+    "lastSourceCheck": "2026-11-30T02:43:16.894Z",
     "title": "매달 반복되는 생리통, 침·지압과 약용식물 연구는 무엇을 보여줄까요?",
     "summary": "2019년 문헌고찰은 생리통 치료 연구 17편을 살펴봤습니다. 침·지압과 약용식물의 가능성, 진료를 선택할 때 확인할 점을 정리합니다.",
     "question": "진통제 외에 침·지압이나 약용식물도 생리통 치료의 선택지가 될까요?",
@@ -318,7 +318,7 @@
     "status": "published",
     "publishedAt": "2026-10-24T09:00:43.027Z",
     "updatedAt": "2026-11-08T03:16:25.157Z",
-    "lastSourceCheck": "2026-11-29T02:03:16.294Z",
+    "lastSourceCheck": "2026-11-30T02:43:18.498Z",
     "title": "얼굴 처짐에 초음파 리프팅(MFU)을 1회 받으면 얼마나 좋아지고, 어떤 이상반응이 있을까요?",
     "summary": "16개 연구를 종합하니 1회 시술 90일 뒤 전문가 평가로 92%에서 탄력 개선이 있었지만 대부분 약간~중간 정도였고, 처짐이 심하거나 BMI가 30을 넘으면 효과가 줄었습니다.",
     "question": "초음파 리프팅(MFU)을 한 번 받으면 얼굴 피부 처짐이 실제로 얼마나 개선되고, 어떤 불편이나 이상반응이 생길 수 있나요?",
@@ -457,7 +457,7 @@
     "status": "published",
     "publishedAt": "2026-10-26T09:00:00+09:00",
     "updatedAt": "2026-11-08T03:16:25.166Z",
-    "lastSourceCheck": "2026-11-29T02:03:16.657Z",
+    "lastSourceCheck": "2026-11-30T02:43:18.660Z",
     "title": "만성 목 통증, 수기치료와 목 운동 중 무엇이 더 빨리 도움이 될까요?",
     "summary": "만성 목 통증 성인 69명을 3군으로 나눠 12주간 비교했습니다. 수기치료와 운동 모두 가짜 치료보다 나았고, 두 치료의 4·12주 차이는 없었으며 속도에서만 차이가 있었습니다.",
     "question": "오래된 목 통증에는 수기(도수)치료와 목 운동 중 어느 쪽이 더 효과적이고, 효과는 언제 나타날까요?",
@@ -592,7 +592,7 @@
     "status": "published",
     "publishedAt": "2026-10-28T09:00:00+09:00",
     "updatedAt": "2026-10-28T09:00:00+09:00",
-    "lastSourceCheck": "2026-11-29T02:03:16.948Z",
+    "lastSourceCheck": "2026-11-30T02:43:18.754Z",
     "title": "초음파 리프팅(MFU-V)은 처짐과 탄력 개선에 도움이 될까? 42개 연구 종합 분석",
     "summary": "42개 연구를 종합하니 시술 후 전반적 개선은 의료진 평가 89%, 환자 평가 84%였습니다. 다만 대조군 없는 연구가 많고 통증은 중등도였으며, 중립 응답 여부에 따라 만족도가 달라졌습니다.",
     "question": "미세집속초음파(MFU-V) 리프팅을 받으면 실제로 얼마나 좋아지고, 통증이나 이상반응은 어떤가요?",
@@ -1818,7 +1818,7 @@
     "status": "published",
     "publishedAt": "2026-11-13T09:00:00+09:00",
     "updatedAt": "2026-11-13T09:00:00+09:00",
-    "lastSourceCheck": "2026-11-28T03:18:06.737Z",
+    "lastSourceCheck": "2026-11-30T02:43:11.298Z",
     "title": "위가 더부룩하고 명치가 아픈 기능성 소화불량, 침과 뜸 중 무엇이 더 맞을까요?",
     "summary": "기능성 소화불량 청년 144명에서 침과 뜸 모두 4주 뒤 증상 점수가 내려갔고 전체 점수 차이는 없었습니다. 명치 통증·불안은 침, 식후 더부룩함은 뜸이 앞섰지만 부차적 분석입니다.",
     "question": "기능성 소화불량에서 침과 뜸은 4주 치료 후 증상 개선에 차이가 있고, 증상별로 더 맞는 치료가 따로 있을까요?",
@@ -2007,7 +2007,7 @@
     "status": "published",
     "publishedAt": "2026-11-16T09:00:00+09:00",
     "updatedAt": "2026-11-16T09:00:00+09:00",
-    "lastSourceCheck": "2026-11-28T03:18:08.511Z",
+    "lastSourceCheck": "2026-11-30T02:43:11.405Z",
     "title": "만성 목통증에 운동만 할 때와 도수치료를 더하면 6개월까지 차이가 있을까?",
     "summary": "목 위쪽 관절 움직임이 제한된 만성 목통증 58명을 비교한 무작위 연구입니다. 4주간 운동에 도수치료를 더한 군이 6개월까지 통증·기능 지표에서 더 좋았지만, 치료자 1명이 시행한 소규모 연구입니다.",
     "question": "목 위쪽 관절이 뻣뻣한 만성 목통증이라면 운동만 하는 것보다 도수치료를 함께 받는 것이 더 도움이 될까요?",
@@ -2238,7 +2238,7 @@
     "status": "published",
     "publishedAt": "2026-11-18T09:00:00+09:00",
     "updatedAt": "2026-11-20T02:47:14.536Z",
-    "lastSourceCheck": "2026-11-28T03:18:08.725Z",
+    "lastSourceCheck": "2026-11-30T02:43:13.021Z",
     "title": "고주파 미세침 후 바르는 엑소좀과 PRP, 광노화 피부에서 어떻게 달랐나요?",
     "summary": "광노화 피부 15명에게 고주파 미세침을 시행한 뒤 얼굴 반쪽씩 엑소좀과 PRP를 적용했습니다. 6개월까지 양쪽의 변화가 관찰됐으며, 임상 점수의 통계 비교는 시행하지 않았습니다.",
     "question": "고주파 미세침 치료 후 엑소좀과 PRP를 각각 바른 얼굴 피부는 어떻게 달라졌나요?",
@@ -2512,7 +2512,7 @@
     "status": "published",
     "publishedAt": "2026-11-20T09:00:00+09:00",
     "updatedAt": "2026-11-20T02:47:14.536Z",
-    "lastSourceCheck": "2026-11-28T03:18:10.741Z",
+    "lastSourceCheck": "2026-11-30T02:43:13.199Z",
     "title": "체중과 허리둘레만으로 심혈관 위험을 알 수 있을까요?",
     "summary": "중국의 심혈관 고위험 성인 25,231명 자료를 분석한 연구입니다. 체질량지수와 허리둘레를 따로 볼 때보다 나이·혈압·혈당·콜레스테롤 등 여러 정보를 함께 사용했을 때 위험을 더 잘 구분했습니다.",
     "question": "체중과 허리둘레만으로 심혈관 위험을 판단해도 될까요?",
@@ -2629,7 +2629,7 @@
     "status": "published",
     "publishedAt": "2026-11-23T09:00:00+09:00",
     "updatedAt": "2026-11-23T09:00:00+09:00",
-    "lastSourceCheck": "2026-11-28T03:18:11.839Z",
+    "lastSourceCheck": "2026-11-30T02:43:15.043Z",
     "title": "일광 검버섯(태양흑자) 색소 레이저 선택: 41개 임상시험 고찰에서 비교한 점",
     "summary": "41개 임상시험(3234명)을 모은 고찰입니다. 저자들은 레이저가 더 효과적으로 보인다고 정리했습니다. 비교할 점은 호전율, 색소 침착(PIH), 통증, 회복입니다. 연구 간 차이가 커 우열은 잠정적입니다.",
     "question": "햇빛 때문에 생긴 검버섯(태양흑자)에 색소 레이저를 고를 때는 어떤 점을 비교해야 하나요?",
@@ -2751,7 +2751,7 @@
     "status": "published",
     "publishedAt": "2026-11-25T09:00:00+09:00",
     "updatedAt": "2026-11-25T09:00:00+09:00",
-    "lastSourceCheck": "2026-11-28T03:18:11.010Z",
+    "lastSourceCheck": "2026-11-30T02:43:14.807Z",
     "title": "식후 더부룩함(식후불편증후군)에 침 치료가 도움이 되나요? 가짜 침과 비교한 4주 무작위 시험",
     "summary": "식후불편증후군 환자 51명을 분석한 4주 시험에서 침 그룹의 76.9%가 호전을 보고해 가짜 침 그룹 28%보다 높았습니다. 소규모·단일 병원 연구이며 4주 시점까지만 평가했습니다.",
     "question": "식후 더부룩함과 조기 포만감이 있는 기능성 소화불량(식후불편증후군)에서 침 치료가 가짜 침보다 증상을 더 줄이나요?",
@@ -2871,7 +2871,7 @@
     "status": "published",
     "publishedAt": "2026-11-27T09:00:00+09:00",
     "updatedAt": "2026-11-20T02:47:14.536Z",
-    "lastSourceCheck": "2026-11-28T03:18:08.946Z",
+    "lastSourceCheck": "2026-11-30T02:43:13.111Z",
     "title": "만성 허리통증에 수기치료만 받는 것과 통증교육을 함께 받는 것, 무엇이 달랐나요?",
     "summary": "만성 비특이적 요통 성인 60명을 비교했습니다. 수기치료에 통증교육과 동기강화 면담을 더한 군에서 통증·기능 개선 폭이 더 컸고, 6개월에도 차이가 이어졌습니다.",
     "question": "만성 허리통증에 수기치료와 통증교육을 함께 받으면 어떤 점이 달라지나요?",
@@ -3136,7 +3136,7 @@
     "status": "published",
     "publishedAt": "2026-12-02T09:00:00+09:00",
     "updatedAt": "2026-11-20T02:47:14.536Z",
-    "lastSourceCheck": "2026-11-28T03:18:11.584Z",
+    "lastSourceCheck": "2026-11-30T02:43:14.954Z",
     "title": "여드름 흉터 치료 후 어떤 변화를 기대할 수 있나요? 68개 임상시험 비교",
     "summary": "여드름 흉터 환자 4,480명이 포함된 무작위 시험 68편을 비교했습니다. 흉터 점수와 만족도에 따라 유리한 병행 치료가 달랐고, 통증·색소침착에서는 치료 간 뚜렷한 차이가 없었습니다.",
     "question": "여드름 흉터 치료 후 흉터 점수와 만족도는 어떻게 달라졌나요?",
@@ -3403,7 +3403,7 @@
     "status": "published",
     "publishedAt": "2026-12-07T09:00:00+09:00",
     "updatedAt": "2026-12-07T09:00:00+09:00",
-    "lastSourceCheck": "2026-11-28T03:18:06.546Z",
+    "lastSourceCheck": "2026-11-30T02:43:11.204Z",
     "title": "어깨 이두근 힘줄 주사, 초음파를 보며 놓으면 무엇이 달라지나요?",
     "summary": "어깨 이두근 장두건 주사를 다룬 문헌 검토에서 주사 연구 7편 중 6편이 초음파·투시영상 유도 주사가 유도 없는 주사보다 정확도와 통증 완화가 컸다고 보고했습니다. 주사 자체의 효과 비교는 없었습니다.",
     "question": "어깨 앞쪽 이두근 힘줄 주변에 주사를 맞을 때, 초음파를 보면서 놓으면 안 보고 놓는 것과 어떤 점이 다른가요?",
@@ -3521,7 +3521,7 @@
     "status": "published",
     "publishedAt": "2026-12-09T09:00:00+09:00",
     "updatedAt": "2026-12-09T09:00:00+09:00",
-    "lastSourceCheck": "2026-11-29T02:03:13.613Z",
+    "lastSourceCheck": "2026-11-30T02:43:16.708Z",
     "title": "과체중 다낭성난소증후군 여성이 생활습관 관리에 허브 정제를 더하면 체중이 더 줄었나요?",
     "summary": "호주 과체중 다낭성난소증후군 여성 122명을 3개월 비교한 연구입니다. 생활습관 관리에 허브 정제를 더한 군의 체중이 약 3kg 더 낮았지만, 한국 한약이 아니고 위약 대조도 없었습니다.",
     "question": "체중 감량에서 한약 연구는 무엇을 확인했나요? 이 논문은 과체중 다낭성난소증후군 여성에게 허브 정제를 생활습관 관리에 더했을 때 체중이 어떻게 달랐는지 보고했습니다.",
@@ -3756,6 +3756,134 @@
       "model": "claude-opus-5-5",
       "writerModel": "claude-sonnet-5-5",
       "checkedAt": "2026-11-27T03:49:36.897Z",
+      "checks": {
+        "numbers": true,
+        "methods": true,
+        "causality": true,
+        "clinicalRelevance": true,
+        "figures": true,
+        "noPatientIdentifyingImages": true,
+        "noInventedCredentials": true,
+        "topicAlignment": true
+      }
+    }
+  },
+  {
+    "editorialQuestion": {
+      "id": "digestive-3",
+      "question": "음식과 생활 습관은 기능성 소화불량에 어떤 영향을 주나요?"
+    },
+    "slug": "pmid-35631198",
+    "category": "digestive",
+    "status": "published",
+    "publishedAt": "2026-12-14T09:00:00+09:00",
+    "updatedAt": "2026-12-14T09:00:00+09:00",
+    "lastSourceCheck": "2026-11-30T02:48:07.594Z",
+    "title": "기능성 소화불량에 글루텐 제한식과 저FODMAP 식사가 도움이 될까요?",
+    "summary": "기능성 소화불량 환자에서 글루텐 제한식과 저FODMAP 식사를 검토한 체계적 문헌고찰입니다. 일관된 효과는 없었고, 소량씩 자주 먹고 기름진 음식을 줄이는 조언이 제시됐습니다.",
+    "question": "기능성 소화불량이 있을 때 특정 음식을 빼는 식사(글루텐 제한식, 저FODMAP 식사)는 실제로 증상 개선에 도움이 되나요?",
+    "answer": "특정 음식을 빼는 식사가 모든 기능성 소화불량 환자에게 도움이 된다는 일관된 근거는 없었습니다. 8개 연구를 검토했을 때 저FODMAP 식사는 한 연구에서 일반 식사 조언보다 증상이 더 줄었지만 다른 무작위 연구에서는 두 군의 차이가 없었고, 글루텐 제한은 일부 환자에서만 반응이 있었습니다. 저자들은 소량씩 자주 먹고 기름진 음식을 피하는 정도는 합리적이라고 봤습니다.",
+    "population": "Rome II~IV 기준으로 진단된 성인 기능성 소화불량 환자를 다룬 관찰·중재 연구 8편이 포함됐습니다. 무작위 시험 4편, 환자-대조군 2편, 전후 비교 1편, 단면연구 1편이며, 환자군 규모는 대체로 11~105명이었습니다. 이란 성인 2,987명을 조사한 단면연구도 있었습니다. 소아 연구와 영어 외 논문은 제외됐습니다.",
+    "methods": "PRISMA 지침에 따른 체계적 문헌고찰로, PubMed·EMBASE·Cochrane Library를 2022년 3월 1일까지 검색했습니다. 두 명의 연구자가 제목과 초록을 선별하고 전문을 검토했으며, 의견이 다르면 토론으로 합의했습니다. 연구의 질은 NHLBI 도구와 뉴캐슬-오타와 척도로 평가했고, 결과는 연구별로 따로 서술됐습니다.",
+    "results": "저FODMAP 식사: 기능성 소화불량 환자 59명(81%가 과민성장증후군 동반)을 저FODMAP 조언군 40명과 일반 식사 조언군 19명으로 비교했을 때, 저FODMAP군에서 명치 증상 점수와 전체 증상 점수가 더 많이 줄었고(p=0.026) 반응자 비율도 높았습니다(p=0.012). 반면 환자 105명을 저FODMAP군 54명과 전통적 식사 조언군 51명으로 나눈 단일맹검 시험에서는 4주 뒤 두 군 모두 증상 점수가 기저치보다 줄었지만 군 간 차이는 없었습니다. 식후 불편감 증후군이나 복부팽만이 있는 환자에서 저FODMAP 반응률이 더 높았습니다(p=0.04).\n\n글루텐 제한식: 위산억제제, 아미트립틸린, 돔페리돈 등에도 증상이 남은 난치성 환자 77명에게 6주간 시도하자 65%는 반응하지 않았습니다. 반응자에게 글루텐을 다시 먹여 확인했을 때 증상이 재발한 환자는 전체의 6.4%였습니다. 기능성 소화불량 22명을 포함한 140명 연구에서는 글루텐 재노출 1주 뒤 기능성 소화불량 환자 4명(18%)만 증상이 악화됐고, 위약 효과나 밀의 다른 성분 가능성이 논의됐습니다. 11명 소규모 교차시험에서는 9명이 4주간 식사를 따랐고 4명이 30% 넘게 호전됐지만, 밀 관련 소화불량으로 진단된 환자는 없었습니다.\n\n연관성 연구: 환자 101명은 무증상 대조군 31명보다 밀 섭취 빈도와 양 점수가 높았습니다. 다만 이는 상관관계이며 글루텐 제한의 효과를 시험한 연구가 아닙니다.",
+    "meaning": "저FODMAP 식사는 일부 환자에게 시도해볼 수 있지만, 일반적인 식사 조언보다 더 낫다고 단정할 수 없습니다. 글루텐 제한식도 기능성 소화불량 환자에게 검증된 식사법이 아니며, 재노출 검사로 확인된 환자는 소수였습니다. 불필요하게 오래 제한하면 비타민 D, B12, 철, 아연, 마그네슘 부족이 생길 수 있고 특정 음식에 대한 불안이 증상을 키울 수도 있다고 저자들은 지적했습니다. 저자들은 개인이 실제로 견디는 정도에 맞춰 조언하고, 소량씩 자주 먹고 기름진 음식을 피하라고 권했습니다. 이 논문은 식사만 다뤘으며 수면·운동 같은 다른 생활 습관의 효과는 평가하지 않았습니다.",
+    "limitations": "각 연구의 환자 수가 적고 연구 설계가 서로 달라 결과를 직접 비교하기 어렵습니다. 여러 치료가 동시에 진행된 연구가 있었고, 글루텐 제한식은 FODMAP도 함께 줄여 효과의 원인을 가르기 어렵습니다. 과민성장증후군 동반 환자가 많았고 영어 논문만 포함됐습니다.",
+    "consultation": "식사 후 더부룩함이나 명치 통증 때문에 먹는 음식을 스스로 줄이고 계신다면, 무엇을 얼마나 오래 뺐는지 먼저 정리해 오세요. 일산한의원에서는 기능성 소화불량 진료 차원에서 증상 양상, 식사 습관, 복용 약을 확인합니다. 이전 위내시경이나 헬리코박터 검사 결과, 복용 중인 약, 일주일 정도의 식사·증상 기록을 준비하시면 좋고, 카카오톡으로 상담을 시작할 수 있습니다.",
+    "tags": [
+      "기능성 소화불량",
+      "저FODMAP",
+      "글루텐 제한식",
+      "제외식이",
+      "식사 습관",
+      "체계적 문헌고찰"
+    ],
+    "evidence": [
+      {
+        "claim": "기능성 소화불량 59명 중 저FODMAP 조언군 40명이 일반 식사 조언군 19명보다 명치 및 전체 증상 점수가 더 크게 줄었다(p=0.026).",
+        "quote": "Additionally, Staudacher et al. evaluated the link between low FODMAP diet and FD symptom relief [ 24 ]. The study included a total of 59 patients diagnosed with FD, however, a vast majority (81%) were also diagnosed with irritable bowel syndrome. Patients were divided into two groups: one group that received low FODMAP advice ( n = 40) and one group that received standard dietary advice ( n = 19). Epigastric and overall gastrointestinal symptoms were evaluated using Structured Assessment of Gastrointestinal Symptom Scale (SAGIS). Although adherence to the specific diets did not differ between groups, here was a significant reduction in both epigastric score and total symptom score in the low FODMAP group compared with the standard diet group ( p = 0.026), resulting in a high proportion of responders in the low FODMAP diet group ( p = 0.012) [ 24 ]."
+      },
+      {
+        "claim": "환자 105명 무작위 시험에서 4주 뒤 저FODMAP군과 전통적 식사 조언군 모두 증상이 호전됐고 군 간 반응 차이는 없었다.",
+        "quote": "Additionally, in a prospective, single-blind trial, 105 patients diagnosed with FD by Rome IV criteria were randomized into two groups low FODMAP diet ( n = 54) and traditional diet advice groups ( n = 51), for four weeks [ 26 ]. In a second phase, for the next eight weeks, the LFD group were re-exposed to FODMAPs. Short-Form Nepean Dyspepsia Index (SF-NDI) was used for the assessment of symptom severity and quality of life. After four weeks of diet, both groups showed significant reduction in SF-NDI symptom scores compared with baseline, without differences of response between groups. Interestingly, patients with post-prandial distress syndrome or bloating had a higher response rate to low FODMAP diet ( p = 0.04). Both interventions improved SF-NDI quality of life scores and multivariate analysis revealed that bloating and male gender were factors predicting response to LFD [ 26 ]."
+      },
+      {
+        "claim": "난치성 기능성 소화불량 77명 중 65%는 6주 글루텐 제한식에 반응하지 않았고, 글루텐 재노출에서 증상이 재발한 환자는 전체의 6.4%였다.",
+        "quote": "Shahbazkhani et al. investigated a group of 77 patients with refractory FD (RFD) [ 35 ]. These patients had persistent symptoms after Helicobacter pylori eradication, eight weeks of PPIs, four weeks of amitriptyline and domperidone. The aim of the study was to identify patients with wheat induced dyspepsia. After a six-week trial of GFD, responders entered in a gluten challenge phase with crossover, which was placebo-controlled. In total, 65% of patients with RFD did not respond to a GFD. This study showed that in a highly selected group of patients with RFD, there is a chance that one in three patients would respond to a GFD [ 35 ]. Nevertheless, among responders to the GFD, 18.5% of patients (representing 6.4% from all RFD patients) were finally classified as NCGS based on symptoms recurrence (post-prandial fullness and epigastric pain/burning) during rechallenge with gluten. These patients would be candidates for a prolonged GFD, given the clear link between symptoms and gluten ingestion [ 35 ]."
+      },
+      {
+        "claim": "기능성 소화불량 22명 중 글루텐 재노출 1주 뒤 증상이 악화된 환자는 4명(18%)이었고, 위약 효과와 다른 밀 성분의 역할이 논의됐다.",
+        "quote": "Another study enrolled 140 patients with FGIDs, including 22 patients with FD [ 36 ]. Furthermore, 75% of all patients (including FD patients) responded to the GFD, with improvement of general well-being [ 36 ]. However, after one week of gluten challenge, only four patients (18%) with FD reported symptom exacerbation and were diagnosed with NCGS. The authors discussed the role of placebo effect, but also the role of other wheat and foods components (like ATI, additives or FODMAPs) in symptoms’ generation [ 36 ]."
+      },
+      {
+        "claim": "글루텐 제한식은 기능성 소화불량 환자에게 검증되지 않았고, 장기 시행 시 비타민 D, B12, 철, 아연, 마그네슘 결핍과 음식에 대한 불안이 생길 수 있다.",
+        "quote": "If wheat sensitivity is proven, physicians could recommend the diet. Unfortunately, a lot of patients with FD follow these restrictive and expensive diets for years, based on personal experience or anecdotal information, in the absence of a clear proof that they have wheat sensitivity. GFD is not validated for use in FD patients. Patients should be warned that prolonged GFD can lead to several nutritional deficiencies, such as vitamin D, B12, iron, zinc, or magnesium [ 38 ]. In addition, restrictive diets would also increase hypervigilance and anxiety toward that food, contributing to symptoms anticipation [ 7 ]."
+      },
+      {
+        "claim": "식사 섭취와 증상의 일관된 연관성은 16개 연구 체계적 고찰에서 확인되지 않았고, 식습관이 증상을 유발한다고 확정할 자료는 부족하다.",
+        "quote": "Although many studies have shown that food represents an important trigger in the symptomatology of patients with FD [ 44 , 45 , 46 , 47 ], the question whether alterations in temperature, content, or timing of meals in FD contributes to this triggering effect still persists. A few studies reported intake of a lower number of meals in FD patients compared to controls, in some cases with a tendency for more snacks between meals [ 12 , 48 , 49 ]. Reduced fat intake has been reported in FD, as well as a reduced carbohydrate intake in a mixed FD/IBS population [ 12 , 40 ]. Nevertheless, a recent systematic review of 16 studies failed to show a consistent link between symptoms and dietary intake [ 50 ]. Thus, there is not enough data to confirm that dietary habits induce symptoms in FD patients, but patients are likely to have adapted their food intake patterns in an attempt to decrease symptom occurrence and severity. According to the consensus of European Society for Neuro-gastroenterology and Motility (ESNM), dietary adjustment improves symptoms in FD, although this statement is not endorsed [ 5 ]."
+      },
+      {
+        "claim": "제외식이는 일관되게 유용하지 않았으며, 개인의 내약성에 맞춘 조언과 소량씩 자주 먹고 고지방식을 피하는 권고가 합리적이라고 결론 내렸다.",
+        "quote": "Functional dyspepsia is a prevalent disorder of the gut brain interaction, which might be sensitive to diet advise. However, diverse attempts have been carried out in order to establish useful dietary recommendations for FD patients without gaining consistent results. Exclusion diets have not proved to be uniformly useful, as emphasized by our review. Practitioners should elaborate individual recommendations, according to real or perceived intolerances and to their preferences and believes. Dietary recommendations should not be dogmatic and should be based on individual tolerance. It is reasonable to advise frequent small- size meals and avoid high-fat food."
+      }
+    ],
+    "figures": [],
+    "faq": [
+      {
+        "question": "기능성 소화불량이면 글루텐이나 밀가루를 끊는 게 좋은가요?",
+        "answer": "이 검토에서는 모든 환자에게 권할 근거가 없었습니다. 난치성 환자 77명 중 65%는 6주 글루텐 제한식에 반응하지 않았고, 글루텐 재노출로 확인된 환자는 전체의 6.4%였습니다. 실제로 밀과 증상의 연관이 의심되면 임의로 장기간 끊기보다 진료에서 확인하는 편이 안전합니다."
+      },
+      {
+        "question": "식사 습관 중 비교적 안전하게 시도할 만한 방법은 무엇인가요?",
+        "answer": "저자들은 소량씩 자주 먹고 기름진 음식을 피하는 것이 합리적이라고 제안했습니다. 다만 이는 통제된 대규모 시험으로 효과가 입증된 처방이 아니라 개인의 내약성에 맞춰 조정하는 조언입니다. 특정 음식을 여러 가지 한꺼번에 끊는 방식은 영양 불균형 위험이 있어 주의가 필요합니다."
+      }
+    ],
+    "publicationFormat": "text-only",
+    "paper": {
+      "doi": "10.3390/nu14102057",
+      "pmcid": "PMC9144481",
+      "pmid": "35631198",
+      "date": "2022-05-14",
+      "types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "title": "Exclusion Diets in Functional Dyspepsia.",
+      "citations": 18,
+      "citationSource": "Crossref",
+      "checkedAt": "2026-11-30T02:43:21.811Z",
+      "editorialQuestion": {
+        "id": "digestive-3",
+        "question": "음식과 생활 습관은 기능성 소화불량에 어떤 영향을 주나요?"
+      },
+      "authors": [
+        "Popa Stefan Lucian",
+        "Dumitrascu Dinu Iuliu",
+        "Pop Cristina",
+        "Surdea-Blaga Teodora",
+        "Ismaiel Abdulrahman",
+        "Chiarioni Giuseppe",
+        "Dumitrascu Dan Lucian",
+        "Brata Vlad Dumitru",
+        "Grad Simona"
+      ],
+      "journal": "Nutrients",
+      "volume": "14",
+      "issue": "10",
+      "pages": "2057",
+      "abstract": "Functional dyspepsia represents one of the most common and prevalent disorders of the brain–gut interaction, with a large number of widespread risk factors being identified. With an intricate pathogenesis and symptomatology, it heavily impacts the quality of life and, due to the limited efficacy of traditional pharmacological agents, patients are likely to seek other medical and non-medical solutions to their problem. Over the last few years, significant research in this domain has emphasized the importance of various psychological therapies and nutritional recommendations. Nevertheless, a correlation has been established between functional dyspepsia and food intolerances, with more and more patients adopting different kinds of exclusion diets, leading to weight loss, restrictive eating behaviour and an imbalanced nutritional state, further negatively impacting their quality of life. Thus, in this systematic review, we aimed at analysing the impact and efficiency of certain exclusion diets undertook by patients, more precisely, the gluten-free diet and the low-FODMAP diet.",
+      "conclusion": "5. Conclusions Functional dyspepsia is a prevalent disorder of the gut brain interaction, which might be sensitive to diet advise. However, diverse attempts have been carried out in order to establish useful dietary recommendations for FD patients without gaining consistent results. Exclusion diets have not proved to be uniformly useful, as emphasized by our review. Practitioners should elaborate individual recommendations, according to real or perceived intolerances and to their preferences and believes. Dietary recommendations should not be dogmatic and should be based on individual tolerance. It is reasonable to advise frequent small- size meals and avoid high-fat food.",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseText": "https://creativecommons.org/licenses/by/4.0/ Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( https://creativecommons.org/licenses/by/4.0/ ).",
+      "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9144481/fullTextXML",
+      "sourceHash": "ede9684a7e219ec4016cd154ff1413578b917abbbc219d8fb0ee0e7d15820fc7",
+      "figureCount": 1
+    },
+    "verification": {
+      "type": "automated",
+      "model": "claude-opus-5-5",
+      "writerModel": "claude-sonnet-5-5",
+      "checkedAt": "2026-11-30T02:48:07.594Z",
       "checks": {
         "numbers": true,
         "methods": true,
