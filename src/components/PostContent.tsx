@@ -43,7 +43,18 @@ export default function PostContent({ markdown, headingAnchors = false }: { mark
           );
         },
         td({ children, style }) {
-          const isPrice = /^\s*\d[\d,.]*(?:만(?:\d+천)?(?:\d+백)?|천(?:\d+백)?|백)?원\s*$/.test(cellText(children));
+          const content = cellText(children);
+          const priceWithNote = /^\s*(\d[\d,.]*(?:만)?원)\s+(※\s+.+?)\s*$/.exec(content);
+          if (priceWithNote) {
+            const [, price, priceNote] = priceWithNote;
+            return (
+              <td style={style} className="prose-price">
+                <strong>{price}</strong>
+                <span className="block text-sm font-medium text-ink">{priceNote}</span>
+              </td>
+            );
+          }
+          const isPrice = /^\s*\d[\d,.]*(?:만(?:\d+천)?(?:\d+백)?|천(?:\d+백)?|백)?원\s*$/.test(content);
           return <td style={style} className={isPrice ? "prose-price" : undefined}>{children}</td>;
         },
         img({ src, alt }) {

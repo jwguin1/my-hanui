@@ -1,18 +1,22 @@
 import PriceTable from "@/components/ui/PriceTable";
 import Image from "next/image";
-import { FLAT_WART_FACE_PRICES, FLAT_WART_PRICE_GROUPS, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, PIGMENTATION_PRICE_GROUPS, PIGMENTATION_PACKAGE_NOTE, PIGMENTATION_COUPON_NOTE, SPOT_PRICE_ROWS, SPOT_PRICE_HEADERS, SPOT_PRICE_NOTE, SPOT_RETOUCH_POLICY, painWon, won } from "@/lib/pricing";
+import { FLAT_WART_FACE_PRICES, FLAT_WART_PRICE_GROUPS, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, PIGMENTATION_PRICE_GROUPS, PIGMENTATION_PACKAGE_NOTE, PIGMENTATION_COUPON_NOTE, SPOT_PRICE_ROWS, SPOT_PRICE_HEADERS, SPOT_PRICE_NOTE, SPOT_RETOUCH_POLICY, flatWartPrice, painWon, won } from "@/lib/pricing";
 
-const areaGuide = "/images/skin/flat-wart-area-guide.webp";
+const posterRevision = "d37a1d65";
+const areaGuide = `/images/skin/flat-wart-area-guide.webp?v=${posterRevision}`;
+const pricePoster = `/images/skin/flat-wart-prices-20261121.png?v=${posterRevision}`;
+const posterWidth = 1055;
+const posterHeight = 1491;
 
-// Viewports in the original 2480 × 3508 illustration. Both views share one download.
+// Both diagram crops use the same poster download.
 function AreaDiagram({ area }: { area: "face" | "body" }) {
-  const [x, y, width, height] = area === "face" ? [1140, 680, 365, 365] : [1033, 684, 1218, 1165];
+  const [x, y, width, height] = area === "face" ? [514, 268, 141, 142] : [454, 265, 540, 464];
   return (
     <div className="relative overflow-hidden rounded-xl" style={{ aspectRatio: `${width} / ${height}` }}>
-      <Image src={areaGuide} width={1600} height={2263} unoptimized
+      <Image src={areaGuide} width={posterWidth} height={posterHeight} unoptimized
         alt={area === "face" ? "이마에서 턱선까지 보라색으로 표시한 얼굴 시술 범위" : "앞면은 목·윗가슴·복부, 뒷면은 등·허리로 나눈 편평사마귀 시술 부위"}
         className="absolute h-auto max-w-none"
-        style={{ width: `${2480 / width * 100}%`, left: `${-x / width * 100}%`, top: `${-y / height * 100}%` }} />
+        style={{ width: `${posterWidth / width * 100}%`, left: `${-x / width * 100}%`, top: `${-y / height * 100}%` }} />
     </div>
   );
 }
@@ -48,10 +52,10 @@ export function SpotRemovalPrices() {
     </div>
     <div className="grid items-start gap-5 sm:grid-cols-2">
       <figure className="mx-auto w-full max-w-sm"><AreaDiagram area="body" />
-        <figcaption><a href={areaGuide} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-base font-semibold text-primary underline underline-offset-4">팔·다리까지 부위별 무제한 가격표 크게 보기</a></figcaption>
+        <figcaption><a href={pricePoster} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-base font-semibold text-primary underline underline-offset-4">팔·다리까지 부위별 무제한 가격표 크게 보기</a></figcaption>
       </figure>
-      <PriceTable caption={torso.title} rows={torso.rows.map(row => ({ ...row, price: painWon(row.price) }))} />
-      {otherGroups.map(group => <PriceTable key={group.title} caption={group.title} rows={group.rows.map(row => ({ ...row, price: painWon(row.price) }))} />)}
+      <PriceTable caption={torso.title} rows={torso.rows.map(row => ({ ...row, price: flatWartPrice(row) }))} />
+      {otherGroups.map(group => <PriceTable key={group.title} caption={group.title} rows={group.rows.map(row => ({ ...row, price: flatWartPrice(row) }))} />)}
     </div>
     <PriceTable caption="편평사마귀 리터치" rows={[{ name: "개별 병변", price: `개당 ${painWon(SPOT_RETOUCH_POLICY.perLesion)}` }, { name: "개수 무제한", price: `1회 ${painWon(SPOT_RETOUCH_POLICY.unlimited)}` }]} />
     <p className="text-base leading-relaxed text-muted">최초 시술 후 6개월 이내, 기존에 시술받은 부위에 적용됩니다. 리터치 비용은 방문 시마다 적용되며, ‘개수 무제한’은 해당 회차의 제거 개수를 의미합니다.</p>

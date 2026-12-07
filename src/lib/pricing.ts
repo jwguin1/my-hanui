@@ -105,6 +105,18 @@ export const LENTIGO_PRICES = [
   { name: "1cm 초과", price: 33000 },
 ] as const;
 
+export const FLAT_WART_UPPER_BODY_PACKAGE = {
+  name: "얼굴 + 상반신 앞뒤 전체",
+  includes: "얼굴·목·윗가슴·복부·등·허리 포함",
+  price: 1100000,
+  priceNote: "※ 팔·겨드랑이 제외",
+  displayInManwon: true,
+} as const;
+
+export function flatWartPrice(row: { price: number; displayInManwon?: boolean }): string {
+  return row.displayInManwon ? skinPrice(row.price) : painWon(row.price);
+}
+
 /** 편평사마귀 부위별 무제한 가격 (한 번의 시술 기준). */
 export const FLAT_WART_PRICE_GROUPS = [
   { title: "목·몸통", rows: [
@@ -114,11 +126,12 @@ export const FLAT_WART_PRICE_GROUPS = [
   ] },
   { title: "부위별 패키지", rows: [
     { name: "얼굴＋목 전체", price: 275000 }, { name: "윗가슴＋복부", price: 440000 },
-    { name: "등＋허리", price: 440000 }, { name: "얼굴＋상반신 전체", includes: "얼굴·목·윗가슴·복부·등·허리 포함 · 팔 제외", price: 880000 },
+    { name: "등＋허리", price: 440000 }, FLAT_WART_UPPER_BODY_PACKAGE,
   ] },
   { title: "팔", rows: [
     { name: "아래팔 한쪽", price: 165000 }, { name: "윗팔 한쪽", price: 165000 },
     { name: "팔 한쪽 전체", price: 275000 }, { name: "양쪽 팔 전체", price: 440000 },
+    { name: "겨드랑이", price: 110000, displayInManwon: true },
   ] },
   { title: "다리", rows: [
     { name: "무릎 아래 한쪽", price: 165000 }, { name: "허벅지 한쪽", price: 165000 },

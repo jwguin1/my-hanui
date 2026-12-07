@@ -14,7 +14,7 @@ import {
 import { getAllPosts } from "@/lib/blog-local";
 import { DISEASE_GUIDES } from "@/lib/disease-guides";
 import { PIGMENTATION_SLUGS, LIFTING_SLUGS, LIFTING_PATH, SHURINK_CARE, HAIR_REMOVAL_SLUGS } from "@/lib/skin-guides";
-import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, LENTIGO_PRICES, TONING_SESSION, FLAT_WART_FACE_SUMMARY, FLAT_WART_PRICE_GROUPS, PIGMENTATION_AREA_PRICES, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, TONING_PRICES, SHURINK_PRICES, VOLNEWMER_PRICES, LIFTING_PACKAGE, HAIR_REMOVAL_PRICES, skinPrice, PAIN_PRICES, HERBAL_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE, HERBAL_INSURANCE_CONDITIONS, HERBAL_INSURANCE_LIMIT, won, painWon } from "@/lib/pricing";
+import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, LENTIGO_PRICES, TONING_SESSION, FLAT_WART_FACE_SUMMARY, FLAT_WART_PRICE_GROUPS, FLAT_WART_UPPER_BODY_PACKAGE, PIGMENTATION_AREA_PRICES, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, TONING_PRICES, SHURINK_PRICES, VOLNEWMER_PRICES, LIFTING_PACKAGE, HAIR_REMOVAL_PRICES, flatWartPrice, skinPrice, PAIN_PRICES, HERBAL_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE, HERBAL_INSURANCE_CONDITIONS, HERBAL_INSURANCE_LIMIT, won, painWon } from "@/lib/pricing";
 import { postPath } from "@/lib/slug";
 import { FOCUS_ORDER, FOCUS_GUIDES, focusPosts } from "@/lib/focus-guides";
 
@@ -190,9 +190,9 @@ ${searchGuideLinks}
 
 ${FLAT_WART_FACE_SUMMARY}
 아래는 부위별 개수 무제한 가격입니다. 모든 금액은 부가세 포함입니다.
-${FLAT_WART_PRICE_GROUPS.map(g => `- ${g.title}: ${g.rows.map(r => `${r.name} ${painWon(r.price)}`).join(" / ")}`).join("\n")}
+${FLAT_WART_PRICE_GROUPS.map(g => `- ${g.title}: ${g.rows.map(r => `${r.name} ${flatWartPrice(r)}`).join(" / ")}`).join("\n")}
 - ${EXTRA_REMOVAL_TARGETS}은 기본 제거비에 추가: ${EXTRA_REMOVAL_SUMMARY}.
-- 얼굴＋상반신 전체: 얼굴·목·윗가슴·복부·등·허리 포함, 팔 제외.
+- ${FLAT_WART_UPPER_BODY_PACKAGE.name}: ${FLAT_WART_UPPER_BODY_PACKAGE.includes}. ${FLAT_WART_UPPER_BODY_PACKAGE.priceNote}.
 - 리터치: 최초 시술 후 6개월 이내 기존 시술 부위, 개당 4,900원 또는 개수 무제한 1회 55,000원. 방문 시마다 적용.
 - 상세 안내: ${BASE}/skin/spot#prices
 

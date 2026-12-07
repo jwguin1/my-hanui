@@ -4,6 +4,8 @@ export type PriceRow = {
   includes?: string;
   /** "3만원", "본인부담금 3만원대" 등 자유 문자열 — 숫자 포맷을 강제하지 않는다 */
   price: string;
+  /** 2열 모드에서 금액 바로 아래에 표시하는 안내 */
+  priceNote?: string;
   /** 3열 모드에서만 사용하는 두 번째 금액 */
   price2?: string;
 };
@@ -105,6 +107,9 @@ export default function PriceTable({
                 </div>
                 <p className="shrink-0 whitespace-nowrap text-right text-[16px] font-semibold text-primary">
                   {row.price}
+                  {row.priceNote ? (
+                    <span className="mt-1 block text-sm font-medium text-ink">{row.priceNote}</span>
+                  ) : null}
                 </p>
               </li>
             ))}
