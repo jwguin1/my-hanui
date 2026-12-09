@@ -1,5 +1,10 @@
 import { OG_CONTENT_TYPE, OG_SIZE, pageOgImage } from "@/lib/og-page-image";
-export const size=OG_SIZE;
-export const contentType=OG_CONTENT_TYPE;
-export const alt="일산한의원 토닝관리 – 제네시스·피코토닝 각 1회 33,000원";
-export default function Image(){return pageOgImage({lead:"피부결과 피부톤을 고르게",accent:"제네시스 · 피코토닝"});}
+import { GENESIS_TONING, TONING_SESSION, painWon } from "@/lib/pricing";
+
+export const size = OG_SIZE;
+export const contentType = OG_CONTENT_TYPE;
+export const alt = `일산한의원 ${GENESIS_TONING.name} ${TONING_SESSION} ${painWon(GENESIS_TONING.price)}`;
+
+export default function Image() {
+  return pageOgImage({ lead: GENESIS_TONING.name, accent: `${TONING_SESSION} · ${painWon(GENESIS_TONING.price)}` });
+}

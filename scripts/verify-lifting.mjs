@@ -64,7 +64,7 @@ const plainHub = main(hub).replace(/<[^>]*>/g, "");
 for (const text of ["99,000원", "264,000원", "88,000원", "12주", "30분", "마취", "LED·진정 마스크팩"]) {
   assert.ok(plainHub.includes(text), `Hub missing ${text}`);
 }
-for (const path of ["/skin/pigmentation", postPath("skin", "피코토닝-가격-제네시스")]) {
+for (const path of ["/skin/pigmentation", postPath("skin", "제네시스-색소레이저-가격")]) {
   const body = main(await page(path));
   assert.ok(body.includes(`href="${LIFTING_PATH}"`), `${path}: migrated price link`);
   assert.ok(!body.includes("99,000") && !body.includes("264,000"), `${path}: stale lifting prices`);
@@ -72,7 +72,7 @@ for (const path of ["/skin/pigmentation", postPath("skin", "피코토닝-가격-
   for (const href of internalLinks(body)) await page(href.startsWith("#") ? `${path}${href}` : href);
 }
 const genesis = main(await page(postPath("skin", "제네시스토닝-효과")));
-assert.ok(decodeURIComponent(genesis).includes("슈링크-피코토닝-제네시스-차이"), "Genesis article must link to treatment comparison");
+assert.ok(decodeURIComponent(genesis).includes("슈링크-제네시스-색소치료-차이"), "Genesis article must link to treatment comparison");
 const archive = main(await page("/skin"));
 for (const path of paths) assert.ok(archive.includes(`href="${path}"`), `${path}: archive link`);
 const home = await page("/");

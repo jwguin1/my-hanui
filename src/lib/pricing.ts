@@ -139,6 +139,16 @@ export const FLAT_WART_PRICE_GROUPS = [
   ] },
 ] as const;
 
+export const SKIN_LASER_AFTERCARE = "비타민팩 + LED";
+
+export const PIGMENTATION_PRICES = {
+  name: "색소·홍조·재생치료",
+  facePackage: "흑자·홍조·주근깨 무제한 제거",
+  single: 88000,
+  packageScope: "얼굴 전체 1회 · 시술 범위 내 개수 제한 없음",
+  selection: "피부 상태와 치료 목표를 진단한 뒤 피코하이·엘리멘트 TL의 파장과 조사 방식을 맞춰 치료합니다.",
+} as const;
+
 type PigmentAreaGroup = {
   name: string;
   image: string;
@@ -150,7 +160,7 @@ type PigmentAreaGroup = {
 
 export const PIGMENTATION_PRICE_GROUPS: PigmentAreaGroup[] = [
   { name: "얼굴·목", image: "face", width: 376, height: 344, alt: "얼굴과 목의 치료 범위", rows: [
-    { name: "얼굴 전체", price: 88000 }, { name: "얼굴 전체＋목", price: 110000 },
+    { name: "얼굴 전체", price: PIGMENTATION_PRICES.single }, { name: "얼굴 전체＋목", price: 110000 },
   ] },
   { name: "겨드랑이·팔", image: "arm", width: 123, height: 548, alt: "겨드랑이, 윗팔, 아래팔 위치를 구분한 그림", rows: [
     { name: "겨드랑이", price: 55000 }, { name: "상완(윗팔)", price: 110000 },
@@ -165,15 +175,12 @@ export const PIGMENTATION_AREA_PRICES = PIGMENTATION_PRICE_GROUPS.flatMap(group 
 export const PIGMENTATION_PACKAGE_NOTE = "색소·착색 치료 5회 패키지: 부위별 1회 가격의 5회 합계에서 10% 할인";
 export const PIGMENTATION_COUPON_NOTE = "얼굴 전체 1회 44,000원 쿠폰 사용 시, 양쪽 1회 가격에서 44,000원을 차감합니다.";
 
-/** 2026-11-12 원장 확인: 맞춤 치료와 단독 토닝관리를 구분한다. */
-export const PIGMENTATION_PRICES = {
-  name: "색소·홍조·재생치료",
-  single: 88000,
-  selection: "피부 상태와 치료 목표를 진단한 뒤 피코하이·엘리멘트 TL의 파장과 조사 방식을 맞춰 치료합니다.",
+export const GENESIS_TONING = {
+  name: "롱펄스 제네시스 토닝",
+  shots: 3000,
+  price: 44000,
 } as const;
-
-export const TONING_SESSION = "1회 2,000샷";
-export const TONING_PRICES = { genesis: 33000, pico: 33000 } as const;
+export const TONING_SESSION = `1회 ${GENESIS_TONING.shots.toLocaleString("ko-KR")}샷`;
 
 /** 2026-10-24 원장 확인. 슈링크 3회 단독 구성은 종료. */
 export const SHURINK_PRICES = { name: "슈링크 유니버스", single: 99000, shots600: 176000 } as const;
@@ -236,7 +243,7 @@ export function allowedSkinAmounts(): number[] {
   for (const row of [...EXTRA_REMOVAL_PRICES, ...LENTIGO_PRICES]) set.add(row.price);
   for (const group of FLAT_WART_PRICE_GROUPS) for (const row of group.rows) set.add(row.price);
   for (const row of PIGMENTATION_AREA_PRICES) { set.add(row.price); set.add(row.price * 5 * 0.9); }
-  for (const amount of [44000, TONING_PRICES.genesis, TONING_PRICES.pico, PIGMENTATION_PRICES.single, SHURINK_PRICES.single, SHURINK_PRICES.shots600, VOLNEWMER_PRICES.single, VOLNEWMER_PRICES.shots600, LIFTING_PACKAGE.shots300, LIFTING_PACKAGE.shots600]) set.add(amount);
+  for (const amount of [GENESIS_TONING.price, PIGMENTATION_PRICES.single, SHURINK_PRICES.single, SHURINK_PRICES.shots600, VOLNEWMER_PRICES.single, VOLNEWMER_PRICES.shots600, LIFTING_PACKAGE.shots300, LIFTING_PACKAGE.shots600]) set.add(amount);
   for (const row of HAIR_REMOVAL_PRICES) for (const amount of [row.single, row.five, row.annual]) set.add(amount);
   return [...set].sort((a, b) => a - b);
 }

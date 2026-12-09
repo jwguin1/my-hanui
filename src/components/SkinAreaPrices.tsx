@@ -1,6 +1,6 @@
 import PriceTable from "@/components/ui/PriceTable";
 import Image from "next/image";
-import { FLAT_WART_FACE_PRICES, FLAT_WART_PRICE_GROUPS, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, PIGMENTATION_PRICE_GROUPS, PIGMENTATION_PACKAGE_NOTE, PIGMENTATION_COUPON_NOTE, SPOT_PRICE_ROWS, SPOT_PRICE_HEADERS, SPOT_PRICE_NOTE, SPOT_RETOUCH_POLICY, flatWartPrice, painWon, won } from "@/lib/pricing";
+import { FLAT_WART_FACE_PRICES, FLAT_WART_PRICE_GROUPS, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, PIGMENTATION_PRICE_GROUPS, PIGMENTATION_PACKAGE_NOTE, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_PRICE_ROWS, SPOT_PRICE_HEADERS, SPOT_PRICE_NOTE, SPOT_RETOUCH_POLICY, flatWartPrice, painWon, won } from "@/lib/pricing";
 
 const posterRevision = "d37a1d65";
 const areaGuide = `/images/skin/flat-wart-area-guide.webp?v=${posterRevision}`;
@@ -65,6 +65,11 @@ export function SpotRemovalPrices() {
 
 export function PigmentationAreaPrices() {
   return <div className="space-y-5 tabular-nums [&_li>p]:text-lg" data-price-kind="pigmentation">
+    <PriceTable caption="얼굴 전체 제거 패키지 · 부가세 포함" rows={[{
+      name: PIGMENTATION_PRICES.facePackage,
+      includes: `${PIGMENTATION_PRICES.packageScope} · ${SKIN_LASER_AFTERCARE} 포함`,
+      price: painWon(PIGMENTATION_PRICES.single),
+    }]} />
     <PriceTable caption="흑자 1개 치료 비용 · 크기 기준" rows={LENTIGO_PRICES.map(row => ({ name: row.name, price: painWon(row.price) }))} />
     <section aria-label="색소·착색 부위별 1회 가격">
       <h3 className="text-xl font-bold text-ink">색소·착색 치료 부위별 1회 가격</h3>

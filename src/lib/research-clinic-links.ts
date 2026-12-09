@@ -11,7 +11,7 @@ export function researchClinicLinks(article: ResearchArticle): readonly ClinicLi
   if (article.category === "skin") {
     if (/hair removal|epilation|hirsutism|pseudofolliculitis/i.test(title)) return [["얼굴 제모 진료·비용", "/skin/hair-removal"]];
     if (/microfocused ultrasound|high.intensity focused ultrasound|HIFU|monopolar radiofrequency|volnewmer|bipolar radiofrequency/i.test(title)) return [["슈링크·볼뉴머 리프팅 안내", "/skin/lifting"], ["피부·레이저 진료 안내", "/skin"]];
-    if (/melasma|lentigines|pigment/i.test(title)) return [["색소·홍조·재생치료", "/skin/pigmentation"], ["제네시스·피코토닝 관리", "/skin/toning"]];
+    if (/melasma|lentigines|pigment/i.test(title)) return [["색소·홍조·재생치료", "/skin/pigmentation"], ["롱펄스 제네시스 토닝", "/skin/toning"]];
     // A general skin consultation does not imply the clinic offers the paper's experimental treatment.
     return [["피부 상태에 맞는 진료 안내", "/skin"]];
   }

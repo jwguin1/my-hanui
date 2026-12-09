@@ -6,6 +6,7 @@ import SkinDeviceGallery from "@/components/SkinDeviceGallery";
 import ConsultationActions from "@/components/ConsultationActions";
 import { categoryMetadata, CATEGORY_META, SITE_URL } from "@/lib/categories";
 import { getAllPosts, toISO8601KST } from "@/lib/blog-local";
+import { GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, TONING_SESSION, painWon } from "@/lib/pricing";
 import { postPath } from "@/lib/slug";
 import { postImagePath } from "@/lib/og-image";
 import { articleStub, buildGraph, faqEntities, itemListNode, physicianStubs } from "@/lib/schema";
@@ -28,15 +29,15 @@ import { articleStub, buildGraph, faqEntities, itemListNode, physicianStubs } fr
 export const metadata = categoryMetadata("skin");
 const treatments = [
   { slug: "spot", title: "잡티제거", summary: "점·편평사마귀·쥐젖", detail: "병변을 살펴보고 하나씩 제거합니다.", image: "/images/devices/upulse.webp", alt: "유펄스 CO₂ 레이저" },
-  { slug: "pigmentation", title: "색소·홍조·재생치료", summary: "갈색 반점·붉은 볼·실핏줄", detail: "부위마다 장비와 파장을 골라 치료합니다.", image: "/images/skin/consultation.webp", alt: "피부 분석 화면을 보며 상담하는 모습" },
-  { slug: "toning", title: "토닝관리", summary: "제네시스·피코토닝", detail: "피부결과 피부톤을 고르게 관리합니다.", image: "/images/devices/picohi.webp", alt: "피코하이 레이저" },
+  { slug: "pigmentation", title: "색소·홍조·재생치료", summary: PIGMENTATION_PRICES.facePackage, detail: `얼굴 전체 1회 ${painWon(PIGMENTATION_PRICES.single)} · ${SKIN_LASER_AFTERCARE} 포함`, image: "/images/skin/consultation.webp", alt: "피부 분석 화면을 보며 상담하는 모습" },
+  { slug: "toning", title: GENESIS_TONING.name, summary: `${TONING_SESSION} ${painWon(GENESIS_TONING.price)}`, detail: `${SKIN_LASER_AFTERCARE} 포함`, image: "/images/devices/element-tl.webp", alt: "엘리멘트 TL 레이저" },
   { slug: "lifting", title: "리프팅", summary: "슈링크 유니버스·볼뉴머", detail: "얼굴선과 피부 탄력을 함께 살핍니다.", image: "/images/devices/volnewmer.webp", alt: "볼뉴머 고주파 장비" },
   { slug: "hair-removal", title: "제모", summary: "얼굴·수염 레이저 제모", detail: "모발 굵기와 피부색에 맞춰 진행합니다.", image: "/images/devices/element-tl.webp", alt: "엘리멘트 TL 레이저" },
   { slug: "agnes", title: "아그네스", summary: "반복되는 여드름·피지선", detail: "미세침 고주파 치료를 알아보세요.", image: "/images/devices/agnes.webp", alt: "아그네스 미세침 고주파 장비" },
 ] as const;
 const questions = [
   { q: "어떤 시술을 골라야 할지 모르겠어요.", a: "가장 신경 쓰이는 부위와 이전에 받은 시술을 알려주세요. 점이나 편평사마귀처럼 제거할 병변인지, 색소·혈관 치료가 필요한지 먼저 살펴보고 진료 방향을 안내합니다." },
-  { q: "맞춤 치료와 토닝관리는 어떻게 다른가요?", a: "색소·홍조·재생치료는 갈색 반점, 붉은 부위, 실핏줄 등 치료할 부위에 맞춰 장비와 파장을 정합니다. 토닝관리는 제네시스 또는 피코토닝을 선택해 얼굴 전반의 피부결과 피부톤을 관리합니다." },
+  { q: "맞춤 치료와 토닝관리는 어떻게 다른가요?", a: "색소·홍조·재생치료는 갈색 반점, 붉은 부위, 실핏줄 등 치료할 부위에 맞춰 장비와 파장을 정합니다. 롱펄스 제네시스 토닝은 얼굴 전반의 피부결을 관리합니다." },
   { q: "가격과 시술 후 관리는 어디서 확인하나요?", a: "위 진료 카드를 누르면 시술별 가격과 구성, 시술 후 관리 방법을 확인할 수 있습니다. 여러 시술을 함께 고민하고 계시면 상담 때 알려주세요. 피부 상태와 일정을 함께 보고 순서를 정합니다." },
 ];
 

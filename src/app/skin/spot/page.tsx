@@ -35,7 +35,7 @@ import { buildGraph, faqEntities } from "@/lib/schema";
 import LocalBlock from "@/components/LocalBlock";
 import { LOCAL_BLOCKS, localFaqEntities } from "@/lib/local-blocks";
 import { postPath } from "@/lib/slug";
-import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, FLAT_WART_FACE_SUMMARY } from "@/lib/pricing";
+import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, FLAT_WART_FACE_SUMMARY, GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, TONING_SESSION, painWon } from "@/lib/pricing";
 
 export const metadata: Metadata = pageMetadata({
   path: "/skin/spot",
@@ -307,8 +307,8 @@ export default function SkinSpotPage() {
           <h2 id="other-skin-title" className="font-serif text-2xl font-semibold text-ink">색소·탄력·얼굴 제모도 함께 살펴보세요</h2>
           <p className="mt-3 text-[16px] leading-relaxed text-muted">잡티 제거 외에 색소·탄력·제모가 고민이라면 아래에서 진료와 비용을 확인하세요.</p>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            <Link href="/skin/toning" className="rounded-xl border border-line bg-card p-5 hover:border-primary"><h3 className="text-lg font-semibold text-ink">토닝관리 →</h3><p className="mt-2 text-base leading-relaxed text-muted">제네시스·피코토닝 각 1회 33,000원</p></Link>
-            <Link href="/skin/pigmentation" className="rounded-xl border border-line bg-card p-5 hover:border-primary"><h3 className="text-lg font-semibold text-ink">색소·홍조·재생치료 →</h3><p className="mt-2 text-[15px] leading-relaxed text-muted">색소·혈관·피부결에 맞춘 레이저 치료</p></Link>
+            <Link href="/skin/toning" className="rounded-xl border border-line bg-card p-5 hover:border-primary"><h3 className="text-lg font-semibold text-ink">{GENESIS_TONING.name} →</h3><p className="mt-2 text-base leading-relaxed text-muted">{TONING_SESSION} {painWon(GENESIS_TONING.price)} · {SKIN_LASER_AFTERCARE} 포함</p></Link>
+            <Link href="/skin/pigmentation" className="rounded-xl border border-line bg-card p-5 hover:border-primary"><h3 className="text-lg font-semibold text-ink">{PIGMENTATION_PRICES.facePackage} →</h3><p className="mt-2 text-[15px] leading-relaxed text-muted">얼굴 전체 1회 {painWon(PIGMENTATION_PRICES.single)} · {SKIN_LASER_AFTERCARE} 포함</p></Link>
             <Link href="/skin/hair-removal" className="rounded-xl border border-line bg-card p-5 hover:border-primary"><h3 className="text-lg font-semibold text-ink">얼굴 제모 →</h3><p className="mt-2 text-[15px] leading-relaxed text-muted">남녀 공통 · 엘리멘트 TL<br />인중＋앞턱·얼굴전체 가격과 관리</p></Link>
             <Link href="/skin/lifting" className="rounded-xl border border-line bg-card p-5 hover:border-primary"><h3 className="text-lg font-semibold text-ink">리프팅 →</h3><p className="mt-2 text-[15px] leading-relaxed text-muted">턱선·볼 처짐·탄력<br />슈링크·볼뉴머 질문과 비용</p></Link>
           </div>

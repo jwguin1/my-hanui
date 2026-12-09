@@ -14,7 +14,7 @@ import {
 import { getAllPosts } from "@/lib/blog-local";
 import { DISEASE_GUIDES } from "@/lib/disease-guides";
 import { PIGMENTATION_SLUGS, LIFTING_SLUGS, LIFTING_PATH, SHURINK_CARE, HAIR_REMOVAL_SLUGS } from "@/lib/skin-guides";
-import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, LENTIGO_PRICES, TONING_SESSION, FLAT_WART_FACE_SUMMARY, FLAT_WART_PRICE_GROUPS, FLAT_WART_UPPER_BODY_PACKAGE, PIGMENTATION_AREA_PRICES, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, TONING_PRICES, SHURINK_PRICES, VOLNEWMER_PRICES, LIFTING_PACKAGE, HAIR_REMOVAL_PRICES, flatWartPrice, skinPrice, PAIN_PRICES, HERBAL_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE, HERBAL_INSURANCE_CONDITIONS, HERBAL_INSURANCE_LIMIT, won, painWon } from "@/lib/pricing";
+import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, LENTIGO_PRICES, TONING_SESSION, FLAT_WART_FACE_SUMMARY, FLAT_WART_PRICE_GROUPS, FLAT_WART_UPPER_BODY_PACKAGE, PIGMENTATION_AREA_PRICES, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, GENESIS_TONING, SKIN_LASER_AFTERCARE, SHURINK_PRICES, VOLNEWMER_PRICES, LIFTING_PACKAGE, HAIR_REMOVAL_PRICES, flatWartPrice, skinPrice, PAIN_PRICES, HERBAL_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE, HERBAL_INSURANCE_CONDITIONS, HERBAL_INSURANCE_LIMIT, won, painWon } from "@/lib/pricing";
 import { postPath } from "@/lib/slug";
 import { FOCUS_ORDER, FOCUS_GUIDES, focusPosts } from "@/lib/focus-guides";
 
@@ -120,7 +120,7 @@ ${holidaySchedules}
 - 체외충격파, 무중력 감압치료
 - 피부 CO2 레이저 (점·편평사마귀·쥐젖 제거)
 - 색소·홍조·재생치료: 피부에 맞춘 레이저 치료
-- 토닝관리: 제네시스 토닝 · 피코토닝
+- 토닝관리: ${GENESIS_TONING.name}
 - 슈링크 유니버스·볼뉴머 리프팅
 - 엘리멘트 TL 얼굴·수염 제모
 
@@ -203,9 +203,8 @@ ${FLAT_WART_PRICE_GROUPS.map(g => `- ${g.title}: ${g.rows.map(r => `${r.name} ${
 - 홍조·모세혈관: 532nm 롱펄스. 재생·피부결: 1064nm 롱펄스.
 - 피코하이: 1064·532nm 피코 레이저. 엘리멘트 TL: 755·1064·532nm 롱펄스 레이저.
 - 흑자 1개 치료: ${LENTIGO_PRICES.map(r => `${r.name} ${painWon(r.price)}`).join(" / ")}.
-- 맞춤 치료: 얼굴 전체 1회 ${painWon(PIGMENTATION_PRICES.single)}, 부위별 가격 적용 · 5회 패키지 10% 할인.
-- 토닝관리: 엘리멘트 TL 제네시스 토닝 1회 ${painWon(TONING_PRICES.genesis)}, 피코하이 피코토닝 1회 ${painWon(TONING_PRICES.pico)}.
-- 제네시스 토닝과 피코토닝 모두 ${TONING_SESSION}입니다.
+- ${PIGMENTATION_PRICES.facePackage}: ${PIGMENTATION_PRICES.packageScope} · ${painWon(PIGMENTATION_PRICES.single)} · ${SKIN_LASER_AFTERCARE} 포함. 색소·착색 부위별 5회 패키지는 10% 할인.
+- ${GENESIS_TONING.name}: 엘리멘트 TL 1064nm · ${TONING_SESSION} ${painWon(GENESIS_TONING.price)} · ${SKIN_LASER_AFTERCARE} 포함.
 - 색소·착색 부위별 1회: ${PIGMENTATION_AREA_PRICES.map(r => `${r.name} ${painWon(r.price)}`).join(" / ")}.
 - 얼굴·목은 전체, 나머지 부위는 양쪽 기준입니다. ${PIGMENTATION_COUPON_NOTE}
 - 위 가격은 모두 부가세 포함입니다. 2026-11-21 원내 기준.
@@ -240,7 +239,7 @@ ${HAIR_REMOVAL_PRICES.map(r => `- ${r.area} ${r.option}: 1회 ${skinPrice(r.sing
 - 케어 포함 구성은 마취·비타민 쿨링팩·LED 포함. 모든 가격은 부가세 포함.
 - 최소 4주 간격, 1년권은 첫 시술일부터 1년간 적용.
 ${hairLinks}
-- 피부 탄력과 처짐은 리프팅, 얼굴 전반의 피부톤은 피코하이 1064nm 피코토닝, 피부결·재생 관리는 엘리멘트 TL 1064nm 제네시스 토닝으로 안내합니다. 뚜렷한 색소 반점과 혈관성 홍조·모세혈관은 색소·홍조·재생 맞춤 치료에서 진단하고, 홍조·모세혈관에는 532nm 롱펄스를 활용합니다.
+- 피부 탄력과 처짐은 리프팅, 얼굴 전반의 피부결 관리는 롱펄스 제네시스 토닝으로 안내합니다. 뚜렷한 색소 반점과 혈관성 홍조·모세혈관은 색소·홍조·재생 맞춤 치료에서 진단하고, 홍조·모세혈관에는 532nm 롱펄스를 활용합니다.
 
 
 ## 의학정보 아카이브

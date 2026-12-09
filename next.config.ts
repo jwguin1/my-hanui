@@ -1,5 +1,16 @@
 import type { NextConfig } from "next";
 
+const renamedLaserGuides = [
+  ["/skin/슈링크-피코토닝-제네시스-차이", "/skin/슈링크-제네시스-색소치료-차이"],
+  ["/skin/피코토닝-효과-횟수", "/skin/pigmentation#prices"],
+  ["/skin/피코토닝-가격-제네시스", "/skin/제네시스-색소레이저-가격"],
+  ["/skin/피코토닝-제네시스-차이", "/skin/제네시스-색소레이저-차이"],
+  ["/skin/피코토닝-피부톤-미백", "/skin/기미-주근깨-흑자-차이"],
+  ["/skin/한의원-피코토닝-상담-시술", "/skin/한의원-피부레이저-상담-시술"],
+  ["/skin/일산-루비레이저-피코토닝", "/skin/일산-루비레이저-피코레이저"],
+  ["/blog/일산-브이빔-ipl-피코토닝", "/blog/일산-브이빔-ipl-색소레이저"],
+] as const;
+
 const nextConfig: NextConfig = {
   // Windows 로컬 빌드에서 많은 페이지·OG 이미지를 동시에 생성할 때의 메모리 사용을 제한한다.
   ...(process.platform === "win32" ? { experimental: { cpus: 2 } } : {}),
@@ -30,6 +41,11 @@ const nextConfig: NextConfig = {
     // 이전 건강정보 경로 중 현재 같은 원고가 남아 있는 주소만 이전한다.
     // 미발행 welcome과 삭제된 글은 404를 유지하며, 검토 중 원고의 noindex도 유지한다.
     return [
+      ...renamedLaserGuides.map(([source, destination]) => ({
+        source: encodeURI(source),
+        destination,
+        permanent: true,
+      })),
       { source: encodeURI("/skin/일산-스킨부스터-리쥬란-쥬베룩"), destination: "/skin/pigmentation", permanent: true },
       // Host 조건으로 연구노트 서브도메인의 내부 rewrite와 충돌하지 않게 한다.
       {

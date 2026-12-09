@@ -28,7 +28,7 @@ export default function BlogArchivePage() {
   const sharedLabels: Record<string, string> = { "통증·재활": "통증", "일산감비환": "다이어트", "피부·시술 선택": "미용" };
   const serviceQuestions = [
     { path: "/skin/pigmentation", label: "색소 착색 잡티 홍조 재생 레이저", group: "미용", faqs: PIGMENTATION_FAQS },
-    { path: "/skin/toning", label: "제네시스 피코 토닝관리", group: "미용", faqs: TONING_FAQS },
+    { path: "/skin/toning", label: "롱펄스 제네시스 토닝", group: "미용", faqs: TONING_FAQS },
     { path: "/skin/lifting", label: "리프팅 초음파 고주파 슈링크 볼뉴머", group: "미용", faqs: LIFTING_FAQS },
     { path: "/skin/hair-removal", label: "얼굴 제모 수염 면도", group: "미용", faqs: HAIR_REMOVAL_FAQS },
     { path: "/skin/agnes", label: "아그네스 반복성 여드름 피지선", group: "미용", faqs: AGNES_FAQS },

@@ -1836,14 +1836,6 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 1200,
     "height": 630
   },
-  "/blog-images/pigment-01-pico-effect/og.png": {
-    "width": 1200,
-    "height": 630
-  },
-  "/blog-images/pigment-01-pico-effect/og.webp": {
-    "width": 1200,
-    "height": 630
-  },
   "/blog-images/pigment-02-lentigo/og.png": {
     "width": 1200,
     "height": 630
@@ -1889,14 +1881,6 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "height": 630
   },
   "/blog-images/pigment-07-combination/og.webp": {
-    "width": 1200,
-    "height": 630
-  },
-  "/blog-images/pigment-08-tone/og.png": {
-    "width": 1200,
-    "height": 630
-  },
-  "/blog-images/pigment-08-tone/og.webp": {
     "width": 1200,
     "height": 630
   },

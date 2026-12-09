@@ -449,7 +449,7 @@ function checkPrices(pagePath, html, errors) {
     // 같은 부위명도 색소치료, 잡티 제거, 리터치에서 서로 다른 금액을 쓴다.
     if (cells.length === 2) {
       const path = decodeURIComponent(pagePath);
-      const areaRows = /pigmentation|피코토닝-가격/.test(path)
+      const areaRows = /pigmentation|제네시스-색소레이저-가격/.test(path)
         ? [...PIGMENTATION_AREA_PRICES, ...LENTIGO_PRICES.map(r => ({ ...r, name: `흑자 1개 · ${r.name}` }))]
         : [...FLAT_WART_FACE_PRICES, ...FLAT_WART_PRICE_GROUPS.flatMap(g => [...g.rows])];
       if (/잡티제거-개수와-비용|일산-쥐젖-제거-무제한/.test(path)) areaRows.push(...EXTRA_REMOVAL_PRICES);

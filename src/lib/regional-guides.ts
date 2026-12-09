@@ -5,7 +5,7 @@ export const CONSULTATION_GUIDE_SLUGS: readonly string[] = [
   "일산-피부-레이저-선택",
   "일산-온다-티타늄-리프팅-선택",
   "일산-문신-눈썹문신-타투-제거",
-  "일산-루비레이저-피코토닝",
+  "일산-루비레이저-피코레이저",
   "일산-스킨보톡스-이마-미간-가격",
   "일산-승모근-종아리-침샘-보톡스",
   "일산-여드름-압출-치료-관리",
@@ -54,12 +54,8 @@ export const REGIONAL_GUIDE_GROUPS = [
   },
   {
     "name": "색소·홍조·재생과 토닝관리",
-    "description": "맞춤 레이저 치료와 제네시스·피코토닝",
+    "description": "흑자·홍조·주근깨 치료와 롱펄스 제네시스 토닝",
     "items": [
-      {
-        "category": "skin",
-        "slug": "피코토닝-효과-횟수"
-      },
       {
         "category": "skin",
         "slug": "기미레이저-재발-관리"
@@ -140,7 +136,7 @@ export const REGIONAL_GUIDE_GROUPS = [
       },
       {
         "category": "skin",
-        "slug": "일산-루비레이저-피코토닝"
+        "slug": "일산-루비레이저-피코레이저"
       },
       {
         "category": "skin",

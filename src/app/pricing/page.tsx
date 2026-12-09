@@ -17,7 +17,7 @@ import {
   PAIN_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE,
   HERBAL_PRICES, HERBAL_INSURANCE_CONDITIONS, HERBAL_INSURANCE_LIMIT,
   DIET_PRICES, AFTERCARE_PRODUCTS,
-  PIGMENTATION_PRICES, TONING_PRICES, TONING_SESSION, painWon, won,
+  GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, TONING_SESSION, painWon, won,
 } from "@/lib/pricing";
 
 const description = `일산한의원 초진 ${painWon(PAIN_PRICES.firstVisit)}, 단순추나 ${painWon(PAIN_PRICES.simpleChuna)}, 복잡추나 ${painWon(PAIN_PRICES.complexChuna)}. 보험한약·체질보약·다이어트·피부 시술 비용과 방문 소요 시간을 한눈에 확인하세요.`;
@@ -92,7 +92,7 @@ export default function PricingPage() {
       <PriceSection id="skin" title="잡티제거 · 맞춤 레이저 · 토닝관리 · 리프팅 · 제모">
         <nav aria-label="피부 진료비 바로가기" className="flex flex-wrap gap-3">
           <Link href="#pigmentation" className="inline-flex min-h-11 items-center rounded-xl border border-line bg-white px-4 font-medium text-primary">색소·홍조·재생치료</Link>
-          <Link href="#toning" className="inline-flex min-h-11 items-center rounded-xl border border-line bg-white px-4 font-medium text-primary">토닝관리</Link>
+          <Link href="#toning" className="inline-flex min-h-11 items-center rounded-xl border border-line bg-white px-4 font-medium text-primary">제네시스 토닝</Link>
         </nav>
         <SpotRemovalPrices />
         <p>시술 전 거울로 제거할 부위를 함께 짚고 기본 비용과 추가 비용을 안내합니다. 시술 시간은 부위와 개수에 따라 방문 전 안내해드립니다.</p>
@@ -104,13 +104,11 @@ export default function PricingPage() {
         <p>{PIGMENTATION_PRICES.selection}</p>
         <p>선택한 부위와 시술 범위에 맞춰 상담·준비·시술에 필요한 시간을 안내합니다.</p>
         <DetailLink href="/skin/pigmentation">색소·홍조·재생 맞춤 치료 안내</DetailLink>
-        <h3 id="toning" className="scroll-mt-36 pt-6 text-xl font-bold text-ink">토닝관리</h3>
-        <p>피부결을 위한 제네시스 토닝과 피부톤을 위한 피코토닝 중 한 가지를 선택하는 관리입니다.</p>
-        <PriceTable caption={`토닝관리 · 각 ${TONING_SESSION} · 비급여 · 부가세 포함`} rows={[
-          { name: "제네시스 토닝", includes: "엘리멘트 TL", price: painWon(TONING_PRICES.genesis) },
-          { name: "피코토닝", includes: "피코하이", price: painWon(TONING_PRICES.pico) },
+        <h3 id="toning" className="scroll-mt-36 pt-6 text-xl font-bold text-ink">제네시스 토닝</h3>
+        <PriceTable caption={`${TONING_SESSION} · 비급여 · 부가세 포함`} rows={[
+          { name: GENESIS_TONING.name, includes: `${SKIN_LASER_AFTERCARE} 포함`, price: painWon(GENESIS_TONING.price) },
         ]} />
-        <DetailLink href="/skin/toning">토닝 종류·샷 수·관리 방법</DetailLink>
+        <DetailLink href="/skin/toning">제네시스 토닝 구성과 관리 방법</DetailLink>
         <h3 className="pt-6 text-xl font-bold text-ink">슈링크·볼뉴머 리프팅</h3>
         <LiftingPrices />
         <DetailLink href="/skin/lifting">리프팅 장비·샷 수·시술 간격 안내</DetailLink>

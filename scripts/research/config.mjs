@@ -22,7 +22,7 @@ export const categories = {
     '((melasma OR pigmentation) AND (Q-switched OR picosecond OR long pulsed laser))',
     '((skin rejuvenation OR acne scars) AND (fractional carbon dioxide OR microneedling OR radiofrequency))',
     '((skin tightening OR facial rejuvenation) AND (HIFU OR microfocused ultrasound OR monopolar radiofrequency OR skin booster))',
-  ], links: [{href:'/skin/pigmentation',label:'피코·제네시스 색소치료'}, {href:'/skin/lifting',label:'슈링크·볼뉴머 리프팅'}, {href:'/skin/hair-removal',label:'엘리멘트 TL 얼굴 제모'}, {href:'/skin/spot',label:'CO₂ 잡티제거'}] },
+  ], links: [{href:'/skin/pigmentation',label:'흑자·홍조·주근깨 무제한 제거'}, {href:'/skin/lifting',label:'슈링크·볼뉴머 리프팅'}, {href:'/skin/hair-removal',label:'엘리멘트 TL 얼굴 제모'}, {href:'/skin/spot',label:'CO₂ 잡티제거'}] },
   diet: { label: '다이어트', treatment: '/diet/program', questions: ['체중 감량에서 한약 연구는 무엇을 확인했나요?', '감량한 체중을 유지하려면 무엇을 살펴야 하나요?', '식욕과 체중을 관리할 때 침 치료는 어떤 역할을 하나요?'], topics: [
     '((obesity OR overweight) AND (herbal medicine OR Chinese herbal medicine OR Korean medicine) AND (randomized OR systematic review))',
     '((weight loss maintenance OR weight regain) AND (diet OR exercise OR behavioral) AND (randomized OR systematic review))',

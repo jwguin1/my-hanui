@@ -518,9 +518,9 @@ export const DISEASE_GUIDES = [
   },
   {
     "category": "blog",
-    "slug": "일산-브이빔-ipl-피코토닝",
+    "slug": "일산-브이빔-ipl-색소레이저",
     "group": "피부·시술 선택",
-    "keywords": "일산피코토닝 일산기미제거 일산레이저 일산브이빔 일산IPL"
+    "keywords": "일산색소치료 일산기미제거 일산레이저 일산브이빔 일산IPL"
   },
   {
     "category": "skin",

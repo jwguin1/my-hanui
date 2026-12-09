@@ -84,7 +84,7 @@ const RECOMMENDED_READINGS = [
   { category: "통증치료", title: "허리는 안 아픈데 다리만 저려요, 디스크일까요?", href: "/pain/다리만-저릴때-허리디스크" },
   { category: "기능성 소화불량", title: "위내시경은 정상인데 소화가 안 돼요. 왜 그럴까요?", href: "/blog/내시경-정상-기능성소화불량" },
   { category: "일산감비환", title: "일산감비환, 얼마나 먹어야 하고 비용은 어느 정도인가요?", href: "/diet/다이어트한약-기간과-비용" },
-  { category: "피부 · 미용", title: "피코토닝과 제네시스는 어떻게 다른가요?", href: "/skin/피코토닝-제네시스-차이" },
+  { category: "피부 · 미용", title: "롱펄스 제네시스 토닝과 색소 치료는 어떻게 다른가요?", href: "/skin/제네시스-색소레이저-차이" },
 ];
 
 // Hero의 8개 진료 바로가기와 대응하는 ItemList 정보.
