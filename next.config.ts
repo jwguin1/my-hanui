@@ -43,7 +43,7 @@ const nextConfig: NextConfig = {
     return [
       ...renamedLaserGuides.map(([source, destination]) => ({
         source: encodeURI(source),
-        destination,
+        destination: encodeURI(destination),
         permanent: true,
       })),
       { source: encodeURI("/skin/일산-스킨부스터-리쥬란-쥬베룩"), destination: "/skin/pigmentation", permanent: true },
