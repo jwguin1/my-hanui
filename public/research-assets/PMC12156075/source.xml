@@ -1,0 +1,1017 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="review-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Clin Med</journal-id><journal-id journal-id-type="iso-abbrev">J Clin Med</journal-id><journal-id journal-id-type="pmc-domain-id">2745</journal-id><journal-id journal-id-type="pmc-domain">jclinmed</journal-id><journal-id journal-id-type="nlm-id">101606588</journal-id><journal-id journal-id-type="publisher-id">jcm</journal-id><journal-title-group><journal-title>Journal of Clinical Medicine</journal-title></journal-title-group><issn pub-type="epub">2077-0383</issn><?publisher_abbrev mdpi?><publisher><publisher-name>Multidisciplinary Digital Publishing Institute  (MDPI)</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12156075</article-id><article-id pub-id-type="pmcid-ver">PMC12156075.1</article-id><article-id pub-id-type="pmcaid">12156075</article-id><article-id pub-id-type="pmcaiid">12156075</article-id><article-id pub-id-type="pmid">40507749</article-id><article-id pub-id-type="doi">10.3390/jcm14113985</article-id><article-id pub-id-type="publisher-id">jcm-14-03985</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Review</subject></subj-group></article-categories><title-group><article-title>Treatment of Benign Pigmented Lesions Using Lasers: A Scoping Review</article-title></title-group><contrib-group><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0009-0005-5953-4036</contrib-id><name name-style="western"><surname>Zhang</surname><given-names initials="AD">Aurore D.</given-names></name><xref rid="af1-jcm-14-03985" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0009-0002-9653-7226</contrib-id><name name-style="western"><surname>Clovie</surname><given-names initials="J">Janelle</given-names></name><xref rid="af1-jcm-14-03985" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0003-1996-6799</contrib-id><name name-style="western"><surname>Lazar</surname><given-names initials="M">Michelle</given-names></name><xref rid="af1-jcm-14-03985" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Vashi</surname><given-names initials="NA">Neelam A.</given-names></name><xref rid="af2-jcm-14-03985" ref-type="aff">2</xref><xref rid="c1-jcm-14-03985" ref-type="corresp">*</xref></contrib></contrib-group><contrib-group><contrib contrib-type="editor"><name name-style="western"><surname>Salzano</surname><given-names initials="G">Giovanni</given-names></name><role>Academic Editor</role></contrib></contrib-group><aff id="af1-jcm-14-03985"><label>1</label>Department of Dermatology, Boston University School of Medicine, 609 Albany St., J502, Boston, MA 02118, USA</aff><aff id="af2-jcm-14-03985"><label>2</label>Dermatology Institute of Boston, Boston, MA 02118, USA</aff><author-notes><corresp id="c1-jcm-14-03985"><label>*</label>Correspondence: <email>drneelam@vashidermatology.com</email></corresp></author-notes><pub-date pub-type="epub"><day>05</day><month>6</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>6</month><year>2025</year></pub-date><volume>14</volume><issue>11</issue><issue-id pub-id-type="pmc-issue-id">490401</issue-id><elocation-id>3985</elocation-id><history><date date-type="received"><day>24</day><month>4</month><year>2025</year></date><date date-type="rev-recd"><day>03</day><month>6</month><year>2025</year></date><date date-type="accepted"><day>03</day><month>6</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>06</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>12</day><month>06</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-06-15 14:25:23.183"><day>15</day><month>06</month><year>2025</year></date></event></pub-history><permissions><copyright-statement>© 2025 by the authors.</copyright-statement><copyright-year>2025</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="jcm-14-03985.pdf"><?pdf-name jcm-14-03985.pdf?><?pdf-size 629505?><?pdf-md5 f9796db83f6f82f2727ab55808e8173c?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:8b69/12156075/f9796db83f6f/jcm-14-03985.pdf?></self-uri><abstract><p>Lasers are widely employed in the treatment of melanocytic lesions. This scoping review evaluates 77 studies on the efficacy and safety of laser treatments for café-au-lait macules (CALMs), nevus of Ota (NOA), Becker’s nevus (BN), lichen planus pigmentosus (LPP), and other pigmented lesions. The Q-switched neodymium-doped yttrium aluminum garnet (Nd:YAG), particularly the 1064 nm, is the most frequently utilized laser, demonstrating strong efficacy for NOA and other dermal pigmentary disorders. Medium-wavelength lasers, including the Q-switched ruby and Alexandrite lasers, also show promise, though results vary based on lesion depth, skin type, and treatment protocols. Recurrence and adverse effects, including post-inflammatory hyperpigmentation (PIH) and hypopigmentation, are common, particularly in patients with darker skin tones. Future studies should standardize and optimize laser parameters across lesion types and skin tones, improve long-term efficacy, and prioritize inclusion of patients with diverse Fitzpatrick skin types to evaluate differential outcomes and promote equitable treatment efficacy.</p></abstract><kwd-group><kwd>laser</kwd><kwd>melanocytic lesions</kwd><kwd>café-au-lait macules</kwd><kwd>Becker’s nevus</kwd><kwd>nevus spilus</kwd><kwd>nevus of Ota</kwd></kwd-group><funding-group><funding-statement>This research received no external funding.</funding-statement></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="intro" id="sec1-jcm-14-03985"><title>1. Introduction</title><p>Lasers have emerged as an indispensable tool in dermatologic treatment, offering precision and versatility in managing a wide array of skin conditions, including melanocytic lesions [<xref rid="B1-jcm-14-03985" ref-type="bibr">1</xref>]. Melanocytic lesions range from common conditions such as ephelides and lentigines to more complex entities like nevus of Ota and lichen planus pigmentosus [<xref rid="B2-jcm-14-03985" ref-type="bibr">2</xref>]. The evolution of laser technologies has enabled clinicians to treat these lesions with greater specificity and minimal adverse side effects [<xref rid="B2-jcm-14-03985" ref-type="bibr">2</xref>,<xref rid="B3-jcm-14-03985" ref-type="bibr">3</xref>].</p><p>The application of lasers in melanocytic lesions works through selective photothermolysis, wherein pigment chromophores in skin absorb light at specific wavelengths, resulting in targeted destruction of melanin without damage to the surrounding tissue [<xref rid="B4-jcm-14-03985" ref-type="bibr">4</xref>]. Selection of specific laser parameters such as wavelength, pulse width, and energy level allows for accurate targeting of specific chromophores, and use of the most appropriate laser for treatment [<xref rid="B5-jcm-14-03985" ref-type="bibr">5</xref>]. Wavelength selectivity restricts absorption to affect only the targeted chromophore [<xref rid="B5-jcm-14-03985" ref-type="bibr">5</xref>]. Laser pulse width is selected to be less than or equal to the target chromophore’s thermal relaxation time, to keep thermal damage limited to the undesired pigment. Laser energy levels are selected based on desired end point [<xref rid="B5-jcm-14-03985" ref-type="bibr">5</xref>]. Commonly utilized lasers include the Q-switched lasers, such as the Q-switched neodymium-doped yttrium aluminum garnet (Nd:YAG), ruby lasers, and Alexandrite lasers, which are effective in treating dermal and epidermal pigmentary disorders [<xref rid="B5-jcm-14-03985" ref-type="bibr">5</xref>]. IPL lasers are most effective in treating epidermal pigmented lesions, and fractional lasers use ablative and non-ablative resurfacing technology. Overall, response to laser treatment is influenced by a myriad of factors, necessitating a personalized approach [<xref rid="B2-jcm-14-03985" ref-type="bibr">2</xref>,<xref rid="B6-jcm-14-03985" ref-type="bibr">6</xref>].</p><p>While congenital melanocytic nevi are commonly treated with lasers, there is a paucity of data regarding efficacy across melanocytic lesions. Lesion such as nevus of Ota (NOA), lichen planus pigmentosus (LPP), Becker’s nevus (BN), and Hori’s nevus present unique therapeutic challenges due to the varying degrees of dermal and epidermal involvement [<xref rid="B7-jcm-14-03985" ref-type="bibr">7</xref>,<xref rid="B8-jcm-14-03985" ref-type="bibr">8</xref>,<xref rid="B9-jcm-14-03985" ref-type="bibr">9</xref>,<xref rid="B10-jcm-14-03985" ref-type="bibr">10</xref>]. The most common post-laser complications in the treatment of these pigmented lesions include post-inflammatory hyperpigmentation (PIH), hypopigmentation, and erythema; therefore, treatment efficacy must be carefully balanced against the risk of adverse effects [<xref rid="B7-jcm-14-03985" ref-type="bibr">7</xref>,<xref rid="B8-jcm-14-03985" ref-type="bibr">8</xref>,<xref rid="B9-jcm-14-03985" ref-type="bibr">9</xref>,<xref rid="B10-jcm-14-03985" ref-type="bibr">10</xref>]. Despite promising clinical outcomes reported in individual studies on lasers, the variance in treatment protocols, patient populations, and follow-up durations underscores the need for a comprehensive synthesis of the evidence.</p><p>This scoping review aims to evaluate the efficacy, periprocedural management, and side effect profiles of lasers in the treatment of melanocytic lesions, excluding congenital nevi. Congenital nevi were excluded from this study as they have a distinct pathophysiology. By systematically analyzing the available literature, we seek to identify patterns of clinical response, common adverse effects, and overall efficacy to provide clinicians with evidence-based guidance to optimize outcomes for patients with these complex, and often challenging, pigmentary disorders.</p></sec><sec id="sec2-jcm-14-03985"><title>2. Materials and Methods</title><p>In accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines, MEDLINE, EMBASE, and PubMed databases were systematically reviewed in December 2024 [<xref rid="B11-jcm-14-03985" ref-type="bibr">11</xref>]. The following search phrases were utilized: “laser dermal melanosis”, “Becker’s nevi laser”, “nevi of Ota and Ito laser”, “speckled lentiginous nevi laser”, “nevus spilus laser”, “dermal melanocytosis laser”, and “segmental pigmentation disorder laser”. This search yielded 1717 articles. EMBASE was then searched with the same search criteria, and after duplicate records were removed, 325 additional articles were identified. Cochrane was then cross-referenced with the search criteria of “laser skin”, “laser melanin”, and “laser”. No additional articles were found through a cross reference of the Cochrane database. In total, 1768 articles were selected for further screening.</p><p>Initial exclusion criteria were applied, eliminating articles that lacked predetermined diagnoses, as well as case reports and epidemiologic studies. This resulted in 130 full articles. Each entry was then inputted into a shared Google Sheet, and PubMed IDs were utilized to identify papers when available; otherwise, the DOI or full citation was used. Authors A.D.Z. and M.L. reviewed the full text for all 130 articles and removed all articles with excluded diagnoses, non-human studies, and those where the full text was unavailable or not available in English. All records were reviewed by authors A.D.Z. and M.L., who cross-referenced selected articles to ensure data extraction was equivalent across individuals. After this analysis, there were 77 articles included (<xref rid="jcm-14-03985-f001" ref-type="fig">Figure 1</xref>) [<xref rid="B12-jcm-14-03985" ref-type="bibr">12</xref>,<xref rid="B13-jcm-14-03985" ref-type="bibr">13</xref>,<xref rid="B14-jcm-14-03985" ref-type="bibr">14</xref>,<xref rid="B15-jcm-14-03985" ref-type="bibr">15</xref>,<xref rid="B16-jcm-14-03985" ref-type="bibr">16</xref>,<xref rid="B17-jcm-14-03985" ref-type="bibr">17</xref>,<xref rid="B18-jcm-14-03985" ref-type="bibr">18</xref>,<xref rid="B19-jcm-14-03985" ref-type="bibr">19</xref>,<xref rid="B20-jcm-14-03985" ref-type="bibr">20</xref>,<xref rid="B21-jcm-14-03985" ref-type="bibr">21</xref>,<xref rid="B22-jcm-14-03985" ref-type="bibr">22</xref>,<xref rid="B23-jcm-14-03985" ref-type="bibr">23</xref>,<xref rid="B24-jcm-14-03985" ref-type="bibr">24</xref>,<xref rid="B25-jcm-14-03985" ref-type="bibr">25</xref>,<xref rid="B26-jcm-14-03985" ref-type="bibr">26</xref>,<xref rid="B27-jcm-14-03985" ref-type="bibr">27</xref>,<xref rid="B28-jcm-14-03985" ref-type="bibr">28</xref>,<xref rid="B29-jcm-14-03985" ref-type="bibr">29</xref>,<xref rid="B30-jcm-14-03985" ref-type="bibr">30</xref>,<xref rid="B31-jcm-14-03985" ref-type="bibr">31</xref>,<xref rid="B32-jcm-14-03985" ref-type="bibr">32</xref>,<xref rid="B33-jcm-14-03985" ref-type="bibr">33</xref>,<xref rid="B34-jcm-14-03985" ref-type="bibr">34</xref>,<xref rid="B35-jcm-14-03985" ref-type="bibr">35</xref>,<xref rid="B36-jcm-14-03985" ref-type="bibr">36</xref>,<xref rid="B37-jcm-14-03985" ref-type="bibr">37</xref>,<xref rid="B38-jcm-14-03985" ref-type="bibr">38</xref>,<xref rid="B39-jcm-14-03985" ref-type="bibr">39</xref>,<xref rid="B40-jcm-14-03985" ref-type="bibr">40</xref>,<xref rid="B41-jcm-14-03985" ref-type="bibr">41</xref>,<xref rid="B42-jcm-14-03985" ref-type="bibr">42</xref>,<xref rid="B43-jcm-14-03985" ref-type="bibr">43</xref>,<xref rid="B44-jcm-14-03985" ref-type="bibr">44</xref>,<xref rid="B45-jcm-14-03985" ref-type="bibr">45</xref>,<xref rid="B46-jcm-14-03985" ref-type="bibr">46</xref>,<xref rid="B47-jcm-14-03985" ref-type="bibr">47</xref>,<xref rid="B48-jcm-14-03985" ref-type="bibr">48</xref>,<xref rid="B49-jcm-14-03985" ref-type="bibr">49</xref>,<xref rid="B50-jcm-14-03985" ref-type="bibr">50</xref>,<xref rid="B51-jcm-14-03985" ref-type="bibr">51</xref>,<xref rid="B52-jcm-14-03985" ref-type="bibr">52</xref>,<xref rid="B53-jcm-14-03985" ref-type="bibr">53</xref>,<xref rid="B54-jcm-14-03985" ref-type="bibr">54</xref>,<xref rid="B55-jcm-14-03985" ref-type="bibr">55</xref>,<xref rid="B56-jcm-14-03985" ref-type="bibr">56</xref>,<xref rid="B57-jcm-14-03985" ref-type="bibr">57</xref>,<xref rid="B58-jcm-14-03985" ref-type="bibr">58</xref>,<xref rid="B59-jcm-14-03985" ref-type="bibr">59</xref>,<xref rid="B60-jcm-14-03985" ref-type="bibr">60</xref>,<xref rid="B61-jcm-14-03985" ref-type="bibr">61</xref>,<xref rid="B62-jcm-14-03985" ref-type="bibr">62</xref>,<xref rid="B63-jcm-14-03985" ref-type="bibr">63</xref>,<xref rid="B64-jcm-14-03985" ref-type="bibr">64</xref>,<xref rid="B65-jcm-14-03985" ref-type="bibr">65</xref>,<xref rid="B66-jcm-14-03985" ref-type="bibr">66</xref>,<xref rid="B67-jcm-14-03985" ref-type="bibr">67</xref>,<xref rid="B68-jcm-14-03985" ref-type="bibr">68</xref>,<xref rid="B69-jcm-14-03985" ref-type="bibr">69</xref>,<xref rid="B70-jcm-14-03985" ref-type="bibr">70</xref>,<xref rid="B71-jcm-14-03985" ref-type="bibr">71</xref>,<xref rid="B72-jcm-14-03985" ref-type="bibr">72</xref>,<xref rid="B73-jcm-14-03985" ref-type="bibr">73</xref>,<xref rid="B74-jcm-14-03985" ref-type="bibr">74</xref>,<xref rid="B75-jcm-14-03985" ref-type="bibr">75</xref>,<xref rid="B76-jcm-14-03985" ref-type="bibr">76</xref>,<xref rid="B77-jcm-14-03985" ref-type="bibr">77</xref>,<xref rid="B78-jcm-14-03985" ref-type="bibr">78</xref>,<xref rid="B79-jcm-14-03985" ref-type="bibr">79</xref>,<xref rid="B80-jcm-14-03985" ref-type="bibr">80</xref>,<xref rid="B81-jcm-14-03985" ref-type="bibr">81</xref>,<xref rid="B82-jcm-14-03985" ref-type="bibr">82</xref>,<xref rid="B83-jcm-14-03985" ref-type="bibr">83</xref>,<xref rid="B84-jcm-14-03985" ref-type="bibr">84</xref>,<xref rid="B85-jcm-14-03985" ref-type="bibr">85</xref>,<xref rid="B86-jcm-14-03985" ref-type="bibr">86</xref>,<xref rid="B87-jcm-14-03985" ref-type="bibr">87</xref>]. Successful clearance of lesions within a study was considered if 50% of patients or more reported clearance. An expanded analysis of café-au-lait macules (CALMs), nevus of Ota (NOA), Becker’s nevus (BN), and nevus spilus (NS) was undertaken due to the large proportion of assessed studies these diagnoses comprised, in order to better ascertain unique subgroup characteristics.</p></sec><sec sec-type="results" id="sec3-jcm-14-03985"><title>3. Results</title><sec id="sec3dot1-jcm-14-03985"><title>3.1. Demographic Data of Included Studies</title><p>Studies were conducted most frequently on café-au-lait macules (35 studies), nevus of Ota and acquired bilateral nevus of Ota-like macules and Hori’s nevus (29), Becker’s nevus (20), nevus spilus (12), dermal melanocytosis (4), Rhiel’s melanosis (2), lichen planus pigmentosus (2), nevus of Ito (2), dermal melanocytosis (3), erythema dyschromia perstans (1), erythema follicularis faceie (1), and linear and whorled nevoid hypermelanosis (1). The number of enrolled lesions ranged from 4 to 620 and studies enrolled 42.82 patients on average. The age of patients enrolled ranged from 0 to 77 years. The Nd:YAG was the most studied laser (32 studies), followed by the Q-switched ruby (14) and the Q-switched Alexandrite laser (12). Of all the studies included, only two commented on the cost of treatment and patient opinion of cost. Furthermore, only 20 studies included data on patient preference of treatment.</p></sec><sec id="sec3dot2-jcm-14-03985"><title>3.2. Café-au-Lait Macules</title><p>Thirty-five studies were published on café-au-lait macules (CALMs) treated with lasers. There was an average of 50 patients enrolled in each study. Six studies included patients with Fitzpatrick skin type (FST) I, nine with FST II, thirteen with FST III, fifteen with FST IV, four with FST V, and two with FST VI. In twenty-three studies anesthetics were utilized, either topical or local, prior to laser treatment. The most commonly utilized lasers were the Nd:YAG (17 studies), Alexandrite PicoWay (6), and the Q-switched ruby (6). The average number of treatments for patients ranged from 1 session to 50. Twenty-one studies utilized aftercare, with nine treating patients with topical or antibiotics, two utilized steroids, and two utilized hydroquinone. The most frequently reported side effects in CALMs treated with lasers were hyperpigmentation (15 studies) and hypopigmentation (12) (<xref rid="jcm-14-03985-t001" ref-type="table">Table 1</xref>).</p></sec><sec id="sec3dot3-jcm-14-03985"><title>3.3. Nevus of Ota, Acquired Bilateral Nevus of Ota-like Macules, Hori’s Nevus</title><p>Twenty-nine studies were published on nevus of Ota (NOA), acquired bilateral nevus of Ota-like macules (ABNOM), or Hori’s nevus. These were grouped for analysis as many studies did not distinguish between them. An average of 37 patients were enrolled in each study. FST I patients were involved in two studies, FST II in four, FST III in eleven, FST IV in sixteen, FST V in ten, and FST VI in four. Nineteen studies utilized topical or local anesthetic prior to treatment. The Nd:YAG was the most studied laser (12 studies), followed by the Q-switched ruby (9), and the PicoWay Alexandrite (7). On average, patients received 5.29 treatments. Fifteen studies utilized aftercare, with eight utilizing topical or oral antibiotics, four steroids, and one study utilized post-laser hydroquinone. The most reported side effects in NOA/ABNOM/Hori’s nevus treated with lasers were hyperpigmentation (13 studies) and erythema (10) (<xref rid="jcm-14-03985-t002" ref-type="table">Table 2</xref>).</p></sec><sec id="sec3dot4-jcm-14-03985"><title>3.4. Becker’s Nevus</title><p>Twenty studies were conducted on the efficacy of lasers in the treatment of the melanocytic component of Becker’s nevus (BN). An average of 39 patients were enrolled in each study. Regarding FST: one study included patients with FST I, four with FST II, nine with FST III, ten with FST IV, four with FST V, and one with FST VI. Eleven studies utilized topical or local anesthetics prior to treatment. The Nd:YAG was the most studied (five studies) followed by intense pulsed light (IPL, 4). On average, patients received 2.42 treatments. Eleven studies utilized aftercare, with four utilizing topical or oral antibiotics, four utilizing steroids, and only two studies utilized post-laser hydroquinone. The most reported side effects in Becker’s nevus treated with laser were hyperpigmentation (nine studies), erythema (seven), and hypopigmentation (seven) (<xref rid="jcm-14-03985-t003" ref-type="table">Table 3</xref>).</p></sec><sec id="sec3dot5-jcm-14-03985"><title>3.5. Nevus Spilus</title><p>There were twelve studies conducted on nevus spilus (NS). An average of 46 patients were enrolled. Of the studies who commented on FST, two included patients with FST I, three with FST II, four with FST III, four with FST IV, and one with FST V. Five studies utilized topical or local anesthetic prior to treatment. The Nd:YAG was the most studied laser (five studies) followed by the Alexandrite PicoWay (three). Six studies utilized aftercare, with three utilizing topical or oral antibiotics, two utilizing steroids, and two using post-laser hydroquinone. The most reported side effects in nevus spilus treated with laser were hyperpigmentation (five studies), hypopigmentation (four), erythema (four), and pain (four) (<xref rid="jcm-14-03985-t004" ref-type="table">Table 4</xref>).</p></sec><sec id="sec3dot6-jcm-14-03985"><title>3.6. Other Lesions with Less than Five Studies</title><p>Three studies utilized lasers in the management of dermal melanocytosis. For dermal melanocytosis, the most commonly utilized lasers were the Nd:YAG (one study), Q-switched ruby (one), Q-switched Alexandrite (one), and Alexandrite PicoWay (one). The side effects noted in dermal melanocytosis were post-inflammatory hyperpigmentation (PIH), edema, erythema, and blistering. Two studies were conducted on the efficacy of laser treatment in Rhiel’s melanosis, with the Nd:YAG (one study) and fractional lasers (one) being the most studied lasers. Noted side effects were hyperpigmentation, erythema, and hypopigmentation. Two studies utilized lasers in the management of nevus of Ito which utilized the Q-switched ruby (one study), Nd:YAG (one), Q-switched Alexandrite (one), and the Alexandrite PicoWay (1). PIH, edema, and erythema were commonly reported side effects. Two studies were conducted on the efficacy of lasers on lichen planus pigmentosus (LPP), both of which utilized the Nd:YAG laser. The side effects noted were PIH, hyperpigmentation, erythema, and hypopigmentation. There was one study conducted on lasers in the management of erythema dyschromia perstans (EDP), one on erythromelanosis follicularis faciei (EFF), and one on linear and whorled nevoid hypermelanosis (LWNH).</p></sec></sec><sec sec-type="discussion" id="sec4-jcm-14-03985"><title>4. Discussion</title><p>Melanocytic lesions can be challenging to treat with topical treatments. Medium-wavelength lasers that penetrate the dermis allow for the clearance of dermal pigment and improved overall efficacy. Across all studies, the Nd:YAG was the most frequently utilized laser in the treatment of benign pigmented lesions, specifically the 1064 nm wavelength one. The Nd:YAG can utilize two wavelengths, 532 nm for more superficial pigments and 1064 nm for deeper dermal pigments, as well as resurfacing and textural concerns. Within dermatology, the Nd:YAG is utilized for a myriad of problems ranging from hair removal to nail psoriasis and more [<xref rid="B88-jcm-14-03985" ref-type="bibr">88</xref>,<xref rid="B89-jcm-14-03985" ref-type="bibr">89</xref>]. Within the context of benign pigmented lesions, the Nd:YAG was successful in treating CALMs, NOA, ABNOM, Hori’s nevus, BN, and NS across a variety of FSTs. Most commonly, lesions were treated with a 3 mm spot size and a pulse duration of either 10 or 25 nanoseconds. Lasers were typically applied to intact skin without active infection, inflammation, or recent sun exposure, and patients were generally instructed to avoid photosensitizing agents prior to treatment. In addition, studies reported offering or utilizing anesthetic measures, such as topical lidocaine, cooling devices, or cryogen spray, to improve patient comfort during procedures. Fluence and number of sessions varied between studies, and only a minority clearly reported rationale for their selected parameters. While some lasers demonstrated a 100% success rate in the treatment of pigmented lesions, these findings should be interpreted with caution due to the limited number of studies. Small sample sizes increase the risk of overestimating efficacy, particularly in the absence of long-term follow-up or standardized outcome measures.</p><p>Café-au-lait macules (CALMs) are common hyperpigmented lesions that can vary greatly in size and degree of pigmentation. They were the most studied benign pigmented lesions, included in 35 studies. Most patients enrolled had FST of III or greater. In the treatment of CALMs, the most utilized lasers were the Nd:YAG, Alexandrite PicoWay, and the Q-switched ruby. Studies reported the successful use of all three lasers in the treatment of CALMs. Other meta-analysis on the treatment of lasers in CALMs have found that the Q-switched Nd:YAG is the most efficacious treatment, though they also note the use of other lasers such as the ruby laser and the Alexandrite laser [<xref rid="B90-jcm-14-03985" ref-type="bibr">90</xref>,<xref rid="B91-jcm-14-03985" ref-type="bibr">91</xref>]. Treatment of CALMs with lasers is well-studied, as one of the few effective treatment options. These lesions, while benign in nature, can significantly impact QoL. Therefore, if lesions are large or in a cosmetically sensitive location, they are often treated for overall cosmesis. The most reported side effects in CALMs were hyperpigmentation and hypopigmentation. Reported hyperpigmentation is likely in the setting of PIH due to the accumulation of melanin from the destruction of melanocytes in combination with inflammation-related increases in melanin production [<xref rid="B92-jcm-14-03985" ref-type="bibr">92</xref>]. PIH is more commonly appreciated in more richly pigmented skin, such as that of FST III and above [<xref rid="B93-jcm-14-03985" ref-type="bibr">93</xref>]. Therefore, it is not surprising that the given cohort with a higher proportion of patients with FST III and above commonly reported PIH and hyperpigmentation.</p><p>Nevus of Ota (NOA), acquired bilateral nevus of Ota-like macules (ABNOM), or Hori’s nevus (HN) were included in 29 studies. Many studies did not distinguish these diagnoses in their enrollment criteria. Therefore, for the sake of analysis, these were grouped into one category. NOA is a congenital dermal melanocytosis, typically unilateral, hypothesized to be caused by failure of melanocyte migration from the neural crest during embryogenesis, resulting in melanocytes trapped in the dermis most appreciated in the distribution of the trigeminal nerve [<xref rid="B94-jcm-14-03985" ref-type="bibr">94</xref>]. ABNOM (also known as HN) are blue–brown macules occurring bilaterally on the upper portions of the face [<xref rid="B95-jcm-14-03985" ref-type="bibr">95</xref>]. ABNOM is an acquired, bilateral condition thought to arise from the reactivation of dormant dermal melanocytes, potentially triggered by inflammation, skin aging, or an unknown cause [<xref rid="B95-jcm-14-03985" ref-type="bibr">95</xref>]. HN is clinically similar to ABNOM but is often considered a distinct entity due to its later onset [<xref rid="B10-jcm-14-03985" ref-type="bibr">10</xref>]. While these diagnoses are technically different, their treatment is very similar, and they are therefore often grouped together for analysis. Most patients enrolled with NOA, ABNOM, or HN had FST III or greater. Within this category, the most studied laser was again the Nd:YAG, followed by the Q-switched ruby and the Alexandrite PicoWay. Previously published reviews on the management of HN have outlined that laser treatment and dermabrasion are effective treatments in the management of this condition [<xref rid="B10-jcm-14-03985" ref-type="bibr">10</xref>]. Similarly, NOA reviews have highlighted the efficacy of laser treatment in their management, especially with Q-switched lasers [<xref rid="B7-jcm-14-03985" ref-type="bibr">7</xref>]. The most reported side effects were hyperpigmentation and erythema. As with CALMs, the hyperpigmentation is likely PIH in the setting of inflammation induced by the lasers. Additionally, erythema is a common side effect of nearly all laser treatments, especially appreciated in pulsed lasers, such as Q-switched lasers, due to epidermal immaturity and reduced melanin absorption of light [<xref rid="B96-jcm-14-03985" ref-type="bibr">96</xref>].</p><p>Twenty studies were conducted on Becker’s nevus (BN), also known as Becker melanosis, with most studies enrolling patients with FSTs I through III. BN is a benign acquired hyperpigmentation with overlying hypertrichosis [<xref rid="B97-jcm-14-03985" ref-type="bibr">97</xref>]. Due to the combination of hyperpigmentation and hypertrichosis, lasers are often utilized in the management of BN, which recent reviews have also highlighted [<xref rid="B98-jcm-14-03985" ref-type="bibr">98</xref>]. This analysis, focusing solely on hyperpigmentation, found Nd:YAG to be the most studied laser, with the most common side effects being hyperpigmentation, erythema, and hypopigmentation.</p><p>There were twelve studies conducted on nevus spilus (NS), with most studies enrolling patients with FST I to III. Within the category of NS, there are many subtypes, but it generally presents as a hyperpigmented patch. An algorithm based on genetic and phenotypic patterns has been proposed for these subcategories [<xref rid="B99-jcm-14-03985" ref-type="bibr">99</xref>]. While not applied in the studies reviewed, likely due to their publication before the algorithm was introduced, its inclusion in future studies could help elucidate if specific treatments are more efficacious for certain NS subtypes. The Nd:YAG was the most commonly studied treatment for NS, followed by the Alexandrite PicoWay. The most reported side effects of laser treatment for NS were hyperpigmentation, hypopigmentation, erythema, and pain.</p><p>While the search criteria included diagnoses such as dermal melanocytosis, Rhiel’s melanosis, nevus of Ito, lichen planus pigmentosus, erythema dyschromia perstans, erythromelanosis follicularis faciei, and linear and whorled nevoid hypermelanosis, there was a paucity of studies focusing on the utilization of lasers in their management. While these are rarer conditions, researchers should conduct additional studies to identify if preliminary success with laser management of these conditions can be replicated on a larger scale.</p></sec><sec sec-type="conclusions" id="sec5-jcm-14-03985"><title>5. Conclusions</title><p>Within the realm of benign pigmented lesions, lasers are often a safe and efficacious choice for patients of all FSTs. However, a number of the studies did not report FST, which limits the generalizability of findings to diverse populations. FST is a critical determinant of laser–tissue interaction, particularly in relation to melanin content and the risk of pigmentary side effects. This omission underscores the need for more inclusive reporting standards to ensure that laser treatment recommendations are evidence-based and applicable to all skin types. Furthermore, we recommend that future studies not only include FST, but also utilize validated tools such as the Taylor Hyperpigmentation Scale and melanometers for objective measurements of skin pigmentation. Additionally, we acknowledge the potential for language bias introduced by the exclusion of non-English studies. Future reviews may benefit from multilingual search strategies or collaboration with translators to expand language inclusion criteria.</p><p>There is a paucity of data regarding cost of treatment and patient opinion on cost of laser treatment for pigmented lesions. Data regarding cost ought to also be published to identify treatments that are both efficacious and cost-effective for patients, especially as many lesions require multiple treatment sessions to reach partial or complete clearance. Despite the importance of affordability in treatment decision-making, only two studies in this review addressed cost. This omission is particularly relevant given that cosmetic laser treatments are often not reimbursed by insurance, potentially limiting access for many patients. Therefore, a thorough cost-effectiveness analyses ought to be included in future studies; not only for enhanced data on the subject matter, but also to ensure clinicians are able to counsel appropriately on cost-effectiveness of laser treatment for pigmented lesions.</p><p>Furthermore, patient preference ought to be studied concurrently to clinical clearance, as many patients may not seek full clinical clearance. Patient preference was inconsistently reported across studies, if reported at all. Future studies would benefit from a centralized patient preference reporting system, such as changes in the Dermatology Life Quality Index (DLQI) or the Patient Benefit Index (PBI), to elucidate the effect of these treatments not only on clinical clearance but also patient tolerability of these treatments. The addition of this data would be helpful in better understanding appropriate endpoints for the general patient population. Additionally, we did not differentiate whether “≥50% patient-reported clearance” was validated objectively (e.g., through clinician-rated photography) or subjectively via patient self-assessment, which may impact the reliability and comparability of reported outcomes across studies.</p></sec></body><back><fn-group><fn><p><bold>Disclaimer/Publisher’s Note:</bold> The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.</p></fn></fn-group><notes><title>Author Contributions</title><p>Conceptualization, M.L. and N.A.V.; methodology, M.L. and A.D.Z.; investigation, A.D.Z., M.L. and J.C.; writing—original draft preparation, A.D.Z. and M.L.; writing—review and editing, A.D.Z., M.L., J.C. and N.A.V.; visualization, M.L. and J.C.; supervision, N.A.V. All authors have read and agreed to the published version of the manuscript.</p></notes><notes notes-type="COI-statement"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></notes><glossary><title>Abbreviations</title><p>The following abbreviations are used in this manuscript:
+<array orientation="portrait"><tbody><tr><td align="left" valign="middle" rowspan="1" colspan="1">CALMs</td><td align="left" valign="middle" rowspan="1" colspan="1">Café-au-lait macules</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">NOA</td><td align="left" valign="middle" rowspan="1" colspan="1">Nevus of Ota</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">BN</td><td align="left" valign="middle" rowspan="1" colspan="1">Becker’s nevus</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">LPP</td><td align="left" valign="middle" rowspan="1" colspan="1">Lichen planus pigmentosus</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">Nd:YAG</td><td align="left" valign="middle" rowspan="1" colspan="1">Q-switched neodymium-doped yttrium aluminum garnet</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">PIH</td><td align="left" valign="middle" rowspan="1" colspan="1">Post-inflammatory hyperpigmentation</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">PRISMA</td><td align="left" valign="middle" rowspan="1" colspan="1">Preferred Reporting Items for Systematic Reviews and Meta-Analyses</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">FST</td><td align="left" valign="middle" rowspan="1" colspan="1">Fitzpatrick skin type</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">ABNOM</td><td align="left" valign="middle" rowspan="1" colspan="1">Acquired bilateral nevus of Ota-like macules</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">IPL</td><td align="left" valign="middle" rowspan="1" colspan="1">Intense pulsed light</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">NS</td><td align="left" valign="middle" rowspan="1" colspan="1">Nevus spilus</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">ECP</td><td align="left" valign="middle" rowspan="1" colspan="1">Erythema dyschromia perstans</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">EFF</td><td align="left" valign="middle" rowspan="1" colspan="1">Erythromelanosis follicularis faciei</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">LWNH</td><td align="left" valign="middle" rowspan="1" colspan="1">Linear and whorled nevoid hypermelanosis</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">HN</td><td align="left" valign="middle" rowspan="1" colspan="1">Hori’s nevus</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">DLQI</td><td align="left" valign="middle" rowspan="1" colspan="1">Dermatology Life Quality Index</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">PBI</td><td align="left" valign="middle" rowspan="1" colspan="1">Patient Benefit Index</td></tr></tbody></array></p></glossary><ref-list><title>References</title><ref id="B1-jcm-14-03985"><label>1.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Goldberg</surname><given-names>D.J.</given-names></name>
+</person-group><article-title>Laser treatment of pigmented lesions</article-title><source>Dermatol. Clin.</source><year>1997</year><volume>15</volume><fpage>397</fpage><lpage>407</lpage><pub-id pub-id-type="doi">10.1016/S0733-8635(05)70449-6</pub-id><pub-id pub-id-type="pmid">9189677</pub-id></element-citation></ref><ref id="B2-jcm-14-03985"><label>2.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Araghi</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Ohadi</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Moravvej</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Amani</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Allameh</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Dadkhahfar</surname><given-names>S.</given-names></name>
+</person-group><article-title>Laser treatment of benign melanocytic lesion: A Review</article-title><source>Lasers Med. Sci.</source><year>2022</year><volume>37</volume><fpage>3353</fpage><lpage>3362</lpage><pub-id pub-id-type="doi">10.1007/s10103-022-03642-9</pub-id><pub-id pub-id-type="pmid">36097230</pub-id></element-citation></ref><ref id="B3-jcm-14-03985"><label>3.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Alster</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Husain</surname><given-names>Z.</given-names></name>
+</person-group><article-title>The role of lasers and intense pulsed light technology in dermatology</article-title><source>Clin. Cosmet. Investig. Dermatol.</source><year>2016</year><volume>9</volume><fpage>29</fpage><lpage>40</lpage><pub-id pub-id-type="doi">10.2147/CCID.S69106</pub-id><pub-id pub-id-type="pmid">26893574</pub-id><pub-id pub-id-type="pmcid">PMC4745852</pub-id></element-citation></ref><ref id="B4-jcm-14-03985"><label>4.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Goldman</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Blaney</surname><given-names>D.J.</given-names></name>
+<name name-style="western"><surname>Kindel</surname><given-names>D.J.</given-names></name>
+<name name-style="western"><surname>Richfield</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Franke</surname><given-names>E.K.</given-names></name>
+</person-group><article-title>Pathology of the effect of the laser beam on the skin</article-title><source>Nature</source><year>1963</year><volume>197</volume><fpage>912</fpage><lpage>914</lpage><pub-id pub-id-type="doi">10.1038/197912b0</pub-id><pub-id pub-id-type="pmid">13948767</pub-id></element-citation></ref><ref id="B5-jcm-14-03985"><label>5.</label><element-citation publication-type="book"><person-group person-group-type="author">
+<name name-style="western"><surname>Ibrahimi</surname><given-names>O.A.</given-names></name>
+<name name-style="western"><surname>Kilmer</surname><given-names>S.L.</given-names></name>
+</person-group><article-title>Laser treatment of benign pigmented lesions</article-title><source>Lasers and Energy Devices for the Skin</source><publisher-name>CRC Press</publisher-name><publisher-loc>Boca Raton, FL, USA</publisher-loc><year>2013</year><fpage>57</fpage><lpage>73</lpage></element-citation></ref><ref id="B6-jcm-14-03985"><label>6.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Chan</surname><given-names>H.H.</given-names></name>
+<name name-style="western"><surname>Kono</surname><given-names>T.</given-names></name>
+</person-group><article-title>The use of lasers and intense pulsed light sources for the treatment of pigmentary lesions</article-title><source>Ski. Ther. Lett.</source><year>2004</year><volume>9</volume><fpage>5</fpage><lpage>7</lpage><pub-id pub-id-type="pmid">15550991</pub-id></element-citation></ref><ref id="B7-jcm-14-03985"><label>7.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Shah</surname><given-names>V.V.</given-names></name>
+<name name-style="western"><surname>Bray</surname><given-names>F.N.</given-names></name>
+<name name-style="western"><surname>Aldahan</surname><given-names>A.S.</given-names></name>
+<name name-style="western"><surname>Mlacker</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Nouri</surname><given-names>K.</given-names></name>
+</person-group><article-title>Lasers and nevus of Ota: A Comprehensive Review</article-title><source>Lasers Med. Sci.</source><year>2015</year><volume>31</volume><fpage>179</fpage><lpage>185</lpage><pub-id pub-id-type="doi">10.1007/s10103-015-1834-2</pub-id><pub-id pub-id-type="pmid">26563954</pub-id></element-citation></ref><ref id="B8-jcm-14-03985"><label>8.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Weston</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Payette</surname><given-names>M.</given-names></name>
+</person-group><article-title>Update on Lichen Planus and its clinical variants</article-title><source>Int. J. Women’s Dermatol.</source><year>2015</year><volume>1</volume><fpage>140</fpage><lpage>149</lpage><pub-id pub-id-type="doi">10.1016/j.ijwd.2015.04.001</pub-id><pub-id pub-id-type="pmid">28491978</pub-id><pub-id pub-id-type="pmcid">PMC5418875</pub-id></element-citation></ref><ref id="B9-jcm-14-03985"><label>9.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Dasegowda</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Basavaraj</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Nischal</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Swaroop</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Umashankar</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>Swamy</surname><given-names>S.</given-names></name>
+</person-group><article-title>Becker′s nevus syndrome</article-title><source>Indian J. Dermatol.</source><year>2014</year><volume>59</volume><fpage>421</fpage><pub-id pub-id-type="doi">10.4103/0019-5154.135530</pub-id><pub-id pub-id-type="pmcid">PMC4103296</pub-id><pub-id pub-id-type="pmid">25071279</pub-id></element-citation></ref><ref id="B10-jcm-14-03985"><label>10.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kaur</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Sarma</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Kaur</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Kaur</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Prajapat</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Mahendiratta</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Kumar</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Thota</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Parsad</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Medhi</surname><given-names>B.</given-names></name>
+</person-group><article-title>Therapeutic options for management of Hori’s nevus: A systematic review</article-title><source>Dermatol. Ther.</source><year>2019</year><volume>33</volume><fpage>e13167</fpage><pub-id pub-id-type="doi">10.1111/dth.13167</pub-id><pub-id pub-id-type="pmid">31714651</pub-id></element-citation></ref><ref id="B11-jcm-14-03985"><label>11.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Page</surname><given-names>M.J.</given-names></name>
+<name name-style="western"><surname>McKenzie</surname><given-names>J.E.</given-names></name>
+<name name-style="western"><surname>Bossuyt</surname><given-names>P.M.</given-names></name>
+<name name-style="western"><surname>Boutron</surname><given-names>I.</given-names></name>
+<name name-style="western"><surname>Hoffmann</surname><given-names>T.C.</given-names></name>
+<name name-style="western"><surname>Mulrow</surname><given-names>C.D.</given-names></name>
+<name name-style="western"><surname>Shamseer</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Tetzlaff</surname><given-names>J.M.</given-names></name>
+<name name-style="western"><surname>Akl</surname><given-names>E.A.</given-names></name>
+<name name-style="western"><surname>Brennan</surname><given-names>S.E.</given-names></name>
+<etal/>
+</person-group><article-title>The PRISMA 2020 statement: An updated guideline for reporting systematic reviews</article-title><source>BMJ</source><year>2021</year><volume>372</volume><fpage>n71</fpage><pub-id pub-id-type="doi">10.1136/bmj.n71</pub-id><pub-id pub-id-type="pmid">33782057</pub-id><pub-id pub-id-type="pmcid">PMC8005924</pub-id></element-citation></ref><ref id="B12-jcm-14-03985"><label>12.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Trelles</surname><given-names>M.A.</given-names></name>
+<name name-style="western"><surname>Verkruysse</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Pickering</surname><given-names>J.W.</given-names></name>
+<name name-style="western"><surname>Vélez</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Sánchez</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Sala</surname><given-names>P.</given-names></name>
+</person-group><article-title>Monoline argon laser (514 nm) treatment of benign pigmented lesions with long pulse lengths</article-title><source>J. Photochem. Photobiol. B</source><year>1992</year><volume>16</volume><fpage>357</fpage><lpage>365</lpage><pub-id pub-id-type="doi">10.1016/1011-1344(92)80023-O</pub-id><pub-id pub-id-type="pmid">1479477</pub-id></element-citation></ref><ref id="B13-jcm-14-03985"><label>13.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Nelson</surname><given-names>J.S.</given-names></name>
+<name name-style="western"><surname>Applebaum</surname><given-names>J.</given-names></name>
+</person-group><article-title>Treatment of superficial cutaneous pigmented lesions by melanin-specific selective photothermolysis using the Q-switched ruby laser</article-title><source>Ann. Plast. Surg.</source><year>1992</year><volume>29</volume><fpage>231</fpage><lpage>237</lpage><pub-id pub-id-type="doi">10.1097/00000637-199209000-00007</pub-id><pub-id pub-id-type="pmid">1524372</pub-id></element-citation></ref><ref id="B14-jcm-14-03985"><label>14.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Alster</surname><given-names>T.S.</given-names></name>
+</person-group><article-title>Complete elimination of large café-au-lait birthmarks by the 510-nm pulsed dye laser</article-title><source>Plast. Reconstr. Surg.</source><year>1995</year><volume>96</volume><fpage>1660</fpage><lpage>1664</lpage><pub-id pub-id-type="doi">10.1097/00006534-199512000-00020</pub-id><pub-id pub-id-type="pmid">7480286</pub-id></element-citation></ref><ref id="B15-jcm-14-03985"><label>15.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Grossman</surname><given-names>M.C.</given-names></name>
+<name name-style="western"><surname>Anderson</surname><given-names>R.R.</given-names></name>
+<name name-style="western"><surname>Farinelli</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Flotte</surname><given-names>T.J.</given-names></name>
+<name name-style="western"><surname>Grevelink</surname><given-names>J.M.</given-names></name>
+</person-group><article-title>Treatment of cafe au lait macules with lasers. A clinicopathologic correlation</article-title><source>Arch. Dermatol.</source><year>1995</year><volume>131</volume><fpage>1416</fpage><lpage>1420</lpage><pub-id pub-id-type="doi">10.1001/archderm.1995.01690240080013</pub-id><pub-id pub-id-type="pmid">7492131</pub-id></element-citation></ref><ref id="B16-jcm-14-03985"><label>16.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Alster</surname><given-names>T.S.</given-names></name>
+<name name-style="western"><surname>Williams</surname><given-names>C.M.</given-names></name>
+</person-group><article-title>Treatment of nevus of Ota by the Q-switched alexandrite laser</article-title><source>Dermatol. Surg.</source><year>1995</year><volume>21</volume><fpage>592</fpage><lpage>596</lpage><pub-id pub-id-type="doi">10.1111/j.1524-4725.1995.tb00512.x</pub-id><pub-id pub-id-type="pmid">7606368</pub-id></element-citation></ref><ref id="B17-jcm-14-03985"><label>17.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Tse</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Levine</surname><given-names>V.J.</given-names></name>
+<name name-style="western"><surname>McClain</surname><given-names>S.A.</given-names></name>
+<name name-style="western"><surname>Ashinoff</surname><given-names>R.</given-names></name>
+</person-group><article-title>The removal of cutaneous pigmented lesions with the Q-switched ruby laser and the Q-switched neodymium: Yttrium-aluminum-garnet laser. A comparative study</article-title><source>J. Dermatol. Surg. Oncol.</source><year>1994</year><volume>20</volume><fpage>795</fpage><lpage>800</lpage><pub-id pub-id-type="doi">10.1111/j.1524-4725.1994.tb03707.x</pub-id><pub-id pub-id-type="pmid">7798410</pub-id></element-citation></ref><ref id="B18-jcm-14-03985"><label>18.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Watanabe</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Takahashi</surname><given-names>H.</given-names></name>
+</person-group><article-title>Treatment of nevus of Ota with the Q-switched ruby laser</article-title><source>N. Engl. J. Med.</source><year>1994</year><volume>331</volume><fpage>1745</fpage><lpage>1750</lpage><pub-id pub-id-type="doi">10.1056/NEJM199412293312604</pub-id><pub-id pub-id-type="pmid">7984195</pub-id></element-citation></ref><ref id="B19-jcm-14-03985"><label>19.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kilmer</surname><given-names>S.L.</given-names></name>
+<name name-style="western"><surname>Wheeland</surname><given-names>R.G.</given-names></name>
+<name name-style="western"><surname>Goldberg</surname><given-names>D.J.</given-names></name>
+<name name-style="western"><surname>Anderson</surname><given-names>R.R.</given-names></name>
+</person-group><article-title>Treatment of epidermal pigmented lesions with the frequency-doubled Q-switched Nd:YAG laser. A controlled, single-impact, dose-response, multicenter trial</article-title><source>Arch. Dermatol.</source><year>1994</year><volume>130</volume><fpage>1515</fpage><lpage>1519</lpage><pub-id pub-id-type="doi">10.1001/archderm.1994.01690120051007</pub-id><pub-id pub-id-type="pmid">7986124</pub-id></element-citation></ref><ref id="B20-jcm-14-03985"><label>20.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Taylor</surname><given-names>C.R.</given-names></name>
+<name name-style="western"><surname>Anderson</surname><given-names>R.R.</given-names></name>
+</person-group><article-title>Treatment of benign pigmented epidermal lesions by Q-switched ruby laser</article-title><source>Int. J. Dermatol.</source><year>1993</year><volume>32</volume><fpage>908</fpage><lpage>912</lpage><pub-id pub-id-type="doi">10.1111/j.1365-4362.1993.tb01417.x</pub-id><pub-id pub-id-type="pmid">8125702</pub-id></element-citation></ref><ref id="B21-jcm-14-03985"><label>21.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Taylor</surname><given-names>C.R.</given-names></name>
+<name name-style="western"><surname>Flotte</surname><given-names>T.J.</given-names></name>
+<name name-style="western"><surname>Gange</surname><given-names>R.W.</given-names></name>
+<name name-style="western"><surname>Anderson</surname><given-names>R.R.</given-names></name>
+</person-group><article-title>Treatment of nevus of Ota by Q-switched ruby laser</article-title><source>J. Am. Acad. Dermatol.</source><year>1994</year><volume>30</volume><fpage>743</fpage><lpage>751</lpage><pub-id pub-id-type="doi">10.1016/S0190-9622(08)81505-8</pub-id><pub-id pub-id-type="pmid">8176014</pub-id></element-citation></ref><ref id="B22-jcm-14-03985"><label>22.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Fitzpatrick</surname><given-names>R.E.</given-names></name>
+<name name-style="western"><surname>Goldman</surname><given-names>M.P.</given-names></name>
+<name name-style="western"><surname>Ruiz-Esparza</surname><given-names>J.</given-names></name>
+</person-group><article-title>Laser treatment of benign pigmented epidermal lesions using a 300 nsecond pulse and 510 nm wavelength</article-title><source>J. Dermatol. Surg. Oncol.</source><year>1993</year><volume>19</volume><fpage>341</fpage><lpage>347</lpage><pub-id pub-id-type="doi">10.1111/j.1524-4725.1993.tb00355.x</pub-id><pub-id pub-id-type="pmid">8478473</pub-id></element-citation></ref><ref id="B23-jcm-14-03985"><label>23.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Grekin</surname><given-names>R.C.</given-names></name>
+<name name-style="western"><surname>Shelton</surname><given-names>R.M.</given-names></name>
+<name name-style="western"><surname>Geisse</surname><given-names>J.K.</given-names></name>
+<name name-style="western"><surname>Frieden</surname><given-names>I.</given-names></name>
+</person-group><article-title>510-nm pigmented lesion dye laser. Its characteristics and clinical uses</article-title><source>J. Dermatol. Surg. Oncol.</source><year>1993</year><volume>19</volume><fpage>380</fpage><lpage>387</lpage><pub-id pub-id-type="doi">10.1111/j.1524-4725.1993.tb00361.x</pub-id><pub-id pub-id-type="pmid">8478479</pub-id></element-citation></ref><ref id="B24-jcm-14-03985"><label>24.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Chang</surname><given-names>C.J.</given-names></name>
+<name name-style="western"><surname>Nelson</surname><given-names>J.S.</given-names></name>
+<name name-style="western"><surname>Achauer</surname><given-names>B.M.</given-names></name>
+</person-group><article-title>Q-switched ruby laser treatment of oculodermal melanosis (nevus of Ota)</article-title><source>Plast. Reconstr. Surg.</source><year>1996</year><volume>98</volume><fpage>784</fpage><lpage>790</lpage><pub-id pub-id-type="doi">10.1097/00006534-199610000-00004</pub-id><pub-id pub-id-type="pmid">8823014</pub-id></element-citation></ref><ref id="B25-jcm-14-03985"><label>25.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Somyos</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Boonchu</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Somsak</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Panadda</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Leopairut</surname><given-names>J.</given-names></name>
+</person-group><article-title>Copper vapour laser treatment of café-au-lait macules</article-title><source>Br. J. Dermatol.</source><year>1996</year><volume>135</volume><fpage>964</fpage><lpage>968</lpage><pub-id pub-id-type="doi">10.1046/j.1365-2133.1996.d01-1103.x</pub-id><pub-id pub-id-type="pmid">8977720</pub-id></element-citation></ref><ref id="B26-jcm-14-03985"><label>26.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Shimbashi</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Kamide</surname><given-names>R.</given-names></name>
+<name name-style="western"><surname>Hashimoto</surname><given-names>T.</given-names></name>
+</person-group><article-title>Long-term follow-up in treatment of solar lentigo and café-au-lait macules with Q-switched ruby laser</article-title><source>Aesthetic Plast. Surg.</source><year>1997</year><volume>21</volume><fpage>445</fpage><lpage>448</lpage><pub-id pub-id-type="doi">10.1007/s002669900155</pub-id><pub-id pub-id-type="pmid">9354611</pub-id></element-citation></ref><ref id="B27-jcm-14-03985"><label>27.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hisano</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Kasai</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Fukuzumi</surname><given-names>Y.</given-names></name>
+</person-group><article-title>An analysis of 114 patients with dermal melanocytosis on the trunk and extremities</article-title><source>Scand. J. Plast. Reconstr. Surg. Hand Surg.</source><year>1999</year><volume>33</volume><fpage>231</fpage><lpage>236</lpage><pub-id pub-id-type="doi">10.1080/02844319950159505</pub-id><pub-id pub-id-type="pmid">10450582</pub-id></element-citation></ref><ref id="B28-jcm-14-03985"><label>28.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kunachak</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Leelaudomlipi</surname><given-names>P.</given-names></name>
+</person-group><article-title>Q-switched Nd:YAG laser treatment for acquired bilateral nevus of ota-like maculae: A long-term follow-up</article-title><source>Lasers Surg. Med.</source><year>2000</year><volume>26</volume><fpage>376</fpage><lpage>379</lpage><pub-id pub-id-type="doi">10.1002/(SICI)1096-9101(2000)26:4&lt;376::AID-LSM5&gt;3.0.CO;2-J</pub-id><pub-id pub-id-type="pmid">10805942</pub-id></element-citation></ref><ref id="B29-jcm-14-03985"><label>29.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Moreno Arias</surname><given-names>G.A.</given-names></name>
+<name name-style="western"><surname>Ferrando</surname><given-names>J.</given-names></name>
+</person-group><article-title>Intense pulsed light for melanocytic lesions</article-title><source>Dermatol. Surg.</source><year>2001</year><volume>27</volume><fpage>397</fpage><lpage>400</lpage><pub-id pub-id-type="doi">10.1097/00042728-200104000-00016</pub-id><pub-id pub-id-type="pmid">11298715</pub-id></element-citation></ref><ref id="B30-jcm-14-03985"><label>30.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Levy</surname><given-names>J.L.</given-names></name>
+<name name-style="western"><surname>Mordon</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Pizzi-Anselme</surname><given-names>M.</given-names></name>
+</person-group><article-title>Treatment of individual café au lait macules with the Q-switched Nd:YAG: A clinicopathologic correlation</article-title><source>J. Cutan. Laser Ther.</source><year>1999</year><volume>1</volume><fpage>217</fpage><lpage>223</lpage><pub-id pub-id-type="doi">10.1080/14628839950516706</pub-id><pub-id pub-id-type="pmid">11360463</pub-id></element-citation></ref><ref id="B31-jcm-14-03985"><label>31.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Manuskiatti</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Sivayathorn</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Leelaudomlipi</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Fitzpatrick</surname><given-names>R.E.</given-names></name>
+</person-group><article-title>Treatment of acquired bilateral nevus of Ota-like macules (Hori’s nevus) using a combination of scanned carbon dioxide laser followed by Q-switched ruby laser</article-title><source>J. Am. Acad. Dermatol.</source><year>2003</year><volume>48</volume><fpage>584</fpage><lpage>591</lpage><pub-id pub-id-type="doi">10.1067/mjd.2003.193</pub-id><pub-id pub-id-type="pmid">12664023</pub-id></element-citation></ref><ref id="B32-jcm-14-03985"><label>32.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Momosawa</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Yoshimura</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Uchida</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Sato</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Aiba</surname><given-names>E.</given-names></name>
+<name name-style="western"><surname>Matsumoto</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Yamaoka</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Mihara</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Tsukamoto</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Harii</surname><given-names>K.</given-names></name>
+<etal/>
+</person-group><article-title>Combined therapy using Q-switched ruby laser and bleaching treatment with tretinoin and hydroquinone for acquired dermal melanocytosis</article-title><source>Dermatol. Surg.</source><year>2003</year><volume>29</volume><fpage>1001</fpage><lpage>1007</lpage><pub-id pub-id-type="doi">10.1046/j.1524-4725.2003.29291.x</pub-id><pub-id pub-id-type="pmid">12974695</pub-id></element-citation></ref><ref id="B33-jcm-14-03985"><label>33.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Downs</surname><given-names>A.M.</given-names></name>
+<name name-style="western"><surname>Rickard</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Palmer</surname><given-names>J.</given-names></name>
+</person-group><article-title>Laser treatment of benign pigmented lesions in children: Effective long-term benefits of the Q-switched frequency-doubled Nd:YAG and long-pulsed alexandrite lasers</article-title><source>Pediatr. Dermatol.</source><year>2004</year><volume>21</volume><fpage>88</fpage><lpage>90</lpage><pub-id pub-id-type="doi">10.1111/j.0736-8046.2004.21122.x</pub-id><pub-id pub-id-type="pmid">14871338</pub-id></element-citation></ref><ref id="B34-jcm-14-03985"><label>34.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Lee</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>Y.C.</given-names></name>
+<name name-style="western"><surname>Kang</surname><given-names>W.H.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>E.S.</given-names></name>
+</person-group><article-title>Comparison of characteristics of acquired bilateral nevus of Ota-like macules and nevus of Ota according to therapeutic outcome</article-title><source>J. Korean Med. Sci.</source><year>2004</year><volume>19</volume><fpage>554</fpage><lpage>559</lpage><pub-id pub-id-type="doi">10.3346/jkms.2004.19.4.554</pub-id><pub-id pub-id-type="pmid">15308847</pub-id><pub-id pub-id-type="pmcid">PMC2816890</pub-id></element-citation></ref><ref id="B35-jcm-14-03985"><label>35.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Trelles</surname><given-names>M.A.</given-names></name>
+<name name-style="western"><surname>Allones</surname><given-names>I.</given-names></name>
+<name name-style="western"><surname>Moreno-Arias</surname><given-names>G.A.</given-names></name>
+<name name-style="western"><surname>Vélez</surname><given-names>M.</given-names></name>
+</person-group><article-title>Becker’s naevus: A comparative study between erbium: YAG and Q-switched neodymium:YAG; clinical and histopathological findings</article-title><source>Br. J. Dermatol.</source><year>2005</year><volume>152</volume><fpage>308</fpage><lpage>313</lpage><pub-id pub-id-type="doi">10.1111/j.1365-2133.2004.06259.x</pub-id><pub-id pub-id-type="pmid">15727644</pub-id></element-citation></ref><ref id="B36-jcm-14-03985"><label>36.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kagami</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Asahina</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Watanabe</surname><given-names>R.</given-names></name>
+<name name-style="western"><surname>Mimura</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Shirai</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Hattori</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>Watanabe</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Tamaki</surname><given-names>K.</given-names></name>
+</person-group><article-title>Treatment of 153 Japanese patients with Q-switched alexandrite laser</article-title><source>Lasers Med. Sci.</source><year>2007</year><volume>22</volume><fpage>159</fpage><lpage>163</lpage><pub-id pub-id-type="doi">10.1007/s10103-006-0436-4</pub-id><pub-id pub-id-type="pmid">17225059</pub-id></element-citation></ref><ref id="B37-jcm-14-03985"><label>37.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Choi</surname><given-names>J.E.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>J.W.</given-names></name>
+<name name-style="western"><surname>Seo</surname><given-names>S.H.</given-names></name>
+<name name-style="western"><surname>Son</surname><given-names>S.W.</given-names></name>
+<name name-style="western"><surname>Ahn</surname><given-names>H.H.</given-names></name>
+<name name-style="western"><surname>Kye</surname><given-names>Y.C.</given-names></name>
+</person-group><article-title>Treatment of Becker’s nevi with a long-pulse alexandrite laser</article-title><source>Dermatol. Surg.</source><year>2009</year><volume>35</volume><fpage>1105</fpage><lpage>1108</lpage><pub-id pub-id-type="doi">10.1111/j.1524-4725.2009.01195.x</pub-id><pub-id pub-id-type="pmid">19438687</pub-id></element-citation></ref><ref id="B38-jcm-14-03985"><label>38.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Meesters</surname><given-names>A.A.</given-names></name>
+<name name-style="western"><surname>Wind</surname><given-names>B.S.</given-names></name>
+<name name-style="western"><surname>Kroon</surname><given-names>M.W.</given-names></name>
+<name name-style="western"><surname>Wolkerstorfer</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>van der Veen</surname><given-names>J.W.</given-names></name>
+<name name-style="western"><surname>Nieuweboer-Krobotová</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>van der Wal</surname><given-names>A.C.</given-names></name>
+<name name-style="western"><surname>Bos</surname><given-names>J.D.</given-names></name>
+<name name-style="western"><surname>Beek</surname><given-names>J.F.</given-names></name>
+</person-group><article-title>Ablative fractional laser therapy as treatment for Becker nevus: A randomized controlled pilot study</article-title><source>J. Am. Acad. Dermatol.</source><year>2011</year><volume>65</volume><fpage>1173</fpage><lpage>1179</lpage><pub-id pub-id-type="doi">10.1016/j.jaad.2010.07.049</pub-id><pub-id pub-id-type="pmid">21641077</pub-id></element-citation></ref><ref id="B39-jcm-14-03985"><label>39.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kroon</surname><given-names>M.W.</given-names></name>
+<name name-style="western"><surname>Wind</surname><given-names>B.S.</given-names></name>
+<name name-style="western"><surname>Meesters</surname><given-names>A.A.</given-names></name>
+<name name-style="western"><surname>Wolkerstorfer</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>van der Veen</surname><given-names>J.P.W.</given-names></name>
+<name name-style="western"><surname>Bos</surname><given-names>J.D.</given-names></name>
+<name name-style="western"><surname>Van der Wal</surname><given-names>A.C.</given-names></name>
+<name name-style="western"><surname>Beek</surname><given-names>J.F.</given-names></name>
+</person-group><article-title>Non-ablative 1550 nm fractional laser therapy not effective for erythema dyschromicum perstans and postinflammatory hyperpigmentation: A pilot study</article-title><source>J. Dermatol. Treat.</source><year>2012</year><volume>23</volume><fpage>339</fpage><lpage>344</lpage><pub-id pub-id-type="doi">10.3109/09546634.2011.565016</pub-id><pub-id pub-id-type="pmid">21756152</pub-id></element-citation></ref><ref id="B40-jcm-14-03985"><label>40.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Qian</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Lu</surname><given-names>Z.</given-names></name>
+</person-group><article-title>Treatment of café au lait macules in Chinese patients with a Q-switched 755-nm alexandrite laser</article-title><source>J. Dermatol. Treat.</source><year>2012</year><volume>23</volume><fpage>431</fpage><lpage>436</lpage><pub-id pub-id-type="doi">10.3109/09546634.2011.590790</pub-id><pub-id pub-id-type="pmid">21801096</pub-id></element-citation></ref><ref id="B41-jcm-14-03985"><label>41.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kar</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Gupta</surname><given-names>L.</given-names></name>
+</person-group><article-title>Treatment of nevus spilus with Q switched Nd:YAG laser</article-title><source>Indian J. Dermatol. Venereol. Leprol.</source><year>2013</year><volume>79</volume><fpage>243</fpage><lpage>245</lpage><pub-id pub-id-type="doi">10.4103/0378-6323.107650</pub-id><pub-id pub-id-type="pmid">23442469</pub-id></element-citation></ref><ref id="B42-jcm-14-03985"><label>42.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Felton</surname><given-names>S.J.</given-names></name>
+<name name-style="western"><surname>Al-Niaimi</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Ferguson</surname><given-names>J.E.</given-names></name>
+<name name-style="western"><surname>Madan</surname><given-names>V.</given-names></name>
+</person-group><article-title>Our perspective of the treatment of naevus of Ota with 1,064-, 755- and 532-nm wavelength lasers</article-title><source>Lasers Med. Sci.</source><year>2014</year><volume>29</volume><fpage>1745</fpage><lpage>1749</lpage><pub-id pub-id-type="doi">10.1007/s10103-013-1332-3</pub-id><pub-id pub-id-type="pmid">23640036</pub-id></element-citation></ref><ref id="B43-jcm-14-03985"><label>43.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Choi</surname><given-names>C.W.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>H.J.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>H.J.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>Y.H.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>W.S.</given-names></name>
+</person-group><article-title>Treatment of nevus of Ota using low fluence Q-switched Nd:YAG laser</article-title><source>Int. J. Dermatol.</source><year>2014</year><volume>53</volume><fpage>861</fpage><lpage>865</lpage><pub-id pub-id-type="doi">10.1111/ijd.12085</pub-id><pub-id pub-id-type="pmid">23834371</pub-id></element-citation></ref><ref id="B44-jcm-14-03985"><label>44.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Wu</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Zhu</surname><given-names>X.</given-names></name>
+<name name-style="western"><surname>Xu</surname><given-names>X.G.</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>H.D.</given-names></name>
+<name name-style="western"><surname>Li</surname><given-names>Y.H.</given-names></name>
+</person-group><article-title>An exploratory split-face study of a dual-wavelength laser system on erythromelanosis follicularis faciei in Chinese population</article-title><source>J. Eur. Acad. Dermatol. Venereol.</source><year>2014</year><volume>28</volume><fpage>1286</fpage><lpage>1291</lpage><pub-id pub-id-type="doi">10.1111/jdv.12249</pub-id><pub-id pub-id-type="pmid">24118351</pub-id></element-citation></ref><ref id="B45-jcm-14-03985"><label>45.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Sethuraman</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Sharma</surname><given-names>V.K.</given-names></name>
+<name name-style="western"><surname>Sreenivas</surname><given-names>V.</given-names></name>
+</person-group><article-title>Melanin Index in Assessing the Treatment Efficacy of 1064 nm Q Switched Nd-Yag Laser in Nevus of Ota</article-title><source>J. Cutan. Aesthet. Surg.</source><year>2013</year><volume>6</volume><fpage>189</fpage><lpage>193</lpage><pub-id pub-id-type="doi">10.4103/0974-2077.123398</pub-id><pub-id pub-id-type="pmid">24470713</pub-id><pub-id pub-id-type="pmcid">PMC3884881</pub-id></element-citation></ref><ref id="B46-jcm-14-03985"><label>46.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Piccolo</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Di Marcantonio</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Crisman</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Cannarozzo</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Sannino</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Chiricozzi</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Chimenti</surname><given-names>S.</given-names></name>
+</person-group><article-title>Unconventional use of intense pulsed light</article-title><source>BioMed Res. Int.</source><year>2014</year><volume>2014</volume><elocation-id>618206</elocation-id><pub-id pub-id-type="doi">10.1155/2014/618206</pub-id><pub-id pub-id-type="pmid">25276803</pub-id><pub-id pub-id-type="pmcid">PMC4167959</pub-id></element-citation></ref><ref id="B47-jcm-14-03985"><label>47.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kim</surname><given-names>H.-R.</given-names></name>
+<name name-style="western"><surname>Ha</surname><given-names>J.-M.</given-names></name>
+<name name-style="western"><surname>Park</surname><given-names>M.-S.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Seo</surname><given-names>Y.-J.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>C.-D.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>J.-H.</given-names></name>
+<name name-style="western"><surname>Im</surname><given-names>M.</given-names></name>
+</person-group><article-title>A low-fluence 1064-nm Q-switched neodymium-doped yttrium aluminium garnet laser for the treatment of café-au-lait macules</article-title><source>J. Am. Acad. Dermatol.</source><year>2015</year><volume>73</volume><fpage>477</fpage><lpage>483</lpage><pub-id pub-id-type="doi">10.1016/j.jaad.2015.06.002</pub-id><pub-id pub-id-type="pmid">26169691</pub-id></element-citation></ref><ref id="B48-jcm-14-03985"><label>48.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Chan</surname><given-names>J.C.</given-names></name>
+<name name-style="western"><surname>Shek</surname><given-names>S.Y.</given-names></name>
+<name name-style="western"><surname>Kono</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Yeung</surname><given-names>C.K.</given-names></name>
+<name name-style="western"><surname>Chan</surname><given-names>H.H.</given-names></name>
+</person-group><article-title>A retrospective analysis on the management of pigmented lesions using a picosecond 755-nm alexandrite laser in Asians</article-title><source>Lasers Surg. Med.</source><year>2016</year><volume>48</volume><fpage>23</fpage><lpage>29</lpage><pub-id pub-id-type="doi">10.1002/lsm.22443</pub-id><pub-id pub-id-type="pmid">26696500</pub-id></element-citation></ref><ref id="B49-jcm-14-03985"><label>49.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Levin</surname><given-names>M.K.</given-names></name>
+<name name-style="western"><surname>Ng</surname><given-names>E.</given-names></name>
+<name name-style="western"><surname>Bae</surname><given-names>Y.S.</given-names></name>
+<name name-style="western"><surname>Brauer</surname><given-names>J.A.</given-names></name>
+<name name-style="western"><surname>Geronemus</surname><given-names>R.G.</given-names></name>
+</person-group><article-title>Treatment of pigmentary disorders in patients with skin of color with a novel 755 nm picosecond, Q-switched ruby, and Q-switched Nd:YAG nanosecond lasers: A retrospective photographic review</article-title><source>Lasers Surg. Med.</source><year>2016</year><volume>48</volume><fpage>181</fpage><lpage>187</lpage><pub-id pub-id-type="doi">10.1002/lsm.22454</pub-id><pub-id pub-id-type="pmid">26922302</pub-id></element-citation></ref><ref id="B50-jcm-14-03985"><label>50.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Miyamoto</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Takiwaki</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Yamano</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Ahsan</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Nakanishi</surname><given-names>H.</given-names></name>
+</person-group><article-title>Color analysis of nevus of Ota for evaluation of treatment with a Q-switched alexandrite laser</article-title><source>Ski. Res. Technol.</source><year>1997</year><volume>3</volume><fpage>45</fpage><lpage>48</lpage><pub-id pub-id-type="doi">10.1111/j.1600-0846.1997.tb00159.x</pub-id><pub-id pub-id-type="pmid">27333173</pub-id></element-citation></ref><ref id="B51-jcm-14-03985"><label>51.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Ouchi</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Ishii</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Nishikawa</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Ishiko</surname><given-names>A.</given-names></name>
+</person-group><article-title>Acquired dermal melanocytosis of the face and extremities</article-title><source>Clin. Exp. Dermatol.</source><year>2016</year><volume>41</volume><fpage>643</fpage><lpage>647</lpage><pub-id pub-id-type="doi">10.1111/ced.12867</pub-id><pub-id pub-id-type="pmid">27338120</pub-id></element-citation></ref><ref id="B52-jcm-14-03985"><label>52.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Balaraman</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Ravanfar-Jordan</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Friedman</surname><given-names>P.M.</given-names></name>
+</person-group><article-title>Novel use of non-ablative fractional photothermolysis for café-au-lait macules in darker skin types</article-title><source>Lasers Surg. Med.</source><year>2017</year><volume>49</volume><fpage>84</fpage><lpage>87</lpage><pub-id pub-id-type="doi">10.1002/lsm.22535</pub-id><pub-id pub-id-type="pmid">27388906</pub-id></element-citation></ref><ref id="B53-jcm-14-03985"><label>53.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Ohshiro</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Ohshiro</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Sasaki</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Kishi</surname><given-names>K.</given-names></name>
+</person-group><article-title>Picosecond pulse duration laser treatment for dermal melanocytosis in Asians: A retrospective review</article-title><source>Laser Ther.</source><year>2016</year><volume>25</volume><fpage>99</fpage><lpage>104</lpage><pub-id pub-id-type="doi">10.5978/islsm.16-OR-07</pub-id><pub-id pub-id-type="pmid">27721561</pub-id><pub-id pub-id-type="pmcid">PMC4961675</pub-id></element-citation></ref><ref id="B54-jcm-14-03985"><label>54.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Tang</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Cheng</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Yang</surname><given-names>C.</given-names></name>
+<name name-style="western"><surname>Liu</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Sheng</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Li</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Yin</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Zhou</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Yang</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>X.</given-names></name>
+</person-group><article-title>Nevus spilus: Treatment with fractional CO<sub>2</sub> laser in combination with MedLite C6 laser: A preliminary study</article-title><source>Lasers Med. Sci.</source><year>2017</year><volume>32</volume><fpage>1659</fpage><lpage>1662</lpage><pub-id pub-id-type="doi">10.1007/s10103-016-2128-z</pub-id><pub-id pub-id-type="pmid">27987043</pub-id></element-citation></ref><ref id="B55-jcm-14-03985"><label>55.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Belkin</surname><given-names>D.A.</given-names></name>
+<name name-style="western"><surname>Neckman</surname><given-names>J.P.</given-names></name>
+<name name-style="western"><surname>Jeon</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Friedman</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Geronemus</surname><given-names>R.G.</given-names></name>
+</person-group><article-title>Response to Laser Treatment of Café au Lait Macules Based on Morphologic Features</article-title><source>JAMA Dermatol.</source><year>2017</year><volume>153</volume><fpage>1158</fpage><lpage>1161</lpage><pub-id pub-id-type="doi">10.1001/jamadermatol.2017.2807</pub-id><pub-id pub-id-type="pmid">28854299</pub-id><pub-id pub-id-type="pmcid">PMC5817474</pub-id></element-citation></ref><ref id="B56-jcm-14-03985"><label>56.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Al-Saif</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Al-Mekhadab</surname><given-names>E.</given-names></name>
+<name name-style="western"><surname>Al-Saif</surname><given-names>H.</given-names></name>
+</person-group><article-title>Efficacy and safety of short-pulse erbium: Yttrium aluminum garnet laser treatment of Becker’s nevus in Saudi patients: A pilot study</article-title><source>Int. J. Health Sci.</source><year>2017</year><volume>11</volume><fpage>14</fpage><lpage>17</lpage><pub-id pub-id-type="pmcid">PMC5604269</pub-id><pub-id pub-id-type="pmid">28936145</pub-id></element-citation></ref><ref id="B57-jcm-14-03985"><label>57.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Artzi</surname><given-names>O.</given-names></name>
+<name name-style="western"><surname>Mehrabi</surname><given-names>J.N.</given-names></name>
+<name name-style="western"><surname>Koren</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Niv</surname><given-names>R.</given-names></name>
+<name name-style="western"><surname>Lapidoth</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Levi</surname><given-names>A.</given-names></name>
+</person-group><article-title>Picosecond 532-nm neodymium-doped yttrium aluminium garnet laser-a novel and promising modality for the treatment of café-au-lait macules</article-title><source>Lasers Med. Sci.</source><year>2018</year><volume>33</volume><fpage>693</fpage><lpage>697</lpage><pub-id pub-id-type="doi">10.1007/s10103-017-2373-9</pub-id><pub-id pub-id-type="pmid">29098459</pub-id></element-citation></ref><ref id="B58-jcm-14-03985"><label>58.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Belkin</surname><given-names>D.A.</given-names></name>
+<name name-style="western"><surname>Jeon</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Weiss</surname><given-names>E.</given-names></name>
+<name name-style="western"><surname>Brauer</surname><given-names>J.A.</given-names></name>
+<name name-style="western"><surname>Geronemus</surname><given-names>R.G.</given-names></name>
+</person-group><article-title>Successful and safe use of Q-switched lasers in the treatment of nevus of Ota in children with phototypes IV-VI</article-title><source>Lasers Surg. Med.</source><year>2018</year><volume>50</volume><fpage>56</fpage><lpage>60</lpage><pub-id pub-id-type="doi">10.1002/lsm.22757</pub-id><pub-id pub-id-type="pmid">29131366</pub-id></element-citation></ref><ref id="B59-jcm-14-03985"><label>59.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Alegre-Sanchez</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Jiménez-Gómez</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>Moreno-Arrones</surname><given-names>Ó.M.</given-names></name>
+<name name-style="western"><surname>Fonda-Pascual</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Pérez-García</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Jaén-Olasolo</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Boixeda</surname><given-names>P.</given-names></name>
+</person-group><article-title>Treatment of flat and elevated pigmented disorders with a 755-nm alexandrite picosecond laser: Clinical and histological evaluation</article-title><source>Lasers Med. Sci.</source><year>2018</year><volume>33</volume><fpage>1827</fpage><lpage>1831</lpage><pub-id pub-id-type="doi">10.1007/s10103-018-2459-z</pub-id><pub-id pub-id-type="pmid">29423841</pub-id></element-citation></ref><ref id="B60-jcm-14-03985"><label>60.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Baek</surname><given-names>J.O.</given-names></name>
+<name name-style="western"><surname>Park</surname><given-names>I.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>K.R.</given-names></name>
+<name name-style="western"><surname>Ryu</surname><given-names>H.R.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>Y.R.</given-names></name>
+<name name-style="western"><surname>Hur</surname><given-names>H.</given-names></name>
+</person-group><article-title>High-fluence 1064-nm Q-Switched Nd:YAG laser: Safe and effective treatment of café-au-lait macules in Asian patients</article-title><source>J. Cosmet. Dermatol.</source><year>2018</year><volume>17</volume><fpage>380</fpage><lpage>384</lpage><pub-id pub-id-type="doi">10.1111/jocd.12432</pub-id><pub-id pub-id-type="pmid">29726114</pub-id></element-citation></ref><ref id="B61-jcm-14-03985"><label>61.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kung</surname><given-names>K.Y.</given-names></name>
+<name name-style="western"><surname>Shek</surname><given-names>S.Y.</given-names></name>
+<name name-style="western"><surname>Yeung</surname><given-names>C.K.</given-names></name>
+<name name-style="western"><surname>Chan</surname><given-names>H.H.</given-names></name>
+</person-group><article-title>Evaluation of the safety and efficacy of the dual wavelength picosecond laser for the treatment of benign pigmented lesions in Asians</article-title><source>Lasers Surg. Med.</source><year>2019</year><volume>51</volume><fpage>14</fpage><lpage>22</lpage><pub-id pub-id-type="doi">10.1002/lsm.23028</pub-id><pub-id pub-id-type="pmid">30357871</pub-id></element-citation></ref><ref id="B62-jcm-14-03985"><label>62.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Lin</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Liu</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Shi</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Geng</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Guo</surname><given-names>X.</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>F.</given-names></name>
+</person-group><article-title>Preliminary experience of the Q-switched 1064-nm neodymium:yttrium aluminum garnet laser in the treatment of Café-au-lait macules</article-title><source>J. Eur. Acad. Dermatol. Venereol.</source><year>2019</year><volume>33</volume><fpage>e185</fpage><lpage>e186</lpage><pub-id pub-id-type="doi">10.1111/jdv.15364</pub-id><pub-id pub-id-type="pmid">30472738</pub-id></element-citation></ref><ref id="B63-jcm-14-03985"><label>63.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zhang</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Chu</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Xu</surname><given-names>Z.</given-names></name>
+<name name-style="western"><surname>Sun</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Li</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Han</surname><given-names>X.</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>C.</given-names></name>
+<name name-style="western"><surname>Wei</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Liu</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Ma</surname><given-names>L.</given-names></name>
+</person-group><article-title>Treatment of Café-Au-Lait Spots Using Q-Switched Alexandrite Laser: Analysis of Clinical Characteristics of 471 Children in Mainland China</article-title><source>Lasers Surg. Med.</source><year>2019</year><volume>51</volume><fpage>694</fpage><lpage>700</lpage><pub-id pub-id-type="doi">10.1002/lsm.23097</pub-id><pub-id pub-id-type="pmid">31129919</pub-id><pub-id pub-id-type="pmcid">PMC6771696</pub-id></element-citation></ref><ref id="B64-jcm-14-03985"><label>64.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Alkhalifah</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Fransen</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Le Duff</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Lacour</surname><given-names>J.P.</given-names></name>
+<name name-style="western"><surname>Wolkerstorfer</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Passeron</surname><given-names>T.</given-names></name>
+</person-group><article-title>Laser treatment of epidermal nevi: A multicenter retrospective study with long-term follow-up</article-title><source>J. Am. Acad. Dermatol.</source><year>2020</year><volume>83</volume><fpage>1606</fpage><lpage>1615</lpage><pub-id pub-id-type="doi">10.1016/j.jaad.2019.06.013</pub-id><pub-id pub-id-type="pmid">31202870</pub-id></element-citation></ref><ref id="B65-jcm-14-03985"><label>65.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wu</surname><given-names>P.R.</given-names></name>
+<name name-style="western"><surname>Liu</surname><given-names>L.J.</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>Y.X.</given-names></name>
+<name name-style="western"><surname>Liu</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Lin</surname><given-names>X.X.</given-names></name>
+<name name-style="western"><surname>Ma</surname><given-names>G.</given-names></name>
+</person-group><article-title>Intense pulsed light treatment for Becker’s nevus</article-title><source>J. Dermatol. Treat.</source><year>2021</year><volume>32</volume><fpage>334</fpage><lpage>339</lpage><pub-id pub-id-type="doi">10.1080/09546634.2019.1656795</pub-id><pub-id pub-id-type="pmid">31416363</pub-id></element-citation></ref><ref id="B66-jcm-14-03985"><label>66.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Gu</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Yuan</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Li</surname><given-names>Y.-H.</given-names></name>
+<name name-style="western"><surname>Wu</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Gao</surname><given-names>X.-H.</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>H.-D.</given-names></name>
+</person-group><article-title>A retrospective study of FQSRL and IPL in the treatment of Café-au-lait macule</article-title><source>J. Dermatol. Treat.</source><year>2021</year><volume>32</volume><fpage>544</fpage><lpage>547</lpage><pub-id pub-id-type="doi">10.1080/09546634.2019.1687813</pub-id><pub-id pub-id-type="pmid">31689168</pub-id></element-citation></ref><ref id="B67-jcm-14-03985"><label>67.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bhari</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>Sharma</surname><given-names>V.K.</given-names></name>
+<name name-style="western"><surname>Singh</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Parihar</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Arava</surname><given-names>S.</given-names></name>
+</person-group><article-title>Effect of Q-switched Nd-YAG laser on the clinical, pigmentary, and immunological markers in patients with lichen planus pigmentosus: A pilot study</article-title><source>Dermatol. Ther.</source><year>2020</year><volume>33</volume><fpage>e13208</fpage><pub-id pub-id-type="doi">10.1111/dth.13208</pub-id><pub-id pub-id-type="pmid">31885158</pub-id></element-citation></ref><ref id="B68-jcm-14-03985"><label>68.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Mehrabi</surname><given-names>J.N.</given-names></name>
+<name name-style="western"><surname>Friedman</surname><given-names>O.</given-names></name>
+<name name-style="western"><surname>Al-Niaimi</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Artzi</surname><given-names>O.</given-names></name>
+</person-group><article-title>Retrospective photographic review of nontattoo indications treated by picosecond laser</article-title><source>J. Cosmet. Dermatol.</source><year>2020</year><volume>19</volume><fpage>612</fpage><lpage>621</lpage><pub-id pub-id-type="doi">10.1111/jocd.13285</pub-id><pub-id pub-id-type="pmid">32045107</pub-id></element-citation></ref><ref id="B69-jcm-14-03985"><label>69.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zhong</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Huang</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Yan</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Yang</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Man</surname><given-names>M.Q.</given-names></name>
+</person-group><article-title>The efficacy of intense pulsed light for Becker’s nevus: A retrospective analysis of 45 cases</article-title><source>J. Cosmet. Dermatol.</source><year>2021</year><volume>20</volume><fpage>466</fpage><lpage>471</lpage><pub-id pub-id-type="doi">10.1111/jocd.13558</pub-id><pub-id pub-id-type="pmid">32573892</pub-id></element-citation></ref><ref id="B70-jcm-14-03985"><label>70.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Ungaksornpairote</surname><given-names>C.</given-names></name>
+<name name-style="western"><surname>Manuskiatti</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Junsuwan</surname><given-names>N.</given-names></name>
+<name name-style="western"><surname>Wanitphakdeedecha</surname><given-names>R.</given-names></name>
+</person-group><article-title>A Prospective, Split-Face, Randomized Study Comparing Picosecond to Q-Switched Nd: YAG Laser for Treatment of Epidermal and Dermal Pigmented Lesions in Asians</article-title><source>Dermatol. Surg.</source><year>2020</year><volume>46</volume><fpage>1671</fpage><lpage>1675</lpage><pub-id pub-id-type="doi">10.1097/DSS.0000000000002486</pub-id><pub-id pub-id-type="pmid">32604235</pub-id></element-citation></ref><ref id="B71-jcm-14-03985"><label>71.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zhong</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Huang</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Yan</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Yang</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Man</surname><given-names>M.Q.</given-names></name>
+</person-group><article-title>755-nm Q-switched alexandrite laser does not markedly benefit Becker’s nevus: A retrospective analysis of 59 cases</article-title><source>Lasers Med. Sci.</source><year>2021</year><volume>36</volume><fpage>699</fpage><lpage>702</lpage><pub-id pub-id-type="doi">10.1007/s10103-020-03115-x</pub-id><pub-id pub-id-type="pmid">32770301</pub-id></element-citation></ref><ref id="B72-jcm-14-03985"><label>72.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Cen</surname><given-names>Q.</given-names></name>
+<name name-style="western"><surname>Gu</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Luo</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Shang</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Rao</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Zhu</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Han</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Yu</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Liu</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Wu</surname><given-names>X.</given-names></name>
+<etal/>
+</person-group><article-title>Comparative Effectiveness of 755-nm Picosecond Laser, 755- and 532-nm Nanosecond Lasers for Treatment of Café-au-Lait Macules (CALMs): A Randomized, Split-Lesion Clinical Trial</article-title><source>Lasers Surg. Med.</source><year>2021</year><volume>53</volume><fpage>435</fpage><lpage>442</lpage><pub-id pub-id-type="doi">10.1002/lsm.23316</pub-id><pub-id pub-id-type="pmid">32896932</pub-id></element-citation></ref><ref id="B73-jcm-14-03985"><label>73.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kim</surname><given-names>S.M.</given-names></name>
+<name name-style="western"><surname>Hwang</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Almurayshid</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Park</surname><given-names>M.Y.</given-names></name>
+<name name-style="western"><surname>Oh</surname><given-names>S.H.</given-names></name>
+</person-group><article-title>Non-Ablative 1927 nm Fractional Thulium Fiber Laser: New, Promising Treatment Modality for Riehl’s Melanosis</article-title><source>Lasers Surg. Med.</source><year>2021</year><volume>53</volume><fpage>640</fpage><lpage>646</lpage><pub-id pub-id-type="doi">10.1002/lsm.23341</pub-id><pub-id pub-id-type="pmid">33259661</pub-id></element-citation></ref><ref id="B74-jcm-14-03985"><label>74.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zhuang</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Huang</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Shen</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Yang</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Jiang</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Yao</surname><given-names>Z.</given-names></name>
+<name name-style="western"><surname>Yu</surname><given-names>X.</given-names></name>
+</person-group><article-title>Comparison of the efficacy and safety between a low-fluence 1064-nm Q-switched neodymium-doped yttrium aluminum garnet laser and a conventional Q-switched 532-nm laser for the treatment of cafe-au-lait macules in 40 Chinese children: A prospective, randomized, parallel-controlled, evaluator-blinded trial</article-title><source>Lasers Med. Sci.</source><year>2022</year><volume>37</volume><fpage>279</fpage><lpage>286</lpage><pub-id pub-id-type="doi">10.1007/s10103-021-03245-w</pub-id><pub-id pub-id-type="pmid">33442853</pub-id></element-citation></ref><ref id="B75-jcm-14-03985"><label>75.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Al-Bakaa</surname><given-names>M.K.</given-names></name>
+<name name-style="western"><surname>Al-Dhalimi</surname><given-names>M.A.</given-names></name>
+<name name-style="western"><surname>Dube</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Khalaf</surname><given-names>F.K.</given-names></name>
+</person-group><article-title>Evaluating the Roles of Different Types of Laser Therapy in Becker’s Nevus Treatment</article-title><source>J. Clin. Med.</source><year>2022</year><volume>11</volume><elocation-id>4230</elocation-id><pub-id pub-id-type="doi">10.3390/jcm11144230</pub-id><pub-id pub-id-type="pmid">35887993</pub-id><pub-id pub-id-type="pmcid">PMC9324390</pub-id></element-citation></ref><ref id="B76-jcm-14-03985"><label>76.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Cen</surname><given-names>Q.</given-names></name>
+<name name-style="western"><surname>Zhu</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Zhou</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Yu</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Wu</surname><given-names>X.</given-names></name>
+<name name-style="western"><surname>Liu</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Ma</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Luo</surname><given-names>L.</given-names></name>
+<name name-style="western"><surname>Lin</surname><given-names>X.</given-names></name>
+</person-group><article-title>Comparison of the safety and efficacy of low fluence Q-switched 1064-nm and conventional Q-Switched 755-nm lasers in the treatment of café-au-lait macules: A prospective self-controlled trial</article-title><source>Lasers Surg. Med.</source><year>2022</year><volume>54</volume><fpage>1051</fpage><lpage>1059</lpage><pub-id pub-id-type="doi">10.1002/lsm.23594</pub-id><pub-id pub-id-type="pmid">36084202</pub-id></element-citation></ref><ref id="B77-jcm-14-03985"><label>77.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kubicki</surname><given-names>S.L.</given-names></name>
+<name name-style="western"><surname>Guo</surname><given-names>E.L.</given-names></name>
+<name name-style="western"><surname>Richmond</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Friedman</surname><given-names>P.M.</given-names></name>
+</person-group><article-title>Treatment of Nevus of Ota in Black patients with the 1064 nm QS or picosecond laser and nonablative fractional photothermolysis</article-title><source>Lasers Surg. Med.</source><year>2023</year><volume>55</volume><fpage>67</fpage><lpage>72</lpage><pub-id pub-id-type="doi">10.1002/lsm.23597</pub-id><pub-id pub-id-type="pmid">36124432</pub-id></element-citation></ref><ref id="B78-jcm-14-03985"><label>78.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Imagawa</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Kono</surname><given-names>T.</given-names></name>
+<name name-style="western"><surname>Hanai</surname><given-names>U.</given-names></name>
+<name name-style="western"><surname>Groff</surname><given-names>W.F.</given-names></name>
+<name name-style="western"><surname>Komaba</surname><given-names>C.</given-names></name>
+<name name-style="western"><surname>Tsunoda</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Nemoto</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Akamatsu</surname><given-names>T.</given-names></name>
+</person-group><article-title>Prospective comparison study of a 550 picosecond 755 nm laser vs a 50 ns 755 nm laser in the treatment of nevus of Ota</article-title><source>Lasers Med. Sci.</source><year>2023</year><volume>38</volume><fpage>55</fpage><pub-id pub-id-type="doi">10.1007/s10103-023-03721-5</pub-id><pub-id pub-id-type="pmid">36697738</pub-id></element-citation></ref><ref id="B79-jcm-14-03985"><label>79.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Alajlan</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Alsuwaidan</surname><given-names>S.</given-names></name>
+</person-group><article-title>Efficacy of non-ablative 1927-nm fractional thulium fiber laser for the treatment of Becker’s nevus: Intra- and interobserver agreement study</article-title><source>Lasers Surg. Med.</source><year>2023</year><volume>55</volume><fpage>547</fpage><lpage>554</lpage><pub-id pub-id-type="doi">10.1002/lsm.23670</pub-id><pub-id pub-id-type="pmid">37087675</pub-id></element-citation></ref><ref id="B80-jcm-14-03985"><label>80.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kim</surname><given-names>Y.H.</given-names></name>
+<name name-style="western"><surname>Park</surname><given-names>Y.J.</given-names></name>
+<name name-style="western"><surname>Baek</surname><given-names>D.J.</given-names></name>
+<name name-style="western"><surname>Kwon</surname><given-names>J.E.</given-names></name>
+<name name-style="western"><surname>Kang</surname><given-names>H.Y.</given-names></name>
+</person-group><article-title>A novel treatment for Riehl’s melanosis targeting both dermal melanin and vessels</article-title><source>Photodermatol. Photoimmunol. Photomed.</source><year>2023</year><volume>39</volume><fpage>613</fpage><lpage>619</lpage><pub-id pub-id-type="doi">10.1111/phpp.12907</pub-id><pub-id pub-id-type="pmid">37612856</pub-id></element-citation></ref><ref id="B81-jcm-14-03985"><label>81.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Shin</surname><given-names>J.-O.</given-names></name>
+<name name-style="western"><surname>Roh</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Shin</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>H.-S.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>B.-S.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>M.-B.</given-names></name>
+<name name-style="western"><surname>Ko</surname><given-names>H.-C.</given-names></name>
+</person-group><article-title>High-fluence 1064nm Q-switched Nd:YAG laser treatment for ectopic Mongolian spot</article-title><source>J. Dermatol. Treat.</source><year>2023</year><volume>34</volume><fpage>2255057</fpage><pub-id pub-id-type="doi">10.1080/09546634.2023.2255057</pub-id><pub-id pub-id-type="pmid">37781886</pub-id></element-citation></ref><ref id="B82-jcm-14-03985"><label>82.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Fernandez</surname><given-names>J.K.</given-names></name>
+<name name-style="western"><surname>Guo</surname><given-names>E.L.</given-names></name>
+<name name-style="western"><surname>Richmond</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Friedman</surname><given-names>P.M.</given-names></name>
+</person-group><article-title>The 730 nm picosecond titanium sapphire laser for treatment of café-au-lait macules in all skin types</article-title><source>Lasers Surg. Med.</source><year>2024</year><volume>56</volume><fpage>257</fpage><lpage>262</lpage><pub-id pub-id-type="doi">10.1002/lsm.23769</pub-id><pub-id pub-id-type="pmid">38414118</pub-id></element-citation></ref><ref id="B83-jcm-14-03985"><label>83.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Swali</surname><given-names>R.N.</given-names></name>
+<name name-style="western"><surname>Estupiñan</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Guo</surname><given-names>E.L.</given-names></name>
+<name name-style="western"><surname>Richmond</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Friedman</surname><given-names>P.M.</given-names></name>
+</person-group><article-title>Efficacy of 785-nm Picosecond Titanium Sapphire Laser for Treatment of Brown Nevus of Ota Lesions in FST II-V: A Retrospective Analysis</article-title><source>Dermatol. Surg.</source><year>2024</year><volume>50</volume><fpage>1046</fpage><lpage>1049</lpage><pub-id pub-id-type="doi">10.1097/DSS.0000000000004267</pub-id><pub-id pub-id-type="pmid">38889079</pub-id></element-citation></ref><ref id="B84-jcm-14-03985"><label>84.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hur</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Baek</surname><given-names>J.O.</given-names></name>
+<name name-style="western"><surname>Joo</surname><given-names>J.S.</given-names></name>
+<name name-style="western"><surname>Jung</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>Y.R.</given-names></name>
+<name name-style="western"><surname>Choi</surname><given-names>S.J.</given-names></name>
+<name name-style="western"><surname>Shim</surname><given-names>D.T.</given-names></name>
+</person-group><article-title>The treatment of infantile giant café au lait spot using golden parameter therapy with a high fluence 1064-nm Q-switched Nd: YAG laser</article-title><source>J. Dermatol. Treat.</source><year>2024</year><volume>35</volume><fpage>2390081</fpage><pub-id pub-id-type="doi">10.1080/09546634.2024.2390081</pub-id><pub-id pub-id-type="pmid">39134061</pub-id></element-citation></ref><ref id="B85-jcm-14-03985"><label>85.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Han</surname><given-names>H.T.</given-names></name>
+<name name-style="western"><surname>Park</surname><given-names>J.J.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>J.S.</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>S.H.</given-names></name>
+</person-group><article-title>Nevus Spilus, Partial Unilateral Lentiginosis, and Linear and Whorled Nevoid Hypermelanosis: A Comparison of Clinical Features, Course, and Treatment Response</article-title><source>Acta Derm. Venereol.</source><year>2024</year><volume>104</volume><fpage>adv40565</fpage><pub-id pub-id-type="doi">10.2340/actadv.v104.40565</pub-id><pub-id pub-id-type="pmid">39175455</pub-id><pub-id pub-id-type="pmcid">PMC11358838</pub-id></element-citation></ref><ref id="B86-jcm-14-03985"><label>86.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Mhatre</surname><given-names>M.A.</given-names></name>
+<name name-style="western"><surname>Malkud</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Mysore</surname><given-names>V.</given-names></name>
+</person-group><article-title>Efficacy and safety of Q-switched Nd:YAG laser in the treatment of facial pigmentary lesions: A retrospective observational study</article-title><source>Iran. J. Dermatol.</source><year>2021</year><volume>24</volume><fpage>24</fpage><lpage>31</lpage><pub-id pub-id-type="doi">10.22034/ijd.2021.128947</pub-id></element-citation></ref><ref id="B87-jcm-14-03985"><label>87.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hamzah</surname><given-names>M.</given-names></name>
+</person-group><article-title>The application of laser beam in various skin diseases</article-title><source>Med. J. Indones.</source><year>1995</year><volume>4</volume><fpage>105</fpage><pub-id pub-id-type="doi">10.13181/mji.v4i2.901</pub-id></element-citation></ref><ref id="B88-jcm-14-03985"><label>88.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Sari</surname><given-names>I.W.</given-names></name>
+<name name-style="western"><surname>Kurniawati</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Diba</surname><given-names>S.</given-names></name>
+</person-group><article-title>Comparison among Intense Pulsed Light, Alexandrite, and Long-Pulsed Neodymium-Doped Yttrium Aluminum Garnet 1064 Nm Lasers for Lower Leg Hair Removal: Case Series</article-title><source>Int. J. Trichology</source><year>2023</year><volume>15</volume><fpage>197</fpage><lpage>203</lpage><pub-id pub-id-type="doi">10.4103/ijt.ijt_110_21</pub-id><pub-id pub-id-type="pmid">39170086</pub-id><pub-id pub-id-type="pmcid">PMC11335051</pub-id></element-citation></ref><ref id="B89-jcm-14-03985"><label>89.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Jaalouk</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Algarin</surname><given-names>Y.A.</given-names></name>
+<name name-style="western"><surname>Pulumati</surname><given-names>A.</given-names></name>
+<name name-style="western"><surname>Humeda</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Nouri</surname><given-names>K.</given-names></name>
+</person-group><article-title>Lasers for the treatment of nail psoriasis: A systematic review</article-title><source>Int. J. Dermatol.</source><year>2024</year><volume>63</volume><fpage>1484</fpage><lpage>1494</lpage><pub-id pub-id-type="doi">10.1111/ijd.17304</pub-id><pub-id pub-id-type="pmid">38858829</pub-id></element-citation></ref><ref id="B90-jcm-14-03985"><label>90.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Guo</surname><given-names>Z.-Z.</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>Z.-C.</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>D.</given-names></name>
+<name name-style="western"><surname>Ge</surname><given-names>L.-L.</given-names></name>
+<name name-style="western"><surname>Li</surname><given-names>Y.-H.</given-names></name>
+<name name-style="western"><surname>Gu</surname><given-names>Y.-H.</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>W.</given-names></name>
+<name name-style="western"><surname>Wei</surname><given-names>C.-J.</given-names></name>
+<name name-style="western"><surname>Gu</surname><given-names>B.</given-names></name>
+<name name-style="western"><surname>Yao</surname><given-names>M.</given-names></name>
+<etal/>
+</person-group><article-title>Laser treatment for Cafe-au-lait Macules: A systematic review and meta-analysis</article-title><source>Eur. J. Med. Res.</source><year>2023</year><volume>28</volume><fpage>185</fpage><pub-id pub-id-type="doi">10.1186/s40001-023-01143-1</pub-id><pub-id pub-id-type="pmid">37291616</pub-id><pub-id pub-id-type="pmcid">PMC10249291</pub-id></element-citation></ref><ref id="B91-jcm-14-03985"><label>91.</label><element-citation publication-type="book"><person-group person-group-type="author">
+<name name-style="western"><surname>Jha</surname><given-names>S.K.</given-names></name>
+<name name-style="western"><surname>Mendez</surname><given-names>M.D.</given-names></name>
+</person-group><article-title>Cafe Au Lait Macules</article-title><source>StatPearls</source><publisher-name>StatPearls Publishing</publisher-name><publisher-loc>Treasure Island, FL, USA</publisher-loc><year>2023</year><comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/books/NBK557492/" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/books/NBK557492/</ext-link></comment><date-in-citation content-type="access-date" iso-8601-date="2025-01-01">(accessed on 1 January 2025)</date-in-citation><pub-id pub-id-type="pmid">32491424</pub-id></element-citation></ref><ref id="B92-jcm-14-03985"><label>92.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Isedeh</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Kohli</surname><given-names>I.</given-names></name>
+<name name-style="western"><surname>Al-Jamal</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Agbai</surname><given-names>O.</given-names></name>
+<name name-style="western"><surname>Chaffins</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Devpura</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Mahan</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Vanderover</surname><given-names>G.</given-names></name>
+<name name-style="western"><surname>Lim</surname><given-names>H.</given-names></name>
+<name name-style="western"><surname>Matsui</surname><given-names>M.</given-names></name>
+<etal/>
+</person-group><article-title>An in vivo model for postinflammatory hyperpigmentation: An analysis of histological, spectroscopic, colorimetric and clinical traits</article-title><source>Br. J. Dermatol.</source><year>2016</year><volume>174</volume><fpage>862</fpage><lpage>868</lpage><pub-id pub-id-type="doi">10.1111/bjd.14184</pub-id><pub-id pub-id-type="pmid">26663029</pub-id></element-citation></ref><ref id="B93-jcm-14-03985"><label>93.</label><element-citation publication-type="book"><person-group person-group-type="author">
+<name name-style="western"><surname>Prohaska</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Hohman</surname><given-names>M.H.</given-names></name>
+</person-group><article-title>Laser Complications</article-title><source>StatPearls</source><publisher-name>StatPearls Publishing</publisher-name><publisher-loc>Treasure Island, FL, USA</publisher-loc><year>2023</year><comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/books/NBK532248/" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/books/NBK532248/</ext-link></comment><date-in-citation content-type="access-date" iso-8601-date="2025-01-01">(accessed on 1 January 2025)</date-in-citation><pub-id pub-id-type="pmid">30335281</pub-id></element-citation></ref><ref id="B94-jcm-14-03985"><label>94.</label><element-citation publication-type="book"><person-group person-group-type="author">
+<name name-style="western"><surname>Agarwal</surname><given-names>P.</given-names></name>
+<name name-style="western"><surname>Patel</surname><given-names>B.C.</given-names></name>
+</person-group><article-title>Nevus of Ota and Ito</article-title><source>StatPearls</source><publisher-name>StatPearls Publishing</publisher-name><publisher-loc>Treasure Island, FL, USA</publisher-loc><year>2023</year><comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/books/NBK560574/" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/books/NBK560574/</ext-link></comment><date-in-citation content-type="access-date" iso-8601-date="2025-01-01">(accessed on 1 January 2025)</date-in-citation><pub-id pub-id-type="pmid">32809409</pub-id></element-citation></ref><ref id="B95-jcm-14-03985"><label>95.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hori</surname><given-names>Y.</given-names></name>
+<name name-style="western"><surname>Kawashima</surname><given-names>M.</given-names></name>
+<name name-style="western"><surname>Oohara</surname><given-names>K.</given-names></name>
+<name name-style="western"><surname>Kukita</surname><given-names>A.</given-names></name>
+</person-group><article-title>Acquired, bilateral nevus of Ota-like macules</article-title><source>J. Am. Acad. Dermatol.</source><year>1984</year><volume>10</volume><fpage>961</fpage><lpage>964</lpage><pub-id pub-id-type="doi">10.1016/S0190-9622(84)80313-8</pub-id><pub-id pub-id-type="pmid">6736340</pub-id></element-citation></ref><ref id="B96-jcm-14-03985"><label>96.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Trelles</surname><given-names>M.A.</given-names></name>
+<name name-style="western"><surname>Mordon</surname><given-names>S.</given-names></name>
+<name name-style="western"><surname>Svaasand</surname><given-names>L.O.</given-names></name>
+<name name-style="western"><surname>Mellor</surname><given-names>T.K.</given-names></name>
+<name name-style="western"><surname>Rigau</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Garcia</surname><given-names>L.</given-names></name>
+</person-group><article-title>The origin and role of erythema after carbon dioxide laser resurfacing. A clinical and histological study</article-title><source>Dermatol. Surg.</source><year>1998</year><volume>24</volume><fpage>25</fpage><lpage>29</lpage><pub-id pub-id-type="doi">10.1111/j.1524-4725.1998.tb04047.x</pub-id><pub-id pub-id-type="pmid">9464284</pub-id></element-citation></ref><ref id="B97-jcm-14-03985"><label>97.</label><element-citation publication-type="book"><person-group person-group-type="author">
+<name name-style="western"><surname>Kaliyadan</surname><given-names>F.</given-names></name>
+<name name-style="western"><surname>Ashique</surname><given-names>K.T.</given-names></name>
+</person-group><article-title>Becker Melanosis</article-title><source>StatPearls</source><publisher-name>StatPearls Publishing</publisher-name><publisher-loc>Treasure Island, FL, USA</publisher-loc><year>2022</year><comment>Available online: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/books/NBK435999/" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/books/NBK435999/</ext-link></comment><date-in-citation content-type="access-date" iso-8601-date="2025-01-01">(accessed on 1 January 2025)</date-in-citation><pub-id pub-id-type="pmid">28613770</pub-id></element-citation></ref><ref id="B98-jcm-14-03985"><label>98.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zhou</surname><given-names>Y.J.</given-names></name>
+<name name-style="western"><surname>Zheng</surname><given-names>D.L.</given-names></name>
+<name name-style="western"><surname>Hamblin</surname><given-names>M.R.</given-names></name>
+<name name-style="western"><surname>Xu</surname><given-names>Y.D.</given-names></name>
+<name name-style="western"><surname>Wen</surname><given-names>X.</given-names></name>
+</person-group><article-title>An update on Becker’s nevus: Pathogenesis and treatment</article-title><source>Dermatol. Ther.</source><year>2022</year><volume>35</volume><fpage>e15548</fpage><pub-id pub-id-type="doi">10.1111/dth.15548</pub-id><pub-id pub-id-type="pmid">35502558</pub-id></element-citation></ref><ref id="B99-jcm-14-03985"><label>99.</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zhang</surname><given-names>J.</given-names></name>
+<name name-style="western"><surname>Xu</surname><given-names>Q.</given-names></name>
+<name name-style="western"><surname>Deng</surname><given-names>D.</given-names></name>
+</person-group><article-title>Genetic and phenotypic diversities of nevus spilus phenotypes: Case series and a proposed diagnostic algorithm</article-title><source>Clin. Genet.</source><year>2023</year><volume>104</volume><fpage>593</fpage><lpage>597</lpage><pub-id pub-id-type="doi">10.1111/cge.14402</pub-id><pub-id pub-id-type="pmid">37501405</pub-id></element-citation></ref></ref-list></back><floats-group><fig position="float" id="jcm-14-03985-f001" orientation="portrait"><label>Figure 1</label><caption><p>PRISMA flowchart: outline of extracted data, presented as a PRISMA flowchart. * All records were reviewed by authors A.D.Z. and M.L. who cross-referenced selected articles to ensure data extraction was equivalent across individuals.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="jcm-14-03985-g001.jpg"><?image-name jcm-14-03985-g001.jpg?><?image-size 86200?><?image-md5 302a3f6232d25e005b78fd22f0697228?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 3119?><?image-original-width 2849?><?image-scaled-height 779?><?image-scaled-width 712?><?image-cloudpmc-urn urn:cdn:blobs/8b69/12156075/302a3f6232d2/jcm-14-03985-g001.jpg?><?thumb-name jcm-14-03985-g001.gif?><?thumb-size 6954?><?thumb-md5 dadde25f6b15dd99e0256032c5bac3e6?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 109?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/8b69/12156075/dadde25f6b15/jcm-14-03985-g001.gif?></graphic></fig><table-wrap position="float" id="jcm-14-03985-t001" orientation="portrait"><object-id pub-id-type="pii">jcm-14-03985-t001_Table 1</object-id><label>Table 1</label><caption><p>Efficacy of laser treatment in café-au-lait macules (CALMs): efficacy of laser treatment alongside FST distribution and side effect profile.</p></caption><table frame="hsides" rules="groups"><thead><tr><th align="left" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">Laser</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">N (%)</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">FST</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">N (%)</th></tr></thead><tbody><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Nd:YAG</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">17 (48.57%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">I</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">6 (17.14%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">15 (88.23%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">II</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">9 (25.71%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (11.76%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">III</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">13 (37.14%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Q-Switched Ruby</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">6 (17.14)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">IV</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">15 (42.86%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">6 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">V</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (11.43%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">VI</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (5.71%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Alexandrite PicoWay</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">6 (17.14%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">FST not Documented</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">18 (51.43%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">5 (83.33%)</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>Side Effects</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>N (%)</bold>
+</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (16.67%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Hyperpigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">15 (42.86%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Q-Switched Alexandrite</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">5 (14.29%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Hypopigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">12 (34.43%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">5 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Erythema</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">9 (25.71%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Crusting</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">7 (20%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>PDL</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (8.57%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Scaring</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">5 (14.29%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Pain</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">5 (14.29%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Blistering</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">5 (14.29%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>IPL</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (5.71%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Edema</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">5 (14.29%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (50%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Depigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (5.71%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (50%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Uneven pigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (5.71%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Copper Vapor</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (2.86%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Textural Changes</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (2.86%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Textural Changes</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (2.86%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td rowspan="10" colspan="2" align="center" valign="middle" style="border-bottom:solid thin">
+</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Erbium:YAG</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (2.86%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Monoline Argon</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (2.86%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Fractional</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (2.86%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td></tr><tr><td align="right" valign="middle" style="border-bottom:solid thin" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" style="border-bottom:solid thin" rowspan="1" colspan="1">0 (0%)</td></tr></tbody></table><table-wrap-foot><fn><p><bold>Note:</bold> Laser treatment was classified as successful if the study reported statistically significant improvement or if more than 50% of treated patients demonstrated clinical improvement.</p></fn></table-wrap-foot></table-wrap><table-wrap position="float" id="jcm-14-03985-t002" orientation="portrait"><object-id pub-id-type="pii">jcm-14-03985-t002_Table 2</object-id><label>Table 2</label><caption><p>Efficacy of laser treatment in nevus of Ota (NOA), acquired bilateral nevus of Ota-like macules (ABNOM), or Hori’s nevus: efficacy of laser treatment alongside FST distribution and side effect profile.</p></caption><table frame="hsides" rules="groups"><thead><tr><th align="left" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">Laser</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">N (%)</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">FST</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">N (%)</th></tr></thead><tbody><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Nd:YAG</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>12 (41.14%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">I</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (6.90%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">11 (91.67%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">II</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (13.79%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (8.33%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">III</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">11 (37.93%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Q-Switched Ruby</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>9 (31.03%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">IV</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">16 (55.17%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">8 (88.89%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">V</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">10 (34.48%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (11.11%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">VI</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (13.79%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Alexandrite PicoWay</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>7 (24.14%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">FST not Documented</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">13 (44.83%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">6 (85.57%)</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>Side Effects</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>N (%)</bold>
+</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (14.29%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Hyperpigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">13 (44.83%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Q-Switched Alex</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>6 (20.69%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Erythema</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">10 (34.48%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">6 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Hypopigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">9 (31.03%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Pain</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">7 (24.14%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>CO<sub>2</sub></bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>1 (3.45%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Edema</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">6 (20.69%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Crusting</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">6 (20.69%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Depigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (10.34%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Argon</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>1 (3.45%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Blistering</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (10.34%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Petechiae</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (10.34%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Superficial erosions</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (6.90%)</td></tr><tr><td align="center" valign="middle" style="border-bottom:solid thin" rowspan="1" colspan="1">
+</td><td align="center" valign="middle" style="border-bottom:solid thin" rowspan="1" colspan="1">
+</td><td align="right" valign="middle" style="border-bottom:solid thin" rowspan="1" colspan="1">
+<italic toggle="yes">Punctate Hemorrhage</italic>
+</td><td align="center" valign="middle" style="border-bottom:solid thin" rowspan="1" colspan="1">2 (6.90%)</td></tr></tbody></table><table-wrap-foot><fn><p><bold>Note:</bold> Laser treatment was classified as successful if the study reported statistically significant improvement or if more than 50% of treated patients demonstrated clinical improvement.</p></fn></table-wrap-foot></table-wrap><table-wrap position="float" id="jcm-14-03985-t003" orientation="portrait"><object-id pub-id-type="pii">jcm-14-03985-t003_Table 3</object-id><label>Table 3</label><caption><p>Efficacy of laser treatment in Becker’s nevus (BN): efficacy of laser treatment alongside FST distribution and side effect profile.</p></caption><table frame="hsides" rules="groups"><thead><tr><th align="left" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">Laser</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">N (%)</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">FST</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">N (%)</th></tr></thead><tbody><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Nd:YAG</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>5 (25%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">I</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (5%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">5 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">II</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (20%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">III</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">9 (45%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>IPL</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>4 (20%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">IV</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">10 (50%</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (75%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">V</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (20%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (25%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">VI</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (5%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Q-Switched Alex</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>3 (15%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">FST not Documented</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">9 (45%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (33.33%)</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>Side Effects</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>N (%)</bold>
+</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (66.67%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Hyperpigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">9 (45%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Erbium:YAG</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>3 (15%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Erythema</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">9 (45%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Hypopigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">7 (35%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Crusting</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (20%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Q-Switched Ruby</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>2 (10%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Scaring</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (20%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Blistering</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (20%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Pain</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (15%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Long Pulse Alex</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>2 (10%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Edema</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (15%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (50%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Textural changes</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (15%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (50%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Folliculitis</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (5%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Alexandrite PicoWay</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>2 (10%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Depigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (5%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (100)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Uneven pigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (5%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td rowspan="13" colspan="2" align="center" valign="middle" style="border-bottom:solid thin">
+</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Thulium</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>1 (5%)</bold>
+</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Argon</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>1 (5%)</bold>
+</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Monoline Argon</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>1 (5%)</bold>
+</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Fractional</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>1 (5%)</bold>
+</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td></tr><tr><td align="right" valign="middle" style="border-bottom:solid thin" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" style="border-bottom:solid thin" rowspan="1" colspan="1">0 (0%)</td></tr></tbody></table><table-wrap-foot><fn><p><bold>Note:</bold> Laser treatment was classified as successful if the study reported statistically significant improvement or if more than 50% of treated patients demonstrated clinical improvement.</p></fn></table-wrap-foot></table-wrap><table-wrap position="float" id="jcm-14-03985-t004" orientation="portrait"><object-id pub-id-type="pii">jcm-14-03985-t004_Table 4</object-id><label>Table 4</label><caption><p>Efficacy of laser treatment in nevus spilus (NS): efficacy of laser treatment alongside FST distribution and side effect profile.</p></caption><table frame="hsides" rules="groups"><thead><tr><th align="left" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">Laser</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">N (%)</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">FST</th><th align="center" valign="middle" style="border-top:solid thin;border-bottom:solid thin" rowspan="1" colspan="1">N (%)</th></tr></thead><tbody><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Nd:YAG</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>5 (41.67%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">I</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (16.67%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (60%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">II</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (25%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (40%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">III</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (33.33%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Pico Alex</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>3 (25%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">IV</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (33.33%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">V</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (8.33%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">VI</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Monoline Argon</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>2 (16.67%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">FST not Documented</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">7 (58.33%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (100%)</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>Side Effects</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>N (%)</bold>
+</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Hyperpigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">5 (41.67%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Q-Switched Ruby</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>2 (16.67%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Hypopigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (33.33%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (50%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Erythema</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (33.33%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (50%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Pain</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">4 (33.33%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>IPL</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>2 (16.67%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Blistering</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (25%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Crusting</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">3 (25%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Scaring</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (16.67%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>CO<sub>2</sub></bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>2 (16.67%)</bold>
+</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Depigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (8.33%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">2 (100%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Uneven pigmentation</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (8.33%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Edema</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (8.33%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Argon</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>1 (8.33%)</bold>
+</td><td rowspan="6" colspan="2" align="center" valign="middle" style="border-bottom:solid thin">
+</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">0 (0%)</td></tr><tr><td align="left" valign="middle" rowspan="1" colspan="1">
+<bold>Q-Switched Alex</bold>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">
+<bold>1 (8.33%)</bold>
+</td></tr><tr><td align="right" valign="middle" rowspan="1" colspan="1">
+<italic toggle="yes">Successful</italic>
+</td><td align="center" valign="middle" rowspan="1" colspan="1">1 (100%)</td></tr><tr><td align="right" valign="middle" style="border-bottom:solid thin" rowspan="1" colspan="1">
+<italic toggle="yes">Not Successful</italic>
+</td><td align="center" valign="middle" style="border-bottom:solid thin" rowspan="1" colspan="1">0 (0%)</td></tr></tbody></table><table-wrap-foot><fn><p><bold>Note:</bold> Laser treatment was classified as successful if the study reported statistically significant improvement or if more than 50% of treated patients demonstrated clinical improvement.</p></fn></table-wrap-foot></table-wrap></floats-group></article>
