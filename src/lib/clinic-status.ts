@@ -1,6 +1,6 @@
 import { CLINIC, holidayFor, isClinicClosedDay, isClinicSchedulePending, isRegularClinicClosedDay } from "./clinic.ts";
 
-export type Status = { open: boolean; label: string };
+export type Status = { open: boolean; label: string; reception?: "open" | "soon" | "closed" };
 
 /** "HH:MM" → 분. 진료시간 정본은 lib/clinic.ts 하나뿐이다 — 여기에 숫자를 적지 않는다. */
 const min = (hhmm: string) => {
@@ -113,7 +113,18 @@ export function computeStatus(now: Date): Status {
     if (isLunch) {
       return { open: false, label: `점심시간 · ${hhmm(LUNCH_END)} 진료 재개` };
     }
-    return { open: true, label: `진료중 ${hhmm(closeMin)}까지` };
+    // 접수가 끝나도 이미 접수한 환자의 진료는 계속된다.
+    const cutoff = holiday || weekday === 0 || weekday === 6
+      ? CLINIC.receptionClose.weekendAndHoliday
+      : CLINIC.receptionClose.weekday;
+    const remaining = min(cutoff) - minutes;
+    if (remaining <= 0) {
+      return { open: true, reception: "closed", label: `접수 마감 · 진료 ${hhmm(closeMin)}까지` };
+    }
+    if (remaining <= 15) {
+      return { open: true, reception: "soon", label: `접수 마감 ${remaining}분 전 · ${cutoff}까지` };
+    }
+    return { open: true, reception: "open", label: `진료 중 · 접수 ${cutoff}까지` };
   }
 
   // 다음 진료일 찾기 (오늘 개원 전이면 오늘)

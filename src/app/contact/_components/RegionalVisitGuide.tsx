@@ -1,4 +1,5 @@
 import Link from "next/link";
+import VisitBooking from "./VisitBooking";
 import ConsultationActions from "@/components/ConsultationActions";
 import DoctorSchedule from "@/components/DoctorSchedule";
 import JsonLd from "@/components/JsonLd";
@@ -29,7 +30,8 @@ export default function RegionalVisitGuide({ guide }: { guide: RegionalGuide }) 
           <p className="mt-3 text-lg font-semibold text-ink">{CLINIC.building}</p>
           <p>{CLINIC_ADDRESS_STREET}</p>
         </header>
-        <div className="space-y-8">
+        <VisitBooking />
+        <div className="mt-8 space-y-8">
           <section>
             <h2 className={sectionHeading}>자가용으로 오실 때</h2>
             <p className="mt-2">{guide.driving}</p>
@@ -58,11 +60,11 @@ export default function RegionalVisitGuide({ guide }: { guide: RegionalGuide }) 
           <DoctorSchedule embedded />
           <section>
             <h2 className={sectionHeading}>진료 예약</h2>
-            <p className="mt-2">원하는 원장님과 방문 시간을 카카오톡이나 전화로 알려주세요. 피부 시술을 예약하실 때는 시술받을 부위도 함께 말씀해 주세요.</p>
+            <p className="mt-2">원하는 원장님과 방문 시간을 카카오톡이나 전화로 알려주세요.</p>
             <div className="mt-1 flex flex-wrap gap-x-5">
               <Link href="/internal/dyspepsia" className={detailLink}>기능성 소화불량 진료</Link>
               <Link href="/pricing#pain" className={detailLink}>초음파 유도 약침 비용</Link>
-              <Link href="/skin/spot#skin-booking" className={detailLink}>피부 시술 예약 안내</Link>
+              <a href={CLINIC.kakaoHref} target="_blank" rel="noopener noreferrer" className={detailLink}>피부 시술 카카오톡 문의 ↗</a>
             </div>
             <ConsultationActions className="mt-4 sm:justify-start" kakaoLabel="카카오톡으로 진료 예약 문의" />
           </section>

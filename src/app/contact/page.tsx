@@ -1,4 +1,5 @@
 import { ClinicPhotoGallery } from "@/components/ClinicPhoto";
+import VisitBooking from "./_components/VisitBooking";
 import ConsultationActions from "@/components/ConsultationActions";
 import CalendarDate from "@/components/ClinicCalendarDate";
 import Link from "next/link";
@@ -70,6 +71,7 @@ export default function ContactPage() {
           <PillButton href="#parking" variant="outline">주차 안내 ↓</PillButton>
           <PillButton href="/doctor#weekly-schedule" variant="outline">의료진 진료 시간표</PillButton>
         </div>
+        <VisitBooking />
         <div id="parking" className="mt-6 grid scroll-mt-24 gap-4 rounded-2xl bg-surface p-5 text-base leading-relaxed md:grid-cols-2">
           <div><h3 className="font-semibold text-ink">자가용 · 3시간 무료주차</h3><p className="mt-2 text-muted">이마트 4·5·6·7층에 주차 후 3층으로 내려오세요. 엘리베이터에서 내린 뒤 좌측 끝에 있습니다.</p></div>
           <div><h3 className="font-semibold text-ink">전철 · 풍산역 2번 출구</h3><p className="mt-2 text-muted">출구에서 100m, 도보 약 1분입니다. 이마트 3층 에스컬레이터에서 내려오면 바로 보입니다.</p></div>
@@ -84,7 +86,7 @@ export default function ContactPage() {
           <nav aria-label="운정에서 방문하기 전 확인" className="mt-2 flex flex-wrap gap-x-6 font-semibold text-primary underline underline-offset-4">
             <Link href="#before-visit" className="inline-flex min-h-11 items-center">진료일·휴진일 확인</Link>
             <Link href="/pricing#pain" className="inline-flex min-h-11 items-center">초음파 유도 약침 비용</Link>
-            <Link href="/skin/spot#skin-booking" className="inline-flex min-h-11 items-center">피부 시술 예약 안내</Link>
+            <a href={CLINIC.kakaoHref} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center">피부 시술 카카오톡 문의 ↗</a>
           </nav>
         </div>
         <nav aria-label="김포·은평에서 오시는 길" className="mt-5 flex flex-wrap gap-x-6 border-t border-line pt-2 font-semibold text-primary underline underline-offset-4">

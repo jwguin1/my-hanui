@@ -7,10 +7,21 @@ export default function ClinicStatusPill() {
   const [status, setStatus] = useState<Status | null>(null);
 
   useEffect(() => {
-    const update = () => setStatus(computeStatus(new Date()));
+    let timer: number;
+    const update = () => {
+      window.clearTimeout(timer);
+      const now = new Date();
+      setStatus(computeStatus(now));
+      timer = window.setTimeout(update, 60_000 - (now.getTime() % 60_000));
+    };
     update();
-    const timer = window.setInterval(update, 60_000);
-    return () => window.clearInterval(timer);
+    document.addEventListener("visibilitychange", update);
+    window.addEventListener("pageshow", update);
+    return () => {
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", update);
+      window.removeEventListener("pageshow", update);
+    };
   }, []);
 
   const base =
@@ -20,17 +31,19 @@ export default function ClinicStatusPill() {
   if (!status) {
     return (
       <span className={`${base} invisible bg-surface text-muted`} aria-hidden="true">
-        <span>●</span>진료중 20:00까지
+        <span>●</span>진료 시간 확인 중
       </span>
     );
   }
 
+  const tone = {
+    open: "bg-[#E9F5F0] text-ok",
+    soon: "bg-amber-50 text-amber-900",
+    closed: "bg-red-50 text-red-800",
+  };
+  const color = status.reception ? tone[status.reception] : "bg-surface text-muted";
   return (
-    <span
-      className={`${base} ${
-        status.open ? "bg-[#E9F5F0] text-ok" : "bg-surface text-muted"
-      }`}
-    >
+    <span role="status" className={`${base} ${color}`}>
       <span aria-hidden="true">●</span>
       {status.label}
     </span>

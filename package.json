@@ -5,10 +5,10 @@
   "scripts": {
     "predev": "node scripts/build-public-assets.mjs && node scripts/build-analytics-pages.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/build-public-assets.mjs && node scripts/build-analytics-pages.mjs",
+    "prebuild": "npm run lint && node scripts/build-public-assets.mjs && node scripts/build-analytics-pages.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint src scripts *.config.* --max-warnings 0",
     "icons": "node scripts/build-icons.mjs",
     "cards:generate": "node scripts/generate-title-cards.mjs",
     "og:generate": "node scripts/generate-og-images.mjs",

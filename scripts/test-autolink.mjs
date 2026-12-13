@@ -20,7 +20,7 @@ const { autoLinkMarkdown } = await import("../src/lib/blog-local.ts");
 test("overlapping Korean tags render as one valid link with unchanged readable text", () => {
   const source = "일산감비환 복용을 상담합니다.";
   const linked = autoLinkMarkdown(source, "regression-fixture");
-  const html = renderToStaticMarkup(createElement(ReactMarkdown, { children: linked }));
+  const html = renderToStaticMarkup(createElement(ReactMarkdown, null, linked));
   assert.equal((html.match(/<a /g) || []).length, 1);
   assert.equal(html.replace(/<[^>]+>/g, ""), source);
   assert.ok(!html.includes("](/"));

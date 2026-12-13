@@ -8,7 +8,7 @@ import { CLINIC } from "@/lib/clinic";
 
 export default function SiteHeader() {
   return (
-    <header className="sticky top-0 z-[1000] border-b border-line bg-card">
+    <header className="sticky top-0 z-[1000] border-b border-line bg-card pb-6 sm:pb-0">
       <div className="mx-auto flex h-16 max-w-[1180px] items-center justify-between gap-2 px-4 sm:gap-3 sm:px-6">
         {/* 좌: 로고 + 진료 상태 */}
         <div className="flex min-w-0 items-center gap-2.5">
@@ -18,7 +18,7 @@ export default function SiteHeader() {
           >
             일산한의원
           </Link>
-          <span className="hidden sm:block"><ClinicStatusPill /></span>
+          <span className="absolute inset-x-0 bottom-1 flex justify-center sm:static"><ClinicStatusPill /></span>
         </div>
 
         {/* 중: 드롭다운 네비게이션 */}

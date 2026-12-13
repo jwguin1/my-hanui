@@ -35,7 +35,7 @@ export default function SiteNavMobile() {
       </button>
 
       {open ? (
-        <nav id="mobile-navigation" aria-label="모바일 메뉴" className="fixed inset-x-0 bottom-0 top-16 z-[999] flex flex-col bg-card lg:hidden"
+        <nav id="mobile-navigation" aria-label="모바일 메뉴" className="fixed inset-x-0 bottom-0 top-[var(--header-offset)] z-[999] flex flex-col bg-card lg:hidden"
           onKeyDown={(event) => {
             if (event.key === "Escape") { close(); toggleRef.current?.focus(); }
           }}

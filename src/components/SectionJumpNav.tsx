@@ -4,7 +4,7 @@ import { useRef } from "react";
 
 export default function SectionJumpNav({ label, items }: { label: string; items: [string, string][] }) {
   const disclosure = useRef<HTMLDetailsElement>(null);
-  return <nav aria-label={label} className="sticky top-16 z-40 border-y border-line bg-white md:static">
+  return <nav aria-label={label} className="sticky top-[var(--header-offset)] z-40 border-y border-line bg-white md:static">
     <details ref={disclosure} className="group md:hidden">
       <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between px-5 py-3 text-base font-semibold text-primary [&::-webkit-details-marker]:hidden">
         항목 선택 <span aria-hidden="true" className="group-open:rotate-180">⌄</span>

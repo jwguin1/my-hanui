@@ -46,11 +46,11 @@ test('설날 당일 휴진, 연휴 공휴일 진료, 평일 시간으로 여는 
   const at = (day, time) => computeStatus(new Date(`2027-02-${day}T${time}:00+09:00`));
   assert.match(at('07', '11:00').label, /설날 휴진/);
   for (const day of ['06', '08', '09']) {
-    assert.deepEqual(at(day, '13:30'), { open: true, label: '진료중 16:00까지' });
+    assert.deepEqual(at(day, '13:30'), { open: true, reception: 'open', label: '진료 중 · 접수 15:30까지' });
     assert.equal(at(day, '16:00').open, false);
   }
   assert.match(at('09', '17:00').label, /내일 10:00/);
-  assert.deepEqual(at('10', '10:00'), { open: true, label: '진료중 20:00까지' });
+  assert.deepEqual(at('10', '10:00'), { open: true, reception: 'open', label: '진료 중 · 접수 19:30까지' });
   assert.match(at('10', '13:30').label, /점심시간/);
   assert.equal(at('10', '19:59').open, true);
   assert.equal(at('10', '20:00').open, false);
@@ -94,3 +94,24 @@ test('명절 진료일을 고르기 전에는 후보 수요일을 휴진일이�
     }
   }
 });
+
+for (const [date, hour, close] of [
+  ['2026-12-14', '19', '20:00'],
+  ['2026-12-12', '15', '16:00'],
+  ['2026-12-13', '15', '16:00'],
+  ['2026-12-25', '15', '16:00'],
+]) {
+  test(`${date} 접수 마감과 진료 종료를 분리한다`, () => {
+    const at = time => computeStatus(new Date(`${date}T${time}+09:00`));
+    assert.equal(at(hour + ':14:59').reception, 'open');
+    assert.equal(at(hour + ':15:00').label, `접수 마감 15분 전 · ${hour}:30까지`);
+    assert.equal(at(hour + ':29:59').reception, 'soon');
+    for (const minute of ['30', '59']) {
+      assert.deepEqual(at(hour + ':' + minute + ':00'), {
+        open: true, reception: 'closed', label: `접수 마감 · 진료 ${close}까지`,
+      });
+    }
+    assert.equal(at(close + ':00').open, false);
+    assert.match(at(close + ':00').label, /진료종료/);
+  });
+}

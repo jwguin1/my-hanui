@@ -69,8 +69,17 @@
     outline-offset: 4px;
   }
 
+  /* 모바일의 진료 상태 줄과 헤더 하단 테두리까지 포함한다. */
+  :root {
+    --header-offset: calc(5.5rem + 1px);
+  }
+  @media (min-width: 40rem) {
+    :root {
+      --header-offset: calc(4rem + 1px);
+    }
+  }
   :where([id], a, button, input, select, textarea, summary) {
-    scroll-margin-top: 5rem;
+    scroll-margin-top: calc(var(--header-offset) + 1rem);
   }
 
   html {

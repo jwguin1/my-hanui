@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { SITE_NAV, isActiveGroup, isActivePath } from "@/lib/site-nav";
 
 /** 대각선으로 이동하다 잠깐 벗어나도 버티도록 하는 닫힘 지연 */
@@ -12,18 +12,20 @@ export default function SiteNavDesktop() {
   const pathname = usePathname() ?? "/";
   const [openIdx, setOpenIdx] = useState<number | null>(null);
   const timerRef = useRef<number | null>(null);
+  const previewRef = useRef<number | null>(null);
   const navRef = useRef<HTMLElement | null>(null);
   const triggerRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
-  const cancelClose = () => {
+  const cancelClose = useCallback(() => {
     if (timerRef.current !== null) {
       window.clearTimeout(timerRef.current);
       timerRef.current = null;
     }
-  };
+  }, []);
 
-  const openGroup = (i: number) => {
+  const openGroup = (i: number, preview = false) => {
     cancelClose();
+    previewRef.current = preview ? i : null;
     setOpenIdx(i);
   };
 
@@ -35,22 +37,32 @@ export default function SiteNavDesktop() {
     );
   };
 
-  const closeNow = () => {
+  const closeNow = useCallback(() => {
     cancelClose();
     setOpenIdx(null);
-  };
+  }, [cancelClose]);
 
-  useEffect(() => cancelClose, []);
+  useEffect(() => cancelClose, [cancelClose]);
 
-  // 패널 바깥 클릭 시 닫기
+  // 마우스로 미리 연 경우 키보드 포커스가 메뉴 밖에 있을 수 있다.
   useEffect(() => {
     if (openIdx === null) return;
     const onPointerDown = (e: PointerEvent) => {
       if (!navRef.current?.contains(e.target as Node)) closeNow();
     };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key !== "Escape" || e.defaultPrevented) return;
+      const trigger = triggerRefs.current[openIdx];
+      if (trigger?.closest("li")?.contains(document.activeElement)) trigger.focus();
+      closeNow();
+    };
     document.addEventListener("pointerdown", onPointerDown);
-    return () => document.removeEventListener("pointerdown", onPointerDown);
-  }, [openIdx]);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [openIdx, closeNow]);
 
   return (
     <nav ref={navRef} aria-label="주 메뉴" className="hidden lg:block">
@@ -78,18 +90,18 @@ export default function SiteNavDesktop() {
             <li
               key={group.label}
               className="relative"
-              onMouseEnter={() => openGroup(i)}
-              onMouseLeave={scheduleClose}
-              onFocus={() => openGroup(i)}
+              onPointerEnter={(e) => {
+                if (e.pointerType !== "mouse") return;
+                if (open) cancelClose();
+                else openGroup(i, true);
+              }}
+              onPointerLeave={(e) => {
+                if (e.pointerType === "mouse" && !e.currentTarget.querySelector("a:focus")) scheduleClose();
+              }}
+              onFocus={cancelClose}
               onBlur={(e) => {
                 if (!e.currentTarget.contains(e.relatedTarget as Node)) {
                   closeNow();
-                }
-              }}
-              onKeyDown={(e) => {
-                if (e.key === "Escape" && openIdx === i) {
-                  closeNow();
-                  triggerRefs.current[i]?.focus();
                 }
               }}
             >
@@ -101,7 +113,11 @@ export default function SiteNavDesktop() {
                 className={`${triggerCls} inline-flex items-center gap-1`}
                 aria-haspopup="true"
                 aria-expanded={open}
-                onClick={() => (open ? closeNow() : openGroup(i))}
+                onClick={() => {
+                  // 마우스를 올려 미리 열린 메뉴는 첫 클릭으로 닫지 않는다.
+                  if (open && previewRef.current !== i) closeNow();
+                  else openGroup(i);
+                }}
               >
                 {group.label}
                 <svg

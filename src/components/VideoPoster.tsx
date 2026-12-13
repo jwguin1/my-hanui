@@ -1,7 +1,10 @@
+import Image from "next/image";
+
 /** A light preview; the YouTube player is loaded only when requested. */
 export default function VideoPoster({ id, priority = false }: { id: string; priority?: boolean }) {
   return <>
-    <img
+    <Image
+      unoptimized
       src={`https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`}
       alt=""
       width={480}
