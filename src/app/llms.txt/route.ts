@@ -14,7 +14,7 @@ import {
 import { getAllPosts } from "@/lib/blog-local";
 import { DISEASE_GUIDES } from "@/lib/disease-guides";
 import { PIGMENTATION_SLUGS, LIFTING_SLUGS, LIFTING_PATH, SHURINK_CARE, HAIR_REMOVAL_SLUGS } from "@/lib/skin-guides";
-import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, LENTIGO_PRICES, TONING_SESSION, FLAT_WART_FACE_SUMMARY, FLAT_WART_PRICE_GROUPS, FLAT_WART_UPPER_BODY_PACKAGE, PIGMENTATION_AREA_PRICES, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, GENESIS_TONING, SKIN_LASER_AFTERCARE, SHURINK_PRICES, VOLNEWMER_PRICES, LIFTING_PACKAGE, HAIR_REMOVAL_PRICES, flatWartPrice, skinPrice, PAIN_PRICES, HERBAL_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE, HERBAL_INSURANCE_CONDITIONS, HERBAL_INSURANCE_LIMIT, won, painWon } from "@/lib/pricing";
+import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, LENTIGO_PRICES, TONING_SESSION, FLAT_WART_FACE_SUMMARY, FLAT_WART_PRICE_GROUPS, FLAT_WART_UPPER_BODY_PACKAGE, PIGMENTATION_AREA_PRICES, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PACKAGE_NOTE, DOUBLE_LIFTING_NOTE, PIGMENTATION_PRICES, GENESIS_TONING, SKIN_LASER_AFTERCARE, SHURINK_PRICES, VOLNEWMER_PRICES, LIFTING_PACKAGE, HAIR_REMOVAL_PRICES, flatWartPrice, skinPrice, PAIN_PRICES, HERBAL_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE, HERBAL_INSURANCE_CONDITIONS, HERBAL_INSURANCE_LIMIT, won, painWon } from "@/lib/pricing";
 import { postPath } from "@/lib/slug";
 import { FOCUS_ORDER, FOCUS_GUIDES, focusPosts } from "@/lib/focus-guides";
 
@@ -203,7 +203,7 @@ ${FLAT_WART_PRICE_GROUPS.map(g => `- ${g.title}: ${g.rows.map(r => `${r.name} ${
 - 홍조·모세혈관: 532nm 롱펄스. 재생·피부결: 1064nm 롱펄스.
 - 피코하이: 1064·532nm 피코 레이저. 엘리멘트 TL: 755·1064·532nm 롱펄스 레이저.
 - 흑자 1개 치료: ${LENTIGO_PRICES.map(r => `${r.name} ${painWon(r.price)}`).join(" / ")}.
-- ${PIGMENTATION_PRICES.facePackage}: ${PIGMENTATION_PRICES.packageScope} · ${painWon(PIGMENTATION_PRICES.single)} · ${SKIN_LASER_AFTERCARE} 포함. 색소·착색 부위별 5회 패키지는 10% 할인.
+- ${PIGMENTATION_PRICES.facePackage}: ${PIGMENTATION_PRICES.packageScope} · ${painWon(PIGMENTATION_PRICES.single)} · ${SKIN_LASER_AFTERCARE} 포함. ${PIGMENTATION_PACKAGE_NOTE}
 - ${GENESIS_TONING.name}: 엘리멘트 TL 1064nm · ${TONING_SESSION} ${painWon(GENESIS_TONING.price)} · ${SKIN_LASER_AFTERCARE} 포함.
 - 색소·착색 부위별 1회: ${PIGMENTATION_AREA_PRICES.map(r => `${r.name} ${painWon(r.price)}`).join(" / ")}.
 - 얼굴·목은 전체, 나머지 부위는 양쪽 기준입니다. ${PIGMENTATION_COUPON_NOTE}
@@ -224,6 +224,7 @@ ${pigmentLinks}
 슈링크 유니버스와 볼뉴머를 사용합니다. 2026-10-24 원장 확인 가격:
 - 슈링크 1회: 300샷 ${skinPrice(SHURINK_PRICES.single)}, 600샷 ${skinPrice(SHURINK_PRICES.shots600)}
 - 볼뉴머 1회: 300샷 ${skinPrice(VOLNEWMER_PRICES.single)}, 600샷 ${skinPrice(VOLNEWMER_PRICES.shots600)}
+- ${DOUBLE_LIFTING_NOTE}
 - ${LIFTING_PACKAGE.name}: 매회 각 300샷 ${skinPrice(LIFTING_PACKAGE.shots300)}, 매회 각 600샷 ${skinPrice(LIFTING_PACKAGE.shots600)}
 - 리프팅은 마취·비타민 쿨링팩·LED 포함. 모든 가격은 부가세 포함.
 - 슈링크 300샷 시술 과정: ${SHURINK_CARE.steps.map((step) => `${step.title} ${step.minutes}분`).join(" → ")} (총 약 ${SHURINK_CARE.totalMinutes}분, 초진 상담·접수 별도)

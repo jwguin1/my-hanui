@@ -1,4 +1,4 @@
-import { HAIR_REMOVAL_PRICES, LIFTING_PACKAGE, SHURINK_PRICES, VOLNEWMER_PRICES, SKIN_CARE_INCLUDED, skinPrice } from "@/lib/pricing";
+import { DOUBLE_LIFTING, painWon, HAIR_REMOVAL_PRICES, LIFTING_PACKAGE, SHURINK_PRICES, VOLNEWMER_PRICES, SKIN_CARE_INCLUDED, skinPrice } from "@/lib/pricing";
 
 export function LiftingPrices() {
   return <div className="space-y-6">
@@ -19,6 +19,15 @@ export function LiftingPrices() {
         ))}</tbody>
       </table>
     </div>
+    <section className="rounded-2xl border border-line bg-white p-5 sm:p-7">
+      <h3 className="text-xl font-bold text-ink">{DOUBLE_LIFTING.name}</h3>
+      <p className="mt-2 text-base text-muted">{DOUBLE_LIFTING.scope}</p>
+      <dl className="mt-4 grid gap-4 tabular-nums sm:grid-cols-2">
+        <div><dt>1회</dt><dd className="text-xl font-bold text-ink">{painWon(DOUBLE_LIFTING.single)}</dd></div>
+        <div><dt>3회</dt><dd className="text-xl font-bold text-ink">{painWon(DOUBLE_LIFTING.triple)}
+          <span className="block text-base font-normal text-muted">회당 {painWon(DOUBLE_LIFTING.triple / 3)}</span></dd></div>
+      </dl>
+    </section>
     <div className="rounded-2xl border border-[#ddc5cd] bg-[#fbf5f6] p-5 sm:p-7">
       <p className="text-sm font-semibold text-[#792d44]">추천 패키지</p>
       <h3 className="mt-2 text-xl font-bold text-ink">{LIFTING_PACKAGE.name}</h3>

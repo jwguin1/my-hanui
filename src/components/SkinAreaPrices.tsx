@@ -1,6 +1,6 @@
 import PriceTable from "@/components/ui/PriceTable";
 import Image from "next/image";
-import { FLAT_WART_FACE_PRICES, FLAT_WART_PRICE_GROUPS, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, PIGMENTATION_PRICE_GROUPS, PIGMENTATION_PACKAGE_NOTE, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_PRICE_ROWS, SPOT_PRICE_HEADERS, SPOT_PRICE_NOTE, SPOT_RETOUCH_POLICY, flatWartPrice, painWon, won } from "@/lib/pricing";
+import { FLAT_WART_FACE_PRICES, FLAT_WART_PRICE_GROUPS, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, PIGMENTATION_PRICE_GROUPS, PIGMENTATION_AREA_PRICES, pigmentFivePrice, PIGMENTATION_PACKAGE_NOTE, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_PRICE_ROWS, SPOT_PRICE_HEADERS, SPOT_PRICE_NOTE, SPOT_RETOUCH_POLICY, flatWartPrice, painWon, won } from "@/lib/pricing";
 
 const posterRevision = "d37a1d65";
 const areaGuide = `/images/skin/flat-wart-area-guide.webp?v=${posterRevision}`;
@@ -69,6 +69,7 @@ export function PigmentationAreaPrices() {
       name: PIGMENTATION_PRICES.facePackage,
       includes: `${PIGMENTATION_PRICES.packageScope} · ${SKIN_LASER_AFTERCARE} 포함`,
       price: painWon(PIGMENTATION_PRICES.single),
+      priceNote: `5회 ${painWon(PIGMENTATION_PRICES.five)} · 회당 ${painWon(PIGMENTATION_PRICES.five / 5)}`,
     }]} />
     <PriceTable caption="흑자 1개 치료 비용 · 크기 기준" rows={LENTIGO_PRICES.map(row => ({ name: row.name, price: painWon(row.price) }))} />
     <section aria-label="색소·착색 부위별 1회 가격">
@@ -95,17 +96,22 @@ export function PigmentationAreaPrices() {
       </div>
     </section>
     <div className="rounded-xl border border-line bg-surface p-5 text-base leading-relaxed"><p className="font-semibold text-primary">{PIGMENTATION_PACKAGE_NOTE}</p><p className="mt-3 text-ink">{PIGMENTATION_COUPON_NOTE}</p></div>
-    <PigmentationPoster />
+    <PigmentationComparison />
   </div>;
 }
 
-function PigmentationPoster() {
-  const src = "/images/skin/pigmentation-prices-20261121.png";
+function PigmentationComparison() {
   return <details className="rounded-xl border border-line bg-white p-4">
-    <summary className="cursor-pointer py-2 text-base font-semibold text-primary">부위별 가격표 그림 보기</summary>
-    <a href={src} target="_blank" rel="noopener noreferrer" className="mt-4 block" aria-label="색소·착색 가격표 원본 크게 보기">
-      <Image src={src} width={1054} height={1492} alt="색소·착색 치료 부위와 양쪽 기준 가격 안내 그림. 상세 가격은 위 본문에 표시되어 있습니다." sizes="(max-width: 768px) 90vw, 700px" className="h-auto w-full" />
-    </a>
-    <p className="mt-2 text-sm text-muted">그림을 누르면 크게 볼 수 있습니다.</p>
+    <summary className="cursor-pointer py-2 text-base font-semibold text-primary">부위별 1회·5회 비용 비교</summary>
+    <table className="mt-3 w-full text-right text-sm tabular-nums sm:text-base">
+      <thead><tr><th scope="col" className="text-left">부위</th><th scope="col">1회</th><th scope="col">5회 총액</th></tr></thead>
+      <tbody>{PIGMENTATION_AREA_PRICES.map(row => (
+        <tr key={row.name} className="border-t border-line">
+          <th scope="row" className="py-3 text-left font-medium">{row.name}</th>
+          <td className="whitespace-nowrap">{painWon(row.price)}</td>
+          <td className="whitespace-nowrap font-semibold">{painWon(pigmentFivePrice(row))}</td>
+        </tr>
+      ))}</tbody>
+    </table>
   </details>;
 }

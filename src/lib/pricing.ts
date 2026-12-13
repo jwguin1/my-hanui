@@ -145,6 +145,7 @@ export const PIGMENTATION_PRICES = {
   name: "색소·홍조·재생치료",
   facePackage: "흑자·홍조·주근깨 무제한 제거",
   single: 88000,
+  five: 385000,
   packageScope: "얼굴 전체 1회 · 시술 범위 내 개수 제한 없음",
   selection: "피부 상태와 치료 목표를 진단한 뒤 피코하이·엘리멘트 TL의 파장과 조사 방식을 맞춰 치료합니다.",
 } as const;
@@ -155,12 +156,12 @@ type PigmentAreaGroup = {
   width: number;
   height: number;
   alt: string;
-  rows: { name: string; price: number }[];
+  rows: { name: string; price: number; five?: number }[];
 };
 
 export const PIGMENTATION_PRICE_GROUPS: PigmentAreaGroup[] = [
   { name: "얼굴·목", image: "face", width: 376, height: 344, alt: "얼굴과 목의 치료 범위", rows: [
-    { name: "얼굴 전체", price: PIGMENTATION_PRICES.single }, { name: "얼굴 전체＋목", price: 110000 },
+    { name: "얼굴 전체", price: PIGMENTATION_PRICES.single, five: PIGMENTATION_PRICES.five }, { name: "얼굴 전체＋목", price: 110000 },
   ] },
   { name: "겨드랑이·팔", image: "arm", width: 123, height: 548, alt: "겨드랑이, 윗팔, 아래팔 위치를 구분한 그림", rows: [
     { name: "겨드랑이", price: 55000 }, { name: "상완(윗팔)", price: 110000 },
@@ -172,7 +173,10 @@ export const PIGMENTATION_PRICE_GROUPS: PigmentAreaGroup[] = [
   ] },
 ];
 export const PIGMENTATION_AREA_PRICES = PIGMENTATION_PRICE_GROUPS.flatMap(group => group.rows);
-export const PIGMENTATION_PACKAGE_NOTE = "색소·착색 치료 5회 패키지: 부위별 1회 가격의 5회 합계에서 10% 할인";
+export function pigmentFivePrice(row: PigmentAreaGroup["rows"][number]) {
+  return row.five ?? Math.round(row.price * 5 * 0.9);
+}
+export const PIGMENTATION_PACKAGE_NOTE = `얼굴 전체 색소치료는 5회 ${painWon(PIGMENTATION_PRICES.five)}(회당 ${painWon(PIGMENTATION_PRICES.five / 5)})입니다. 얼굴과 목을 함께 받거나 다른 부위를 선택하면 해당 부위 1회 가격의 5회 합계에서 10% 할인됩니다.`;
 export const PIGMENTATION_COUPON_NOTE = "얼굴 전체 1회 44,000원 쿠폰 사용 시, 양쪽 1회 가격에서 44,000원을 차감합니다.";
 
 export const GENESIS_TONING = {
@@ -185,6 +189,11 @@ export const TONING_SESSION = `1회 ${GENESIS_TONING.shots.toLocaleString("ko-KR
 /** 2026-10-24 원장 확인. 슈링크 3회 단독 구성은 종료. */
 export const SHURINK_PRICES = { name: "슈링크 유니버스", single: 99000, shots600: 176000 } as const;
 export const VOLNEWMER_PRICES = { name: "볼뉴머", single: 299000, shots600: 549000 } as const;
+export const DOUBLE_LIFTING = {
+  name: "더블리프팅", scope: "매회 슈링크 300샷 + 볼뉴머 300샷",
+  single: 379000, triple: 990000,
+} as const;
+export const DOUBLE_LIFTING_NOTE = `${DOUBLE_LIFTING.name}은 ${DOUBLE_LIFTING.scope} 구성으로 1회 ${painWon(DOUBLE_LIFTING.single)}, 3회 ${painWon(DOUBLE_LIFTING.triple)}(회당 ${painWon(DOUBLE_LIFTING.triple / 3)})입니다.`;
 export const LIFTING_PACKAGE = { name: "슈링크 3회＋볼뉴머 1회", shots300: 539000, shots600: 969000 } as const;
 export const HAIR_REMOVAL_PRICES = [
   { area: "인중＋앞턱", option: "기본", single: 17000, five: 74000, annual: 154000 },
@@ -242,8 +251,8 @@ export function allowedSkinAmounts(): number[] {
   for (const row of FLAT_WART_FACE_PRICES) set.add(row.price);
   for (const row of [...EXTRA_REMOVAL_PRICES, ...LENTIGO_PRICES]) set.add(row.price);
   for (const group of FLAT_WART_PRICE_GROUPS) for (const row of group.rows) set.add(row.price);
-  for (const row of PIGMENTATION_AREA_PRICES) { set.add(row.price); set.add(row.price * 5 * 0.9); }
-  for (const amount of [GENESIS_TONING.price, PIGMENTATION_PRICES.single, SHURINK_PRICES.single, SHURINK_PRICES.shots600, VOLNEWMER_PRICES.single, VOLNEWMER_PRICES.shots600, LIFTING_PACKAGE.shots300, LIFTING_PACKAGE.shots600]) set.add(amount);
+  for (const row of PIGMENTATION_AREA_PRICES) { set.add(row.price); set.add(pigmentFivePrice(row)); }
+  for (const amount of [DOUBLE_LIFTING.single, DOUBLE_LIFTING.triple, DOUBLE_LIFTING.triple / 3, PIGMENTATION_PRICES.five / 5, GENESIS_TONING.price, PIGMENTATION_PRICES.single, SHURINK_PRICES.single, SHURINK_PRICES.shots600, VOLNEWMER_PRICES.single, VOLNEWMER_PRICES.shots600, LIFTING_PACKAGE.shots300, LIFTING_PACKAGE.shots600]) set.add(amount);
   for (const row of HAIR_REMOVAL_PRICES) for (const amount of [row.single, row.five, row.annual]) set.add(amount);
   return [...set].sort((a, b) => a - b);
 }
