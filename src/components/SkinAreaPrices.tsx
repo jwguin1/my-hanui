@@ -1,6 +1,6 @@
 import PriceTable from "@/components/ui/PriceTable";
 import Image from "next/image";
-import { FLAT_WART_FACE_PRICES, FLAT_WART_PRICE_GROUPS, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, PIGMENTATION_PRICE_GROUPS, PIGMENTATION_AREA_PRICES, pigmentFivePrice, PIGMENTATION_PACKAGE_NOTE, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_PRICE_ROWS, SPOT_PRICE_HEADERS, SPOT_PRICE_NOTE, SPOT_RETOUCH_POLICY, flatWartPrice, painWon, won } from "@/lib/pricing";
+import { FLAT_WART_FACE_PRICES, FLAT_WART_PRICE_GROUPS, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, PIGMENTATION_PRICE_GROUPS, PIGMENTATION_AREA_PRICES, pigmentFivePrice, PIGMENTATION_PACKAGE_NOTE, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_LASER_FEE_NOTE, SPOT_PRICE_ROWS, SPOT_PRICE_HEADERS, SPOT_PRICE_NOTE, SPOT_RETOUCH_POLICY, flatWartPrice, painWon, won } from "@/lib/pricing";
 
 const posterRevision = "d37a1d65";
 const areaGuide = `/images/skin/flat-wart-area-guide.webp?v=${posterRevision}`;
@@ -24,6 +24,7 @@ function AreaDiagram({ area }: { area: "face" | "body" }) {
 export function SpotRemovalPrices() {
   const [torso, ...otherGroups] = FLAT_WART_PRICE_GROUPS;
   return <div className="space-y-6 tabular-nums [&_li>p]:text-lg" data-price-kind="flat-wart">
+    <p className="rounded-xl border border-line bg-surface px-5 py-4 text-base font-semibold leading-relaxed text-ink">{SPOT_LASER_FEE_NOTE}</p>
     <section aria-label="점·편평사마귀·검버섯 기본 가격" className="overflow-hidden rounded-2xl border border-line bg-card">
       <div className="flex items-center gap-4 border-b border-line bg-surface px-5 py-4 sm:gap-6">
         <div className="w-20 shrink-0 sm:w-28"><AreaDiagram area="face" /></div>
@@ -58,7 +59,7 @@ export function SpotRemovalPrices() {
       {otherGroups.map(group => <PriceTable key={group.title} caption={group.title} rows={group.rows.map(row => ({ ...row, price: flatWartPrice(row) }))} />)}
     </div>
     <PriceTable caption="편평사마귀 리터치" rows={[{ name: "개별 병변", price: `개당 ${painWon(SPOT_RETOUCH_POLICY.perLesion)}` }, { name: "개수 무제한", price: `1회 ${painWon(SPOT_RETOUCH_POLICY.unlimited)}` }]} />
-    <p className="text-base leading-relaxed text-muted">최초 시술 후 6개월 이내, 기존에 시술받은 부위에 적용됩니다. 리터치 비용은 방문 시마다 적용되며, ‘개수 무제한’은 해당 회차의 제거 개수를 의미합니다.</p>
+    <p className="text-base leading-relaxed text-muted">어븀야그·CO₂ 최초 시술 후 6개월 이내, 기존에 시술받은 부위에 적용됩니다. 리터치 비용은 방문 시마다 적용되며, ‘개수 무제한’은 해당 회차의 제거 개수를 의미합니다.</p>
     <p className="text-base leading-relaxed text-muted">모든 금액은 부가세 포함입니다. 시술 전 진찰을 통해 병변 종류와 시술 범위를 확인한 후 진행합니다.</p>
   </div>;
 }

@@ -2336,6 +2336,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 720,
     "height": 720
   },
+  "/images/devices/shine-peel.webp": {
+    "width": 262,
+    "height": 550
+  },
   "/images/devices/shurink-universe.webp": {
     "width": 720,
     "height": 720

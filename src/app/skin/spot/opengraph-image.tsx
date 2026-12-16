@@ -2,11 +2,11 @@ import { OG_CONTENT_TYPE, OG_SIZE, pageOgImage } from "@/lib/og-page-image";
 
 export const size = OG_SIZE;
 export const contentType = OG_CONTENT_TYPE;
-export const alt = "점·편평사마귀·쥐젖을 CO2 레이저로 제거하는 일산한의원 잡티 제거 안내";
+export const alt = "일산한의원 잡티 제거 · 샤인필 어븀야그와 유펄스 CO₂ · 레이저 선택 추가 비용 없음";
 
 export default function Image() {
   return pageOgImage({
-    lead: "잡티 빼기 전에",
-    accent: "한 번 보고 결정합니다",
+    lead: "잡티 제거 레이저 두 가지",
+    accent: "어븀야그 · CO₂ 동일 가격",
   });
 }

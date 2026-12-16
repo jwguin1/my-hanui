@@ -21,11 +21,9 @@ import NumberedStep from "@/components/ui/NumberedStep";
 import {
   AlertTriangle,
   CircleDot,
-  Flame,
   Grain,
   HelpCircle,
   ListCheck,
-  MoodSmile,
   Point,
 } from "@/components/ui/icons";
 import { SITE_URL } from "@/lib/categories";
@@ -35,17 +33,23 @@ import { buildGraph, faqEntities } from "@/lib/schema";
 import LocalBlock from "@/components/LocalBlock";
 import { LOCAL_BLOCKS, localFaqEntities } from "@/lib/local-blocks";
 import { postPath } from "@/lib/slug";
-import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, FLAT_WART_FACE_SUMMARY, GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, TONING_SESSION, painWon } from "@/lib/pricing";
+import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, FLAT_WART_FACE_SUMMARY, GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_LASER_FEE_NOTE, TONING_SESSION, painWon } from "@/lib/pricing";
+
+const laserDescription = "일산한의원은 점·편평사마귀 등 잡티 제거에 샤인필 어븀야그와 유펄스 CO₂를 사용합니다. 병변의 종류와 깊이, 피부 상태에 맞춰 레이저를 안내합니다.";
 
 export const metadata: Metadata = pageMetadata({
   path: "/skin/spot",
   title: "일산 점제거·점빼기 | 편평사마귀 제거·가격",
   description:
-    `${FLAT_WART_FACE_SUMMARY} 목·몸통·팔다리 가격과 리터치 조건을 확인하세요.`,
+    `${laserDescription} ${SPOT_LASER_FEE_NOTE}`,
   routeOgImage: true,
 });
 
 const QUESTIONS = [
+  { quote: "어븀야그 레이저로 시술받을 수 있나요?", answer: "네. 샤인필 어븀야그와 유펄스 CO₂를 모두 사용합니다. 어븀야그를 원하시면 진료 때 말씀해 주세요. 병변과 피부 상태를 확인한 뒤 시술할 수 있는지 안내합니다." },
+  { quote: "어븀야그로 시술하면 추가 비용이 발생하나요?", answer: `${SPOT_LASER_FEE_NOTE} 시술 부위·개수와 돌출 병변에 따른 기존 비용 기준은 그대로 적용합니다.` },
+  { quote: "어븀야그가 덜 아픈가요?", answer: "어븀야그는 주변 조직에 남는 열이 상대적으로 적어 얕은 병변을 제거할 때 고려할 수 있습니다. 통증과 회복 기간은 시술 깊이·범위와 피부 상태에 따라 달라집니다." },
+  { quote: "모든 잡티를 어븀야그로 제거할 수 있나요?", answer: "일산한의원에서는 편평사마귀, 얕은 점, 표피에 국한된 검버섯과 돌출성 병변에 사용합니다. 깊은 점·돌출점이나 두꺼운 검버섯은 진찰 후 CO₂ 등 적합한 방법을 안내합니다." },
   { quote: "점인지 편평사마귀인지 모르겠어요", answer: "병변 이름을 알고 오실 필요는 없습니다. 의료진이 확대경으로 모양과 분포를 살펴 제거할 부위를 정합니다. 색이나 모양이 변하는 등 추가 검사가 필요한 병변은 검사받을 의료기관으로 의뢰합니다." },
   { quote: "튀어나온 점이나 쥐젖도 기본 가격에 포함되나요?", answer: `${EXTRA_REMOVAL_TARGETS}은 기본 제거비에 추가 비용이 붙습니다. 추가 금액은 ${EXTRA_REMOVAL_SUMMARY}입니다.` },
   { quote: "얼굴에 편평사마귀가 100개 정도면 얼마인가요?", answer: `${FLAT_WART_FACE_SUMMARY} 목까지 함께 제거할 때에는 얼굴·목 패키지 가격을 따로 안내합니다.` },
@@ -73,18 +77,35 @@ const TARGETS = [
   },
 ];
 
-const DEVICE = [
+const SPOT_LASERS = [
   {
-    icon: <Flame />,
-    title: "유펄스 CO2 레이저",
-    body: "조사 시간이 짧아 주변 조직으로 퍼지는 열이 적습니다. 시술 후 색소침착과 흉터 가능성을 낮출 수 있습니다.",
+    id: "shine-peel",
+    title: "샤인필 어븀야그 레이저",
+    wavelength: "2,940nm Er:YAG Laser",
+    body: "피부 조직의 수분에 잘 흡수되는 파장을 사용해 피부 표면을 정밀하게 제거합니다. 주변에 남는 열이 상대적으로 적어 얕은 병변을 제거할 때 고려할 수 있습니다.",
+    targets: ["편평사마귀", "얕은 점", "표피에 국한된 검버섯과 돌출성 병변"],
   },
   {
-    icon: <MoodSmile />,
-    title: "시술 중 부담 감소",
-    body: "마취 연고를 충분히 바른 뒤 진행합니다.",
+    id: "upulse",
+    title: "유펄스 CO₂ 레이저",
+    wavelength: "10,600nm CO₂ Laser",
+    body: "짧은 시간에 에너지를 전달해 조직을 제거합니다. 열로 조직을 응고시켜 지혈을 도울 수 있어, 다양한 크기와 깊이의 병변에 사용합니다.",
+    targets: ["점·돌출점", "편평사마귀", "검버섯", "쥐젖", "비립종", "피지샘증식증"],
   },
-];
+] as const;
+
+const LASER_COMPARISON = [
+  ["파장", "2,940nm", "10,600nm"],
+  ["주요 특징", "정밀한 표면 제거", "다양한 깊이의 병변 제거"],
+  ["주변 조직의 열 반응", "잔류 열이 상대적으로 적음", "열응고 효과가 있음"],
+  ["통증", "얕은 병변에서 통증 부담을 고려해 선택 가능", "시술 깊이·범위에 따라 다름"],
+  ["회복", "얕게 제거할 때 회복 부담을 고려해 선택 가능", "시술 깊이·범위에 따라 다름"],
+  ["편평사마귀", "진찰 후 가능", "진찰 후 가능"],
+  ["얕은 점", "진찰 후 가능", "진찰 후 가능"],
+  ["깊은 점·돌출점", "본원 어븀야그 시술 대상 제외", "진찰 후 결정"],
+  ["두꺼운 검버섯", "본원 어븀야그 시술 대상 제외", "진찰 후 결정"],
+  ["레이저 선택 추가 비용", "없음", "없음"],
+] as const;
 
 const AFTERCARE = [
   { title: "상처 보호", body: "안내받은 드레싱을 사용하세요. 연고를 처방받으셨다면 설명드린 횟수와 방법대로 바릅니다." },
@@ -105,8 +126,7 @@ const AFTERCARE = [
 const graph = buildGraph({
   path: "/skin/spot",
   name: "잡티 제거 (점·편평사마귀·쥐젖) – 일산한의원",
-  description:
-    "점, 편평사마귀, 쥐젖을 CO2 레이저로 제거합니다. 시술 전 확대경으로 병변을 확인합니다.",
+  description: `${laserDescription} ${SPOT_LASER_FEE_NOTE}`,
   about: {
     "@type": "MedicalCondition",
     name: "피부 양성 병변",
@@ -125,10 +145,11 @@ export default function SkinSpotPage() {
       <JsonLd graph={graph} />
       <SkinTreatmentHeader
         kind="spot"
-        title={<>점·편평사마귀·쥐젖 제거<br /><span className="text-primary">진찰부터 회복 관리까지</span></>}
-        description={FLAT_WART_FACE_SUMMARY}
+        title={<>점·편평사마귀·쥐젖 제거<br /><span className="text-primary">두 가지 레이저, 동일한 가격</span></>}
+        description="샤인필 어븀야그와 유펄스 CO₂ 중 병변의 종류와 깊이, 피부 상태에 맞는 레이저를 안내합니다. 통증이나 회복 기간이 걱정돼 어븀야그를 원하시면 진료 때 말씀해 주세요."
+        extra={<p className="mt-3 text-base font-semibold leading-relaxed text-ink">레이저 선택에 따른 추가 비용은 없습니다.</p>}
       />
-      <SectionJumpNav label="잡티 제거 안내 목차" items={[["prices", "시술 비용"], ["skin-visit", "진찰·시술 과정"], ["retouch", "리터치 안내"], ["skin-faq", "자주 묻는 질문"], ["skin-aftercare", "회복 관리"], ["spot-questions", "질문별 글"]]} />
+      <SectionJumpNav label="잡티 제거 안내 목차" items={[["prices", "시술 비용"], ["lasers", "레이저 비교"], ["skin-visit", "진찰·시술 과정"], ["retouch", "리터치 안내"], ["skin-faq", "자주 묻는 질문"], ["skin-aftercare", "회복 관리"], ["spot-questions", "질문별 글"]]} />
 
       {/* ── 비용 안내 ── */}
       <section id="prices" className="scroll-mt-28 bg-[var(--bg)]">
@@ -142,6 +163,45 @@ export default function SkinSpotPage() {
               <SpotRemovalPrices />
             </div>
           </SectionReveal>
+        </div>
+      </section>
+
+      <section id="lasers" className="section-padding scroll-mt-28 bg-[var(--surface)]">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="text-2xl font-bold text-ink sm:text-3xl">어떤 레이저를 선택하면 되나요?</h2>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            {SPOT_LASERS.map(laser => (
+              <article key={laser.id} className="rounded-2xl border border-line bg-card p-5 sm:p-6">
+                <Image src={`/images/devices/${laser.id}.webp`} alt={`${laser.title} 장비`} width={164} height={164} className="mx-auto h-40 w-40 object-contain" />
+                <h3 className="mt-4 text-xl font-semibold text-ink">{laser.title}</h3>
+                <p className="mt-2 font-semibold text-primary">{laser.wavelength}</p>
+                <p className="mt-3 leading-relaxed text-muted">{laser.body}</p>
+                <h4 className="mt-4 font-semibold text-ink">일산한의원 시술 대상</h4>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-muted">
+                  {laser.targets.map(target => <li key={target}>{target}</li>)}
+                </ul>
+              </article>
+            ))}
+          </div>
+          <p className="mt-4 leading-relaxed text-muted">깊거나 두꺼운 병변은 진찰 후 CO₂ 등 적합한 시술을 안내합니다.</p>
+          <div className="mt-6 overflow-hidden rounded-2xl border border-line bg-card">
+            <table className="w-full table-fixed break-keep text-left text-sm leading-relaxed sm:text-base">
+              <caption className="sr-only">샤인필 어븀야그와 유펄스 CO₂ 비교</caption>
+              <thead className="bg-surface text-ink">
+                <tr><th scope="col" className="w-[28%] p-2.5 sm:p-4">구분</th><th scope="col" className="p-2.5 sm:p-4">샤인필 어븀야그</th><th scope="col" className="p-2.5 sm:p-4">유펄스 CO₂</th></tr>
+              </thead>
+              <tbody>
+                {LASER_COMPARISON.map(([label, erbium, co2]) => (
+                  <tr key={label} className="border-t border-line last:bg-surface last:font-semibold [&>*]:align-top">
+                    <th scope="row" className="p-2.5 font-semibold text-ink sm:p-4">{label}</th>
+                    <td className="p-2.5 text-muted sm:p-4">{erbium}</td>
+                    <td className="p-2.5 text-muted sm:p-4">{co2}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-sm leading-relaxed text-muted">통증, 회복 기간, 흉터 및 색소침착 가능성은 병변의 깊이와 시술 범위, 피부 상태에 따라 달라질 수 있습니다.</p>
         </div>
       </section>
 
@@ -159,7 +219,7 @@ export default function SkinSpotPage() {
           <p className="mt-4 text-base leading-8 text-muted">{SPOT_RETOUCH.reason}</p>
           <p className="mt-3 text-base leading-8 text-muted">{SPOT_RETOUCH.timing}</p>
           <p className="mt-5 rounded-xl bg-card p-4 text-base font-semibold leading-8 text-primary">{SPOT_RETOUCH.cost}</p>
-          <p className="mt-3 text-sm leading-7 text-muted">위 금액은 최초 CO₂ 시술 후 남거나 다시 올라온 병변의 리터치 기준입니다. 시술 날짜와 회복 상태를 진료에서 확인합니다.</p>
+          <p className="mt-3 text-sm leading-7 text-muted">어븀야그와 CO₂ 시술 모두 리터치 기준을 동일하게 적용합니다. 시술 날짜와 회복 상태를 진료에서 확인합니다.</p>
           <Link href={postPath("skin", "일산-편평사마귀-가격")} className="mt-3 inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4">편평사마귀 시술 범위와 비용 자세히 보기 →</Link>
         </div>
       </section>
@@ -203,34 +263,6 @@ export default function SkinSpotPage() {
                   </h3>
                   <p className="mt-2 text-[14px] leading-[1.8] text-muted">
                     {t.body}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </SectionReveal>
-        </div>
-      </section>
-
-      {/* ── 장비 ── */}
-      <section className="bg-[var(--surface)]">
-        <div className="section-padding">
-          <SectionReveal>
-            <div className="mx-auto max-w-3xl text-center">
-              <SectionBadge icon={<Flame size={15} />} label="장비" />
-              <div className="mt-4">
-                <TwoTone as="h2" lead="열 손상을 " accent="줄인 방식" />
-              </div>
-            </div>
-
-            <div className="mx-auto mt-6 grid max-w-3xl gap-5 sm:grid-cols-2">
-              {DEVICE.map((d) => (
-                <div key={d.title} className="card p-6">
-                  <IconTile icon={d.icon} />
-                  <h3 className="mt-4 text-[16px] font-semibold text-ink">
-                    {d.title}
-                  </h3>
-                  <p className="mt-2 text-[14px] leading-[1.8] text-muted">
-                    {d.body}
                   </p>
                 </div>
               ))}

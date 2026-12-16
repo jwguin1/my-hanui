@@ -45,7 +45,9 @@ export const SPOT_PRICE_HEADERS: [string, string] = [
 export const SPOT_PRICE_NOTE =
   "전 항목 비급여입니다. 시술 범위는 진료 후 함께 정합니다.";
 
-/** 원장이 확인한 최초 CO₂ 시술 후 남거나 다시 올라온 병변의 리터치 기준. */
+export const SPOT_LASER_FEE_NOTE = "어븀야그와 CO₂는 같은 가격표를 적용하며, 레이저 선택에 따른 추가 비용은 없습니다.";
+
+/** 최초 잡티 제거 시술 후 남거나 다시 올라온 병변의 리터치 기준. */
 export const SPOT_RETOUCH_POLICY = {
   afterWeeks: 4,
   withinMonths: 6,

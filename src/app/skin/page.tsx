@@ -28,7 +28,7 @@ import { articleStub, buildGraph, faqEntities, itemListNode, physicianStubs } fr
 
 export const metadata = categoryMetadata("skin");
 const treatments = [
-  { slug: "spot", title: "잡티제거", summary: "점·편평사마귀·쥐젖", detail: "병변을 살펴보고 하나씩 제거합니다.", image: "/images/devices/upulse.webp", alt: "유펄스 CO₂ 레이저" },
+  { slug: "spot", title: "잡티제거", summary: "점·편평사마귀·쥐젖", detail: "샤인필 어븀야그와 유펄스 CO₂ 중 적합한 장비를 안내합니다.", image: "/images/devices/shine-peel.webp", alt: "샤인필 어븀야그 레이저" },
   { slug: "pigmentation", title: "색소·홍조·재생치료", summary: PIGMENTATION_PRICES.facePackage, detail: `얼굴 전체 1회 ${painWon(PIGMENTATION_PRICES.single)} · ${SKIN_LASER_AFTERCARE} 포함`, image: "/images/skin/consultation.webp", alt: "피부 분석 화면을 보며 상담하는 모습" },
   { slug: "toning", title: GENESIS_TONING.name, summary: `${TONING_SESSION} ${painWon(GENESIS_TONING.price)}`, detail: `${SKIN_LASER_AFTERCARE} 포함`, image: "/images/devices/element-tl.webp", alt: "엘리멘트 TL 레이저" },
   { slug: "lifting", title: "리프팅", summary: "슈링크 유니버스·볼뉴머", detail: "얼굴선과 피부 탄력을 함께 살핍니다.", image: "/images/devices/volnewmer.webp", alt: "볼뉴머 고주파 장비" },
