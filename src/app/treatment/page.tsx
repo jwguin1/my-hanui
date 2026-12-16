@@ -26,7 +26,7 @@ const treatments = [
   { title: "보험한약", body: "소화불량·생리통 등 건강보험 대상 6개 질환의 진단과 적용 여부를 확인해 처방합니다.", note: "10일 처방 본인부담금 4만원대", href: "/herbal/insurance", label: "6개 대상 질환과 보험 적용" },
   { title: "체질보약", body: `${CARE_GUIDE.herbalProcess} ${CARE_GUIDE.herbalTiming}`, note: "체질맞춤보약 · 두통·어지럼 · 갱년기 한약", href: "/herbal/tonic", label: "비급여 한약 구성과 가격" },
   { title: PIGMENTATION_PRICES.facePackage, body: "흑자·홍조·주근깨가 있는 부위를 진찰해 시술 범위와 레이저를 정합니다.", note: `얼굴 전체 1회 ${painWon(PIGMENTATION_PRICES.single)} · ${SKIN_LASER_AFTERCARE} 포함`, href: "/skin/pigmentation", label: "부위별 치료 과정과 가격" },
-  { title: GENESIS_TONING.name, body: "엘리멘트 TL 1064nm 롱펄스 레이저로 얼굴 전반의 피부결을 관리합니다.", note: `${TONING_SESSION} ${painWon(GENESIS_TONING.price)} · ${SKIN_LASER_AFTERCARE} 포함`, href: "/skin/toning", label: "제네시스 토닝 구성과 관리 방법" },
+  { title: GENESIS_TONING.name, body: "노블린 1064nm 롱펄스 레이저로 얼굴 전반의 피부결을 관리합니다.", note: `${TONING_SESSION} ${painWon(GENESIS_TONING.price)} · ${SKIN_LASER_AFTERCARE} 포함`, href: "/skin/toning", label: "제네시스 토닝 구성과 관리 방법" },
 ];
 export default function TreatmentPage() {
   const [nextClosure] = upcomingClinicClosedDates();

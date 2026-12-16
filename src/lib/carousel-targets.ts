@@ -5,8 +5,7 @@
  * 어느 쪽을 고르든 같은 말이 나오도록 title / 네비 앵커 / 푸터 앵커를
  * 여기 한 곳에서 정의하고, 각 소비처가 이 객체를 읽어 쓴다.
  *
- * 카드 썸네일은 og:image 가 아니라 "본문 최상단의 페이지 내 최대 이미지"에서
- * 나온다 → hero 필드가 그 이미지다. 실제 삽입은 components/PageHeroBanner.tsx.
+ * hero는 본문 첫 이미지에 쓰는 정사각형 원본이다. 실제 검색 노출은 네이버가 결정한다.
  *
  * 배너 파일 생성: npm run banners (scripts/generate-hero-banners.mjs)
  */
@@ -55,7 +54,7 @@ export const CAROUSEL_TARGETS = {
     navLabel: "피부 · 레이저",
     hero: {
       src: "/images/hero/skin-hero.jpg",
-      alt: "일산한의원 피부·레이저 – CO₂ 레이저, 점·편평사마귀",
+      alt: "피부·레이저 진료 안내 이미지",
     },
   },
   doctor: {
@@ -82,7 +81,7 @@ export const CAROUSEL_TARGETS = {
     navLabel: "오시는 길",
     hero: {
       src: "/images/hero/contact-hero.jpg",
-      alt: "일산한의원 오시는 길 – 경의중앙선 풍산역 2번출구",
+      alt: "풍산역 2번 출구에서 보이는 이마트 풍산점 외관",
     },
   },
 } as const satisfies Record<string, CarouselTarget>;

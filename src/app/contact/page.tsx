@@ -26,7 +26,9 @@ import JsonLd from "@/components/JsonLd";
 import { buildGraph } from "@/lib/schema";
 import ClinicMap from "@/components/ClinicMap";
 
-import PageHeader from "@/components/ui/PageHeader";
+import { BannerPhoto } from "@/components/PageHeroBanner";
+import SectionBadge from "@/components/ui/SectionBadge";
+import TwoTone from "@/components/ui/TwoTone";
 import { MapPin } from "@/components/ui/icons";
 
 export const revalidate = 3600;
@@ -56,23 +58,24 @@ export default function ContactPage() {
   return (
     <>
       <JsonLd graph={graph} />
-      {/* Hero */}
-      <PageHeader
-        badge="이마트 풍산점 3층"
-        icon={<MapPin size={15} />}
-        lead="오시는 "
-        accent="길"
-        description={CLINIC.transit + " · " + CLINIC.parking}
-      />
-
-      <section id="directions" className="mx-auto max-w-[1100px] px-5 pt-6 pb-3 md:px-8">
-        <h2 className="text-xl font-semibold text-ink">{CLINIC_ADDRESS_STREET}</h2>
-        <p className="mt-1 text-lg font-semibold text-primary">{CLINIC.building}</p>
-        <div className="mt-5 flex flex-wrap gap-3">
-          <PillButton href="https://naver.me/IItclnGB" variant="solid" icon={<MapPin size={18} />}>네이버 지도·길찾기 →</PillButton>
-          <PillButton href="#parking" variant="outline">주차 안내 ↓</PillButton>
-          <PillButton href="/doctor#weekly-schedule" variant="outline">의료진 진료 시간표</PillButton>
+      <header id="directions" className="scroll-mt-24 bg-surface">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-6 px-5 py-7 md:grid-cols-[1fr_1.3fr] md:px-8 md:py-10 xl:grid-cols-[1fr_680px]">
+          <div>
+            <SectionBadge icon={<MapPin size={15} />} label={CLINIC.building} />
+            <div className="mt-4"><TwoTone as="h1" lead="오시는 " accent="길" /></div>
+            <p className="mt-3 font-semibold text-ink">{CLINIC_ADDRESS_STREET}</p>
+            <p className="mt-2 leading-7 text-muted">{CLINIC.transit}<br />{CLINIC.building} · {CLINIC.parking}</p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              <PillButton href="https://naver.me/IItclnGB" variant="solid" icon={<MapPin size={18} />}>네이버 지도·길찾기 →</PillButton>
+              <PillButton href="#parking" variant="outline">주차 안내 ↓</PillButton>
+            </div>
+            <Link className="mt-1 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4" href="/doctor#weekly-schedule">의료진 진료 시간표 →</Link>
+          </div>
+          <BannerPhoto page="contact" sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1279px) 53vw, 680px"
+            className="mx-auto block aspect-[1.8] h-auto w-full max-w-[680px] rounded-2xl object-cover object-top" />
         </div>
+      </header>
+      <section className="mx-auto max-w-[1100px] px-5 pb-3 md:px-8">
         <div id="parking" className="mt-7 grid scroll-mt-24 items-start gap-6 md:grid-cols-[1.2fr_1fr]">
           <div>
             <h2 className="font-serif text-2xl font-semibold text-ink">풍산역에서 한의원까지</h2>

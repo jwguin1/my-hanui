@@ -1,11 +1,12 @@
 import Image from "next/image";
 import { CLINIC_PHOTOS, type ClinicPhotoKey } from "@/lib/clinic-photos";
 
-export default function ClinicPhoto({ photo, caption = true }: { photo: ClinicPhotoKey; caption?: boolean }) {
+export default function ClinicPhoto({ photo, caption = true, thumbnail = false }: { photo: ClinicPhotoKey; caption?: boolean; thumbnail?: boolean }) {
   const item = CLINIC_PHOTOS[photo];
+  const width = thumbnail ? 660 : item.width;
   return <figure className="overflow-hidden rounded-2xl border border-line bg-card">
-    <Image src={item.src} alt={item.alt} width={item.width} height={item.height}
-      sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 1023px) 50vw, 600px"
+    <Image src={item.src} alt={item.alt} width={width} height={Math.round(item.height * width / item.width)}
+      sizes={thumbnail ? "(max-width: 767px) 30vw, 330px" : "(max-width: 767px) calc(100vw - 48px), (max-width: 1023px) 50vw, 600px"}
       className="block h-auto w-full" />
     {caption && <figcaption className="p-5">
       <p className="text-base font-semibold leading-relaxed text-ink">{item.title}</p>

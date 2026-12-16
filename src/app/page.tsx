@@ -3,6 +3,7 @@ import ClinicPhoto from "@/components/ClinicPhoto";
 import { PainBodyLinks } from "@/components/PainSymptomFinder";
 import ConsultationActions from "@/components/ConsultationActions";
 import Link from "next/link";
+import { CAROUSEL_TARGETS } from "@/lib/carousel-targets";
 import Hero from "@/components/Hero";
 import VideoPoster from "@/components/VideoPoster";
 import { VISIT_FAQS } from "@/lib/visit-guide";
@@ -120,7 +121,7 @@ export default async function Home() {
     name: "일산한의원 | 이마트풍산점 – 고양시 일산 한의원",
     description:
       "고양시 일산동구 풍산역 2번 출구 도보 1분, 이마트 풍산점 3층. 평일 야간·일요일·공휴일 진료와 휴진 일정, 초음파·혈액검사, 통증·한약·피부 진료 안내. 주차 3시간 무료.",
-    image: "/og-image.jpg",
+    image: CAROUSEL_TARGETS.doctor.hero.src,
     faq: faqEntities(FAQS),
     nodes: [
       treatmentListNode,
@@ -172,7 +173,7 @@ export default async function Home() {
             <div className="mx-auto mt-7 grid max-w-5xl gap-4 md:grid-cols-3">
               {WHY_CARDS.map((card) => (
                 <div key={card.href} className="card grid grid-cols-[30%_1fr] overflow-hidden md:block">
-                  <div className="[&>figure]:h-full [&>figure]:rounded-none [&>figure]:border-0 [&_img]:h-full [&_img]:object-cover md:[&_img]:h-auto"><ClinicPhoto photo={card.photo} caption={false} /></div>
+                  <div className="[&>figure]:h-full [&>figure]:rounded-none [&>figure]:border-0 [&_img]:h-full [&_img]:object-cover md:[&_img]:h-auto"><ClinicPhoto photo={card.photo} caption={false} thumbnail /></div>
                   <div className="min-w-0 p-4 md:p-6">
                     <h3 className="text-base font-semibold text-ink md:text-lg">{card.heading}</h3>
                     <p className="mt-2 text-base leading-7 text-muted">{card.body}</p>

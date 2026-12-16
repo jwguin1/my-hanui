@@ -23,7 +23,7 @@ export const PIGMENTATION_FAQS = [
 ] as const;
 
 export const TONING_FAQS = [
-  { q: "어떤 장비를 사용하나요?", a: "엘리멘트 TL(ELEMENT-TL)의 1064nm 롱펄스 레이저를 사용합니다. 원장이 피부 상태와 이전 시술 이력을 확인하고 강도를 조절합니다." },
+  { q: "어떤 장비를 사용하나요?", a: "노블린(Nobleen)의 1064nm 롱펄스 레이저를 사용합니다. 원장이 피부 상태와 이전 시술 이력을 확인하고 강도를 조절합니다." },
   { q: "한 번에 몇 샷을 쏘나요?", a: `${GENESIS_TONING.name}은 ${TONING_SESSION}입니다. 얼굴에 고르게 조사하면서 피부 반응에 맞춰 강도를 조절합니다.` },
   { q: "가격과 구성은 어떻게 되나요?", a: `${GENESIS_TONING.name} ${TONING_SESSION}은 ${painWon(GENESIS_TONING.price)}입니다. ${SKIN_LASER_AFTERCARE}와 부가세가 포함됩니다.` },
   { q: "갈색 반점이나 홍조가 함께 있다면 어떻게 하나요?", a: "뚜렷한 반점이나 실핏줄, 홍조가 함께 있다면 진찰에서 피부결 관리와 병변에 맞춘 치료 중 무엇이 필요한지 안내합니다." },

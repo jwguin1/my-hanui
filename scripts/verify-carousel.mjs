@@ -85,7 +85,7 @@ const FROZEN = {
 const TARGETS = [
   {
     key: "home",
-    heroSrc: "/images/team-seven-natural.webp",
+    heroSrc: "/images/hero/doctor-seven-natural-hero.jpg",
     path: "/",
     // 홈 title 은 "…| 일산한의원" 형태가 아니고 FROZEN.homeTitle 로 따로 동결돼 있다.
     // canonical·og:image 도 홈 전용 블록에서 본다. 푸터 캐러셀 6개에도 홈은 없다.

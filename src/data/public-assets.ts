@@ -2328,6 +2328,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 720,
     "height": 720
   },
+  "/images/devices/nobleen.jpg": {
+    "width": 680,
+    "height": 680
+  },
   "/images/devices/picohi.webp": {
     "width": 720,
     "height": 720

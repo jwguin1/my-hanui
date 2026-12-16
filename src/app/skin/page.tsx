@@ -1,3 +1,6 @@
+import { BannerPhoto } from "@/components/PageHeroBanner";
+import { CAROUSEL_TARGETS } from "@/lib/carousel-targets";
+import { deviceImage, treatmentDevices } from "@/lib/skin-devices";
 import Link from "next/link";
 import Image from "next/image";
 import JsonLd from "@/components/JsonLd";
@@ -27,13 +30,16 @@ import { articleStub, buildGraph, faqEntities, itemListNode, physicianStubs } fr
  */
 
 export const metadata = categoryMetadata("skin");
-const treatments = [
-  { slug: "spot", title: "잡티제거", summary: "점·편평사마귀·쥐젖", detail: "샤인필 어븀야그와 유펄스 CO₂ 중 적합한 장비를 안내합니다.", image: "/images/devices/shine-peel.webp", alt: "샤인필 어븀야그 레이저" },
-  { slug: "pigmentation", title: "색소·홍조·재생치료", summary: PIGMENTATION_PRICES.facePackage, detail: `얼굴 전체 1회 ${painWon(PIGMENTATION_PRICES.single)} · ${SKIN_LASER_AFTERCARE} 포함`, image: "/images/skin/consultation.webp", alt: "피부 분석 화면을 보며 상담하는 모습" },
-  { slug: "toning", title: GENESIS_TONING.name, summary: `${TONING_SESSION} ${painWon(GENESIS_TONING.price)}`, detail: `${SKIN_LASER_AFTERCARE} 포함`, image: "/images/devices/element-tl.webp", alt: "엘리멘트 TL 레이저" },
-  { slug: "lifting", title: "리프팅", summary: "슈링크 유니버스·볼뉴머", detail: "얼굴선과 피부 탄력을 함께 살핍니다.", image: "/images/devices/volnewmer.webp", alt: "볼뉴머 고주파 장비" },
-  { slug: "hair-removal", title: "제모", summary: "얼굴·수염 레이저 제모", detail: "모발 굵기와 피부색에 맞춰 진행합니다.", image: "/images/devices/element-tl.webp", alt: "엘리멘트 TL 레이저" },
-] as const;
+const treatments = ([
+  { slug: "spot", title: "잡티제거", summary: "점·편평사마귀·쥐젖", detail: "샤인필 어븀야그와 유펄스 CO₂ 중 적합한 장비를 안내합니다." },
+  { slug: "pigmentation", title: "색소·홍조·재생치료", summary: PIGMENTATION_PRICES.facePackage, detail: `얼굴 전체 1회 ${painWon(PIGMENTATION_PRICES.single)} · ${SKIN_LASER_AFTERCARE} 포함` },
+  { slug: "toning", title: GENESIS_TONING.name, summary: `${TONING_SESSION} ${painWon(GENESIS_TONING.price)}`, detail: `노블린 · ${SKIN_LASER_AFTERCARE} 포함` },
+  { slug: "lifting", title: "리프팅", summary: "슈링크 유니버스·볼뉴머", detail: "얼굴선과 피부 탄력을 함께 살핍니다." },
+  { slug: "hair-removal", title: "제모", summary: "얼굴·수염 레이저 제모", detail: "모발 굵기와 피부색에 맞춰 진행합니다." },
+] as const).map(item => {
+  const device = treatmentDevices(item.slug)[0];
+  return { ...item, image: deviceImage(device.id), alt: device.name + " " + device.type };
+});
 const questions = [
   { q: "어떤 시술을 골라야 할지 모르겠어요.", a: "가장 신경 쓰이는 부위와 이전에 받은 시술을 알려주세요. 점이나 편평사마귀처럼 제거할 병변인지, 색소·혈관 치료가 필요한지 먼저 살펴보고 진료 방향을 안내합니다." },
   { q: "맞춤 치료와 토닝관리는 어떻게 다른가요?", a: "색소·홍조·재생치료는 갈색 반점, 붉은 부위, 실핏줄 등 치료할 부위에 맞춰 장비와 파장을 정합니다. 롱펄스 제네시스 토닝은 얼굴 전반의 피부결을 관리합니다." },
@@ -49,18 +55,22 @@ export default function SkinPage() {
     return { url: `${SITE_URL}${path}`, name: post.title, image, item: articleStub({ path, headline: post.title, description: post.description, datePublished: toISO8601KST(post.date), dateModified: toISO8601KST(post.updated ?? post.date), image, author: post.author }) };
   }));
   return <div className="skin-treatment bg-[var(--bg)]">
-    <JsonLd graph={buildGraph({ path: "/skin", name: "피부·레이저 | 일산한의원", description: CATEGORY_META.skin.description, image: CATEGORY_META.skin.ogImage, faq: faqEntities(questions), nodes: [list, ...physicianStubs(posts.map(post => post.author)), itemListNode("/skin", "treatments", "피부·레이저 진료", treatments.map(item => ({ url: `${SITE_URL}/skin/${item.slug}`, name: item.title })))] })} />
+    <JsonLd graph={buildGraph({ path: "/skin", name: "피부·레이저 | 일산한의원", description: CATEGORY_META.skin.description, image: CAROUSEL_TARGETS.skin.hero.src, faq: faqEntities(questions), nodes: [list, ...physicianStubs(posts.map(post => post.author)), itemListNode("/skin", "treatments", "피부·레이저 진료", treatments.map(item => ({ url: `${SITE_URL}/skin/${item.slug}`, name: item.title, image: SITE_URL + (item.slug === "hair-removal" ? "/skin/hair-removal/opengraph-image" : item.image) })))] })} />
     <div className="mx-auto max-w-6xl px-5 pb-12 pt-7 sm:px-8 sm:pt-14">
-      <header className="mb-5 sm:mb-8">
-        <p className="text-sm font-semibold text-primary">일산한의원 피부클리닉</p>
-        <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">피부·레이저</h1>
-        <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">내 피부에 필요한 치료와 관리, 여기서 찾아보세요.</p>
+      <header className="mb-6 grid items-center gap-5 md:grid-cols-[1fr_1fr] sm:mb-8">
+        <div>
+          <p className="text-sm font-semibold text-primary">일산한의원 피부클리닉</p>
+          <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">피부·레이저</h1>
+          <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">내 피부에 필요한 치료와 관리, 여기서 찾아보세요.</p>
+        </div>
+        <BannerPhoto page="skin" sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1151px) 46vw, 534px"
+          className="block aspect-[2.35] h-auto w-full rounded-2xl object-cover object-[center_12%]" />
       </header>
       <nav aria-label="피부·레이저 진료 선택" className="grid gap-2.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
         {treatments.map((item) => (
           <Link key={item.slug} href={`/skin/${item.slug}`} className="group flex min-h-20 items-center gap-4 rounded-2xl border border-line bg-white px-3 py-2.5 transition-colors hover:border-primary/60 focus-visible:outline-primary sm:min-h-36 sm:px-5 sm:py-4">
             <Image src={item.image} alt={item.alt} width={96} height={96} sizes="(min-width: 640px) 84px, 60px"
-              className={`h-[60px] w-[60px] shrink-0 rounded-lg sm:h-[84px] sm:w-[84px] ${item.slug === "pigmentation" ? "object-cover" : "object-contain"}`} />
+              className="h-[60px] w-[60px] shrink-0 rounded-lg object-contain sm:h-[84px] sm:w-[84px]" />
             <div className="min-w-0">
               <h2 className="text-lg font-bold leading-snug text-ink group-hover:text-primary sm:text-xl">{item.title}</h2>
               <p className="mt-0.5 text-base leading-snug text-muted">{item.summary}</p>

@@ -5,14 +5,13 @@ import Image from "next/image";
 import ConsultationActions from "./ConsultationActions";
 import ClinicVisitInfo from "./ClinicVisitInfo";
 import { CLINIC } from "@/lib/clinic";
-import { SKIN_DEVICES, TREATMENT_DEVICES, type SkinDeviceId } from "@/lib/skin-devices";
+import { deviceImage, treatmentDevices, type TREATMENT_DEVICES } from "@/lib/skin-devices";
 
 type Treatment = keyof typeof TREATMENT_DEVICES;
 type HeaderProps = { kind: Treatment; title: ReactNode; description: string };
 
 export function SkinTreatmentHeader({ kind, title, description, extra }: HeaderProps & { extra?: ReactNode }) {
-  const ids: readonly SkinDeviceId[] = TREATMENT_DEVICES[kind];
-  const devices = SKIN_DEVICES.filter((device) => ids.includes(device.id));
+  const devices = treatmentDevices(kind);
   const jumpClass = "inline-flex min-h-11 items-center justify-center rounded-full border border-line bg-white px-3 py-2 text-base font-semibold text-ink hover:border-primary/50 sm:px-4";
   return (
     <header className="skin-treatment border-b border-line bg-surface px-5 py-5 sm:px-8 md:py-10">
@@ -31,7 +30,7 @@ export function SkinTreatmentHeader({ kind, title, description, extra }: HeaderP
         <section aria-label="시술에 쓰는 장비" className={`grid gap-2 ${devices.length > 1 ? "grid-cols-2" : ""}`}>
           {devices.map((device) => (
             <figure key={device.id} className={`flex items-center justify-center gap-3 rounded-2xl border border-line bg-white p-3 ${devices.length > 1 ? "flex-col text-center" : ""} md:flex-col md:p-4 md:text-center`}>
-              <Image src={`/images/devices/${device.id}.webp`} alt={`${device.name} 장비`} width={180} height={180}
+              <Image src={deviceImage(device.id)} alt={`${device.name} 장비`} width={180} height={180}
                 sizes="(min-width: 768px) 140px, 70px" className="h-[70px] w-[70px] object-contain md:h-[140px] md:w-[140px]" />
               <figcaption>
                 <strong className="block text-base leading-snug text-ink">{device.name}</strong>

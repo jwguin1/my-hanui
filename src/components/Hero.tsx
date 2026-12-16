@@ -1,3 +1,4 @@
+import { BannerPhoto } from "@/components/PageHeroBanner";
 import Link from "next/link";
 import { CLINIC } from "@/lib/clinic";
 import { CLINIC_PHYSICIAN_COUNT } from "@/lib/schema";
@@ -28,8 +29,6 @@ const QUICK_LINKS = [
 export default function Hero() {
   return (
     <section className="home-hero bg-[var(--bg)]">
-      <link rel="preload" as="image" type="image/avif" href="/images/team-seven-natural.avif" media="(min-width: 768px)" fetchPriority="high" />
-      <link rel="preload" as="image" type="image/avif" href="/images/team-seven-natural-mobile.avif" media="(max-width: 767px)" fetchPriority="high" />
 
       <div className="mx-auto max-w-[1160px] px-5 pb-10 sm:px-8 lg:pb-14">
         <div className="grid items-center gap-5 pb-5 pt-6 sm:gap-8 md:grid-cols-[1fr_1fr] md:gap-10 md:py-9 lg:gap-12 lg:py-11">
@@ -72,15 +71,9 @@ export default function Hero() {
             </div>
           </div>
           <Link href="/doctor" className="group relative mx-auto block w-full max-w-[21rem] rounded-2xl sm:max-w-md md:max-w-none">
-            <picture>
-              <source media="(max-width: 767px)" srcSet="/images/team-seven-natural-mobile.avif" type="image/avif" />
-              <source media="(max-width: 767px)" srcSet="/images/team-seven-natural-mobile.webp" type="image/webp" />
-              <source srcSet="/images/team-seven-natural.avif" type="image/avif" />
-              <source srcSet="/images/team-seven-natural.webp" type="image/webp" />
-              <img src="/images/team-seven-natural.webp" alt="일산한의원 한의사 7명 단체사진"
-                width={1615} height={974} fetchPriority="high" loading="eager" decoding="async"
-                className="block h-auto w-full rounded-2xl" />
-            </picture>
+            <BannerPhoto page="doctor" alt="일산한의원 한의사 7명 단체사진"
+              sizes="(min-width: 1160px) 524px, (min-width: 768px) 46vw, (min-width: 640px) 448px, 336px"
+              className="block aspect-[5/3] h-auto w-full rounded-2xl object-cover object-top" />
             <span className="absolute bottom-2 right-2 rounded-full border border-line bg-white/95 px-3 py-1 text-sm font-semibold text-primary group-hover:underline">의료진 소개</span>
           </Link>
         </div>

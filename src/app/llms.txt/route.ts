@@ -209,7 +209,7 @@ ${FLAT_WART_PRICE_GROUPS.map(g => `- ${g.title}: ${g.rows.map(r => `${r.name} ${
 - 피코하이: 1064·532nm 피코 레이저. 엘리멘트 TL: 755·1064·532nm 롱펄스 레이저.
 - 흑자 1개 치료: ${LENTIGO_PRICES.map(r => `${r.name} ${painWon(r.price)}`).join(" / ")}.
 - ${PIGMENTATION_PRICES.facePackage}: ${PIGMENTATION_PRICES.packageScope} · ${painWon(PIGMENTATION_PRICES.single)} · ${SKIN_LASER_AFTERCARE} 포함. ${PIGMENTATION_PACKAGE_NOTE}
-- ${GENESIS_TONING.name}: 엘리멘트 TL 1064nm · ${TONING_SESSION} ${painWon(GENESIS_TONING.price)} · ${SKIN_LASER_AFTERCARE} 포함.
+- ${GENESIS_TONING.name}: 노블린 1064nm · ${TONING_SESSION} ${painWon(GENESIS_TONING.price)} · ${SKIN_LASER_AFTERCARE} 포함.
 - 색소·착색 부위별 1회: ${PIGMENTATION_AREA_PRICES.map(r => `${r.name} ${painWon(r.price)}`).join(" / ")}.
 - 얼굴·목은 전체, 나머지 부위는 양쪽 기준입니다. ${PIGMENTATION_COUPON_NOTE}
 - 위 가격은 모두 부가세 포함입니다. 2026-11-21 원내 기준.

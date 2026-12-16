@@ -180,7 +180,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   };
   return [...staticEntries, ...categoryEntries, ...postEntries].map(entry => {
     const path = new URL(entry.url).pathname;
-    const edited = ["/", "/contact", "/pricing", "/treatment"].includes(path) ? guideUpdated
+    const edited = ["/", "/contact", "/pricing", "/treatment", "/skin", "/skin/toning", "/skin/pigmentation"].includes(path) ? guideUpdated
       : updatedPaths.has(path) ? reviewDate : earlierEdits[path];
     return edited && (!entry.lastModified || edited > new Date(entry.lastModified))
       ? { ...entry, lastModified: edited } : entry;
