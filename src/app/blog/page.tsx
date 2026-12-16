@@ -68,7 +68,7 @@ export default function BlogArchivePage() {
     ...clinicDirectoryEntries(),
     ...getResearchArticles().map(article => ({
       title: article.title, description: article.summary, href: researchUrl(article), group: "연구노트",
-      keywords: [RESEARCH_CATEGORIES[article.category].label, article.question, ...article.tags, ...article.faq.map(faq => faq.question)].join(" "),
+      keywords: [RESEARCH_CATEGORIES[article.category].label, article.question, ...article.tags.filter(tag => tag.toUpperCase() !== "IPL"), ...article.faq.map(faq => faq.question)].join(" "),
     })),
   ];
   const list = itemListNode("/blog", "post-list", "환자 질문과 진료 안내", directory.map(e => ({ url: new URL(e.href, "https://www.ilsanhan.com").href, name: e.title })));

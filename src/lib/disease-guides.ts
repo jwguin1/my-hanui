@@ -518,9 +518,9 @@ export const DISEASE_GUIDES = [
   },
   {
     "category": "blog",
-    "slug": "일산-브이빔-ipl-색소레이저",
+    "slug": "일산-홍조-색소레이저",
     "group": "피부·시술 선택",
-    "keywords": "일산색소치료 일산기미제거 일산레이저 일산브이빔 일산IPL"
+    "keywords": "일산색소치료 일산기미제거 일산레이저 일산브이빔 일산홍조"
   },
   {
     "category": "skin",
