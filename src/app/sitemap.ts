@@ -10,7 +10,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const experienceUpdated = new Date("2026-11-03T00:00:00+09:00");
   const scheduleUpdated = new Date("2026-11-23T15:10:00+09:00");
   const visitGuidesUpdated = new Date("2026-11-23T14:48:12+09:00");
+  const guideUpdated = new Date("2026-12-16T23:00:00+09:00");
   const staticEntries: MetadataRoute.Sitemap = [
+    ...["/night", "/sunday", "/examination"].map(path => ({
+      url: BASE_URL + path, lastModified: guideUpdated, changeFrequency: "weekly" as const, priority: 0.9,
+    })),
     { url: `${BASE_URL}/conditions`, lastModified: new Date("2026-10-29T00:00:00+09:00"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/skin/questions`, lastModified: new Date("2026-10-27T00:00:00+09:00"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/skin/hair-removal`, lastModified: new Date("2026-10-27T00:00:00+09:00"), changeFrequency: "monthly", priority: 0.9 },
@@ -176,7 +180,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   };
   return [...staticEntries, ...categoryEntries, ...postEntries].map(entry => {
     const path = new URL(entry.url).pathname;
-    const edited = updatedPaths.has(path) ? reviewDate : earlierEdits[path];
+    const edited = ["/", "/contact", "/pricing", "/treatment"].includes(path) ? guideUpdated
+      : updatedPaths.has(path) ? reviewDate : earlierEdits[path];
     return edited && (!entry.lastModified || edited > new Date(entry.lastModified))
       ? { ...entry, lastModified: edited } : entry;
   });

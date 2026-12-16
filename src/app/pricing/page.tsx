@@ -124,6 +124,11 @@ export default function PricingPage() {
         </dl>
         <p className="font-semibold text-ink">{CLINIC.receptionNote}</p>
         <p>주말·공휴일은 점심시간 없이 진료합니다. {CLINIC.holidayClosedNote} {CLINIC.closedNote}</p>
+        <div className="flex flex-wrap gap-x-5">
+          <DetailLink href="/night">평일 야간진료</DetailLink>
+          <DetailLink href="/sunday">일요일·공휴일 진료</DetailLink>
+          <DetailLink href="/examination">검사 비용과 준비사항</DetailLink>
+        </div>
         <DetailLink href="/contact">위치·주차·방문 준비 안내</DetailLink>
       </PriceSection>
     </div>

@@ -33,7 +33,9 @@ export default function TreatmentPage() {
   return <>
     <JsonLd graph={buildGraph({ path: "/treatment", name: "진료 안내 – 일산한의원", description, faq: faqEntities(clinicFaqItems("/treatment")) })} />
     <PageHeader badge="진료 안내" lead="내 증상에 맞는 치료와" accent="비용을 확인하세요" stacked description={description} />
-    <div className="mx-auto max-w-5xl px-6 pt-2 text-center"><a href="#patient-faq" className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">원내 초음파·혈액검사와 건강보험 추나 안내</a></div>
+    <div className="mx-auto flex max-w-5xl flex-wrap justify-center gap-x-6 px-6 pt-2 text-center">
+      <Link href="/examination" className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">검사 항목과 금식·준비사항 →</Link>
+      <a href="#patient-faq" className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">원내 초음파·혈액검사와 건강보험 추나 안내</a></div>
     <div className="mx-auto grid max-w-5xl gap-5 px-6 py-10 md:grid-cols-2">{treatments.map(t => <section key={t.title} className="rounded-2xl border border-line bg-card p-6"><h2 className="font-serif text-xl font-semibold text-ink">{t.title}</h2><p className="mt-4 text-base leading-relaxed text-muted">{t.body}</p><p className="mt-4 text-sm font-medium leading-relaxed text-ink">{t.note}</p><Link href={t.href} className="mt-5 inline-block text-primary underline underline-offset-4">{t.label} →</Link></section>)}</div>
     <ClinicPatientQuestions path="/treatment" />
     <nav aria-label="다른 진료 안내" className="mx-auto flex max-w-5xl flex-wrap gap-5 px-6 pb-10 text-primary"><Link href="/accident">교통사고 →</Link><Link href="/diet/program">일산감비환 · 다이어트 →</Link><Link href="/skin/spot">잡티제거 →</Link><Link href="/skin/hair-removal">얼굴·수염 제모 →</Link><Link href="/skin/lifting">슈링크·볼뉴머 리프팅 →</Link><Link href="/aftercare">치료 후 관리 →</Link></nav>

@@ -100,6 +100,10 @@ ${holidaySchedules}
 
 ## 방문과 관리 안내
 
+- [일요일·공휴일 진료와 날짜별 접수 마감](${BASE}/sunday)
+- [평일 야간진료와 퇴근 후 방문 안내](${BASE}/night)
+- [초음파·혈액·소변검사와 준비사항](${BASE}/examination)
+
 - [진료비·소요 시간 안내](${BASE}/pricing)
 - [환자 질문 검색](${BASE}/blog)
 - [오늘 방문·접수 마감](${BASE}/contact#before-visit)

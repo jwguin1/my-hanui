@@ -46,7 +46,7 @@ MRI·CT는 해당 검사기관에서 시행합니다. 한의원 진찰에서 검
 
 MRI·CT가 필요한 경우에는 어떤 원인을 확인하려는지 설명한 뒤 검사기관으로 의뢰합니다. 검사 결과를 가져오시면 통증·저림이 나타나는 부위와 맞는지 함께 보겠습니다.
 
-[검사 전 금식과 원내 검사 안내](/treatment#patient-faq) · [카카오톡으로 검사·진료 문의](https://pf.kakao.com/_eXXun/chat)
+[검사 전 금식과 원내 검사 안내](/examination#preparation) · [카카오톡으로 검사·진료 문의](https://pf.kakao.com/_eXXun/chat)
 
 ## 참고 자료
 
