@@ -9,6 +9,7 @@ const renamedLaserGuides = [
   ["/skin/한의원-피코토닝-상담-시술", "/skin/한의원-피부레이저-상담-시술"],
   ["/skin/일산-루비레이저-피코토닝", "/skin/일산-루비레이저-피코레이저"],
   ["/blog/일산-브이빔-ipl-피코토닝", "/blog/일산-브이빔-ipl-색소레이저"],
+  ["/blog/일산-ldm-아쿠아필-아그네스", "/blog/일산-ldm-아쿠아필-골드ptt"],
 ] as const;
 
 const nextConfig: NextConfig = {

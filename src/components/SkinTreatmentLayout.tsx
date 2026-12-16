@@ -13,7 +13,6 @@ type HeaderProps = { kind: Treatment; title: ReactNode; description: string };
 export function SkinTreatmentHeader({ kind, title, description, extra }: HeaderProps & { extra?: ReactNode }) {
   const ids: readonly SkinDeviceId[] = TREATMENT_DEVICES[kind];
   const devices = SKIN_DEVICES.filter((device) => ids.includes(device.id));
-  const firstJump = kind === "agnes" ? { id: "treatment", label: "치료 안내" } : { id: "prices", label: "가격·구성" };
   const jumpClass = "inline-flex min-h-11 items-center justify-center rounded-full border border-line bg-white px-3 py-2 text-base font-semibold text-ink hover:border-primary/50 sm:px-4";
   return (
     <header className="skin-treatment border-b border-line bg-surface px-5 py-5 sm:px-8 md:py-10">
@@ -24,7 +23,7 @@ export function SkinTreatmentHeader({ kind, title, description, extra }: HeaderP
           <p className="mt-3 max-w-xl text-base leading-[1.65] text-muted sm:text-lg">{description}</p>
           {extra}
           <nav aria-label="페이지 바로가기" className="mt-4 flex flex-wrap gap-2 sm:mt-6">
-            <a href={`#${firstJump.id}`} className={jumpClass}>{firstJump.label}</a>
+            <a href="#prices" className={jumpClass}>가격·구성</a>
             <a href={kind === "spot" ? "#skin-faq" : "#questions"} className={jumpClass}>궁금한 질문</a>
             <a href={CLINIC.kakaoHref} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center rounded-full bg-[#fee500] px-3 py-2 text-base font-semibold text-[#3c1e1e] hover:bg-[#f2d900] sm:px-4">카카오톡 상담</a>
           </nav>
@@ -56,7 +55,7 @@ export default function SkinTreatmentLayout({kind,title,description,children}:He
   return <div className="skin-treatment bg-[var(--bg)]">
     <SkinTreatmentHeader kind={kind} title={title} description={description} />
     <div className="mx-auto max-w-4xl px-5 sm:px-6">{children}
-      <section className="py-10"><h2 className="text-xl font-bold">함께 살펴보는 피부 진료</h2><nav aria-label="관련 피부 진료" className="mt-5 grid gap-3 sm:grid-cols-2">{[["/skin/spot","잡티 제거 · 어븀야그·CO₂"],["/skin/pigmentation","흑자·홍조·주근깨 무제한 제거"],["/skin/toning","롱펄스 제네시스 토닝"],["/skin/lifting","슈링크·볼뉴머 · 리프팅"],["/skin/hair-removal","엘리멘트 TL · 얼굴 제모"],["/skin/agnes","아그네스 · 미세침 고주파"],["/skin/questions","피부 고민별 질문 · 치료 선택"]].filter(([href])=>href!==`/skin/${kind}`).map(([href,label])=><Link key={href} href={href} className="rounded-xl border border-line bg-white p-5 text-base font-semibold leading-relaxed text-primary">{label} →</Link>)}</nav></section>
+      <section className="py-10"><h2 className="text-xl font-bold">함께 살펴보는 피부 진료</h2><nav aria-label="관련 피부 진료" className="mt-5 grid gap-3 sm:grid-cols-2">{[["/skin/spot","잡티 제거 · 어븀야그·CO₂"],["/skin/pigmentation","흑자·홍조·주근깨 무제한 제거"],["/skin/toning","롱펄스 제네시스 토닝"],["/skin/lifting","슈링크·볼뉴머 · 리프팅"],["/skin/hair-removal","엘리멘트 TL · 얼굴 제모"],["/skin/questions","피부 고민별 질문 · 치료 선택"]].filter(([href])=>href!==`/skin/${kind}`).map(([href,label])=><Link key={href} href={href} className="rounded-xl border border-line bg-white p-5 text-base font-semibold leading-relaxed text-primary">{label} →</Link>)}</nav></section>
       <section id="consultation" className="scroll-mt-28 border-t border-line py-12 text-center"><h2 className="text-2xl font-bold">내 피부에 맞는 구성, 함께 골라보세요.</h2><p className="mt-4 text-base leading-relaxed text-muted">고민 부위와 이전 시술 이력, 희망 일정을 카카오톡으로 남겨주세요.<br />진료시간 내 의료진이 상담해드립니다.</p><ClinicVisitInfo className="mt-6"/><ConsultationActions directions className="mt-6"/></section>
     </div>
   </div>;

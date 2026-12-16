@@ -114,12 +114,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.9,
     },
     {
-      url: `${BASE_URL}/skin/agnes`,
-      lastModified: new Date("2026-11-12T00:00:00+09:00"),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
       url: `${BASE_URL}/accident`,
       changeFrequency: "monthly",
       priority: 0.9,
@@ -170,7 +164,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const reviewDate = new Date("2026-11-21T00:00:00+09:00");
   const updatedPaths = new Set([
     "/", "/about", "/doctor", "/media", "/blog", "/accident", "/pain/chronic", "/autonomic/care", "/treatment",
-    "/skin", "/skin/spot", "/skin/pigmentation", "/skin/toning", "/skin/lifting", "/skin/hair-removal", "/skin/agnes",
+    "/skin", "/skin/spot", "/skin/pigmentation", "/skin/toning", "/skin/lifting", "/skin/hair-removal",
     "/internal/dyspepsia", "/herbal/tonic", "/herbal/insurance/facial-palsy", "/herbal/insurance/stroke",
     ...HERBAL_GUIDES.filter(guide => guide.category === "tonic").map(herbalPath),
   ]);

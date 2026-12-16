@@ -512,9 +512,9 @@ export const DISEASE_GUIDES = [
   },
   {
     "category": "blog",
-    "slug": "일산-ldm-아쿠아필-아그네스",
+    "slug": "일산-ldm-아쿠아필-골드ptt",
     "group": "피부·시술 선택",
-    "keywords": "일산LDM 일산아쿠아필 일산염증주사 일산아그네스 일산골드PTT"
+    "keywords": "일산LDM 일산아쿠아필 일산염증주사 일산골드PTT"
   },
   {
     "category": "blog",

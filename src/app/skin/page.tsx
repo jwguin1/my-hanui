@@ -33,7 +33,6 @@ const treatments = [
   { slug: "toning", title: GENESIS_TONING.name, summary: `${TONING_SESSION} ${painWon(GENESIS_TONING.price)}`, detail: `${SKIN_LASER_AFTERCARE} 포함`, image: "/images/devices/element-tl.webp", alt: "엘리멘트 TL 레이저" },
   { slug: "lifting", title: "리프팅", summary: "슈링크 유니버스·볼뉴머", detail: "얼굴선과 피부 탄력을 함께 살핍니다.", image: "/images/devices/volnewmer.webp", alt: "볼뉴머 고주파 장비" },
   { slug: "hair-removal", title: "제모", summary: "얼굴·수염 레이저 제모", detail: "모발 굵기와 피부색에 맞춰 진행합니다.", image: "/images/devices/element-tl.webp", alt: "엘리멘트 TL 레이저" },
-  { slug: "agnes", title: "아그네스", summary: "반복되는 여드름·피지선", detail: "미세침 고주파 치료를 알아보세요.", image: "/images/devices/agnes.webp", alt: "아그네스 미세침 고주파 장비" },
 ] as const;
 const questions = [
   { q: "어떤 시술을 골라야 할지 모르겠어요.", a: "가장 신경 쓰이는 부위와 이전에 받은 시술을 알려주세요. 점이나 편평사마귀처럼 제거할 병변인지, 색소·혈관 치료가 필요한지 먼저 살펴보고 진료 방향을 안내합니다." },

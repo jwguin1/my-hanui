@@ -62,7 +62,6 @@ export const SITE_NAV: NavGroup[] = [
           { href: "/skin/toning", label: "롱펄스 제네시스 토닝" },
           { href: "/skin/lifting", label: "리프팅 · 슈링크·볼뉴머" },
           { href: "/skin/hair-removal", label: "제모 · 얼굴·수염" },
-          { href: "/skin/agnes", label: "아그네스 · 미세침 고주파" },
         ],
       },
     ],

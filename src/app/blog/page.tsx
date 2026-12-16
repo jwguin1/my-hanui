@@ -1,5 +1,4 @@
 import { clinicDirectoryEntries } from "@/lib/clinic-patient-questions";
-import { AGNES_FAQS } from "@/lib/agnes";
 import { HOME_VISIT_FAQS } from "@/lib/home-visit";
 import { PIGMENTATION_FAQS, TONING_FAQS } from "@/lib/skin-laser-care";
 import { LIFTING_FAQS, HAIR_REMOVAL_FAQS } from "@/lib/skin-treatment";
@@ -31,7 +30,6 @@ export default function BlogArchivePage() {
     { path: "/skin/toning", label: "롱펄스 제네시스 토닝", group: "미용", faqs: TONING_FAQS },
     { path: "/skin/lifting", label: "리프팅 초음파 고주파 슈링크 볼뉴머", group: "미용", faqs: LIFTING_FAQS },
     { path: "/skin/hair-removal", label: "얼굴 제모 수염 면도", group: "미용", faqs: HAIR_REMOVAL_FAQS },
-    { path: "/skin/agnes", label: "아그네스 반복성 여드름 피지선", group: "미용", faqs: AGNES_FAQS },
     { path: "/pricing", label: "가격 비용 건강보험 추나 약침", group: "비용·방문 안내", faqs: PRICING_VISIT_FAQS },
   ];
   const directory: QuestionEntry[] = [
