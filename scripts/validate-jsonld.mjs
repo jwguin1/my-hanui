@@ -67,6 +67,7 @@ import {
   EXTRA_REMOVAL_PRICES,
   LENTIGO_PRICES,
   PIGMENTATION_AREA_PRICES,
+  pigmentFivePrice,
   AFTERCARE_PRODUCTS,
   allowedSkinAmounts,
   perSpot,
@@ -443,8 +444,22 @@ function checkPrices(pagePath, html, errors) {
     );
   }
 
-  // B. 표 행 대조
-  for (const cells of tableRows(html)) {
+  // 색소치료의 1회·5회 표와 잡티 제거의 100개·무제한 표에 같은 부위명이 있다.
+  const rows = tableRows(html);
+  const pigmentPackages = decodeURIComponent(pagePath) === "/skin/pigmentation";
+  if (pigmentPackages) {
+    for (const area of PIGMENTATION_AREA_PRICES) {
+      const matches = rows.filter(cells => cells[0] === area.name);
+      const expected = [area.price, pigmentFivePrice(area)];
+      const values = matches[0]?.slice(1).map(cell => moneyTokens(cell)) ?? [];
+      if (matches.length !== 1 || values.length !== 2 ||
+          expected.some((price, i) => values[i].length !== 1 || values[i][0].value !== price)) {
+        errors.push(`색소치료 "${area.name}" 1회·5회 총액을 확인하세요 — 정본 ${expected.join(" / ")}원`);
+      }
+    }
+  }
+  for (const cells of rows) {
+    if (pigmentPackages && PIGMENTATION_AREA_PRICES.some(area => area.name === cells[0])) continue;
     // 같은 부위명도 색소치료, 잡티 제거, 리터치에서 서로 다른 금액을 쓴다.
     if (cells.length === 2) {
       const path = decodeURIComponent(pagePath);

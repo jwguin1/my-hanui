@@ -50,6 +50,9 @@ const FROZEN = {
     `${SITE_URL}/doctor`,
     `${SITE_URL}/about`,
     `${SITE_URL}/contact`,
+    `${SITE_URL}/night`,
+    `${SITE_URL}/sunday`,
+    `${SITE_URL}/examination`,
     `${SITE_URL}/pain/acute`,
     `${SITE_URL}/pain/chronic`,
     `${SITE_URL}/diet/program`,
@@ -82,20 +85,21 @@ const FROZEN = {
 const TARGETS = [
   {
     key: "home",
+    heroSrc: "/images/team-seven-natural.webp",
     path: "/",
     // 홈 title 은 "…| 일산한의원" 형태가 아니고 FROZEN.homeTitle 로 따로 동결돼 있다.
     // canonical·og:image 도 홈 전용 블록에서 본다. 푸터 캐러셀 6개에도 홈은 없다.
     skip: ["title", "footerAnchor", "frozen"],
   },
   { key: "pain", path: "/pain", title: "통증 · 근골격 – 추나, 초음파약침" },
-  { key: "diet", path: "/diet", title: "다이어트 – 일산감비환 한방 체질 처방" },
-  { key: "skin", path: "/skin", title: "피부 · 레이저 – CO₂, 점·편평사마귀" },
+  { key: "diet", path: "/diet", title: "일산감비환 · 다이어트 한약 안내" },
+  { key: "skin", path: "/skin", title: "피부 · 레이저 – 잡티제거·토닝·리프팅·제모" },
   { key: "doctor", path: "/doctor", heroSrc: "/images/hero/doctor-seven-natural-hero.jpg", title: "의료진 – 한의사 7인 협진" },
   { key: "about", path: "/about", title: "병원 소개 – 이마트 풍산점 3층" },
   {
     key: "contact",
     path: "/contact",
-    title: "오시는 길 – 경의중앙선 풍산역 2번출구",
+    title: "오시는 길 | 풍산역 2번 출구 도보 1분 · 주차 3시간 무료",
   },
 ];
 
@@ -279,7 +283,10 @@ for (const t of TARGETS) {
   // 페이지 내 최대 렌더 이미지 — 히어로는 680px, 나머지 카드 썸네일은 360px 이하 유지
   const bigger = imgs
     .filter((i) => i.src !== heroSrc)
-    .filter((i) => Number(i.width) > 1080);
+    // next/image 갤러리는 원본 폭 1280으로 기록되지만 데스크톱 표시 폭은 600이다.
+    .filter((i) => Number(i.width) > Number(hero.width))
+    .filter((i) => !(i.src?.startsWith("/_next/image?url=%2Fimages%2Fclinic%2F") &&
+      i.sizes?.endsWith(", 600px") && hero.sizes?.endsWith(", 680px")));
   check(
     `${t.path} 히어로가 최대 이미지`,
     bigger.length === 0,

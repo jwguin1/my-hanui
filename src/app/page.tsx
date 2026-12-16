@@ -67,7 +67,7 @@ const TRUST_STATS = [
 const TRUST_STATS_SOURCE = `${CLINIC.foundingYear}년 개원 이래 누적 · 원내 진료기록(EMR) 기준`;
 
 const WHY_CARDS = [
-  { photo: "ultrasound" as const, heading: "초음파로 확인", body: "필요한 부위를 살펴 통증의 원인과 치료 방향을 설명합니다.", href: "/pain/chronic", linkLabel: "통증 진료 안내" },
+  { photo: "ultrasound" as const, heading: "초음파로 확인", body: "필요한 부위를 살펴 통증의 원인과 치료 방향을 설명합니다.", href: "/examination", linkLabel: "초음파·혈액검사 안내" },
   { photo: "chuna" as const, heading: "7인 한의사 협진", body: "각 원장의 경력과 진료 분야를 확인하세요.", href: "/doctor", linkLabel: "의료진 소개" },
   { photo: "ict" as const, heading: "경과에 맞춘 치료", body: "통증과 움직임의 변화를 살펴 다음 치료를 정합니다.", href: "/pain/acute#visit-guide", linkLabel: "치료 과정 안내" },
 ];
@@ -119,7 +119,7 @@ export default async function Home() {
     path: "/",
     name: "일산한의원 | 이마트풍산점 – 고양시 일산 한의원",
     description:
-      "일산한의원. 이마트풍산점 3층. 침, 한약, 초음파진단, 피부레이저, 추나, 약침, 경의중앙선 풍산역 2번출구. 031-976-7706.",
+      "고양시 일산동구 풍산역 2번 출구 도보 1분, 이마트 풍산점 3층. 평일 야간·일요일·공휴일 진료와 휴진 일정, 초음파·혈액검사, 통증·한약·피부 진료 안내. 주차 3시간 무료.",
     image: "/og-image.jpg",
     faq: faqEntities(FAQS),
     nodes: [

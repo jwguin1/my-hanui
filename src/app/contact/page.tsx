@@ -1,3 +1,5 @@
+import VisitDate from "@/components/VisitDate";
+import { koreaToday } from "@/lib/visit-day";
 import { ClinicPhotoGallery } from "@/components/ClinicPhoto";
 import VisitBooking from "./_components/VisitBooking";
 import ConsultationActions from "@/components/ConsultationActions";
@@ -56,11 +58,11 @@ export default function ContactPage() {
       <JsonLd graph={graph} />
       {/* Hero */}
       <PageHeader
-        badge="위치 안내"
+        badge="이마트 풍산점 3층"
         icon={<MapPin size={15} />}
         lead="오시는 "
         accent="길"
-        description="이마트 풍산점 3층 · 경의중앙선 풍산역 2번 출구 도보 1분"
+        description={CLINIC.transit + " · " + CLINIC.parking}
       />
 
       <section id="directions" className="mx-auto max-w-[1100px] px-5 pt-6 pb-3 md:px-8">
@@ -71,19 +73,37 @@ export default function ContactPage() {
           <PillButton href="#parking" variant="outline">주차 안내 ↓</PillButton>
           <PillButton href="/doctor#weekly-schedule" variant="outline">의료진 진료 시간표</PillButton>
         </div>
-        <VisitBooking />
-        <div id="parking" className="mt-6 grid scroll-mt-24 gap-4 rounded-2xl bg-surface p-5 text-base leading-relaxed md:grid-cols-2">
-          <div><h3 className="font-semibold text-ink">자가용 · 3시간 무료주차</h3><p className="mt-2 text-muted">이마트 4·5·6·7층에 주차 후 3층으로 내려오세요. 엘리베이터에서 내린 뒤 좌측 끝에 있습니다.</p></div>
-          <div><h3 className="font-semibold text-ink">전철 · 풍산역 2번 출구</h3><p className="mt-2 text-muted">출구에서 100m, 도보 약 1분입니다. 이마트 3층 에스컬레이터에서 내려오면 바로 보입니다.</p></div>
+        <div id="parking" className="mt-7 grid scroll-mt-24 items-start gap-6 md:grid-cols-[1.2fr_1fr]">
+          <div>
+            <h2 className="font-serif text-2xl font-semibold text-ink">풍산역에서 한의원까지</h2>
+            <p className="mt-2 leading-7 text-muted">경의중앙선 풍산역 2번 출구로 나오세요. 이마트 풍산점까지 약 100m, 걸어서 1분 거리입니다. 3층 에스컬레이터 앞에서 일산한의원 간판을 찾으세요.</p>
+            <h2 className="mt-6 font-serif text-2xl font-semibold text-ink">자가용 · 3시간 무료주차</h2>
+            <ol className="mt-2 list-decimal space-y-1 pl-5 leading-7 text-muted marker:font-semibold marker:text-primary">
+              <li>내비게이션에 ‘이마트 풍산점’을 입력하세요.</li>
+              <li>이마트 <strong className="text-ink">4·5·6·7층</strong>에 주차하세요.</li>
+              <li>엘리베이터로 <strong className="text-ink">3층</strong>에 내려 왼쪽 끝으로 오세요.</li>
+            </ol>
+            <Link href="#arrival-photos" className="mt-2 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">입구·접수 데스크 사진 보기 →</Link>
+          </div>
+          <VisitDate initial={koreaToday(now)} />
         </div>
+        <nav aria-label="방문 시간과 검사 안내" className="my-3 flex flex-wrap gap-x-6 font-semibold text-primary underline underline-offset-4">
+          <Link href="/night" className="inline-flex min-h-11 items-center">평일 야간진료</Link>
+          <Link href="/sunday" className="inline-flex min-h-11 items-center">일요일·공휴일 진료</Link>
+          <Link href="/examination" className="inline-flex min-h-11 items-center">초음파·혈액검사 준비</Link>
+          <Link href="#before-visit" className="inline-flex min-h-11 items-center">휴진일 확인</Link>
+        </nav>
+        <VisitBooking />
         <div id="from-unjeong" className="mt-6 scroll-mt-24">
           <h2 className="text-xl font-semibold text-ink">파주 운정에서 오시는 길</h2>
           <p className="mt-2 max-w-3xl text-base leading-7 text-muted">운정역에서 일산 방면 경의중앙선 일반열차를 타세요. 야당·탄현·일산역을 지나 네 번째 역인 풍산역에서 내리시면 됩니다. 2번 출구로 나와 이마트 풍산점 3층으로 올라오세요.</p>
           <p className="mt-2 max-w-3xl text-base leading-7 text-muted">차로 오실 때는 내비게이션에 ‘이마트 풍산점’을 입력하세요. 주차 후 엘리베이터로 3층에 내려 왼쪽 끝으로 오세요. <strong className="font-semibold text-ink">{CLINIC.parkingDetail}</strong></p>
           <p className="mt-2 text-base leading-7 text-ink">{CLINIC.receptionNote}</p>
+        </div>
+        <div>
           <DoctorSchedule embedded />
           <p className="mt-4 max-w-3xl text-base leading-7 text-muted">원하는 원장님과 방문 시간을 <a href={CLINIC.kakaoHref} className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">카카오톡</a>이나 <a href={CLINIC.telHref} className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">전화 {CLINIC.tel}</a>로 알려주세요.</p>
-          <nav aria-label="운정에서 방문하기 전 확인" className="mt-2 flex flex-wrap gap-x-6 font-semibold text-primary underline underline-offset-4">
+          <nav aria-label="진료 예약 전 확인" className="mt-2 flex flex-wrap gap-x-6 font-semibold text-primary underline underline-offset-4">
             <Link href="#before-visit" className="inline-flex min-h-11 items-center">진료일·휴진일 확인</Link>
             <Link href="/pricing#pain" className="inline-flex min-h-11 items-center">초음파 유도 약침 비용</Link>
             <a href={CLINIC.kakaoHref} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center">피부 시술 카카오톡 문의 ↗</a>
@@ -179,7 +199,7 @@ export default function ContactPage() {
         </div>
         <p className="mt-5 leading-relaxed text-muted">카카오톡에는 {CLINIC.consultationPrompt}</p>
       </section>
-      <ClinicPhotoGallery photos={["entrance", "reception"]} title="이 간판과 데스크를 찾아오세요" id="arrival-photos" />
+      <ClinicPhotoGallery photos={["entrance", "reception"]} title="이마트 풍산점 3층 입구와 접수 데스크" id="arrival-photos" />
 
 
     </>

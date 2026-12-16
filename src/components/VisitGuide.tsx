@@ -43,7 +43,7 @@ export default function VisitGuide({ path, title, description, questions, childr
               <Link className={linkStyle} href="/contact#parking">오시는 길·주차</Link>
             </nav>
           </div>
-          <VisitDate initial={koreaToday(now)} />
+          <VisitDate initial={koreaToday(now)} mode={weekend ? "sunday" : "night"} />
         </div>
       </section>
       <div className="mx-auto max-w-5xl px-5 pb-10">

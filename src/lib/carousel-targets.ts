@@ -78,7 +78,7 @@ export const CAROUSEL_TARGETS = {
   },
   contact: {
     path: "/contact",
-    title: "오시는 길 – 경의중앙선 풍산역 2번출구",
+    title: "오시는 길 | 풍산역 2번 출구 도보 1분 · 주차 3시간 무료",
     navLabel: "오시는 길",
     hero: {
       src: "/images/hero/contact-hero.jpg",

@@ -3,14 +3,15 @@ import { CLINIC } from "@/lib/clinic";
 import { CLINIC_PHYSICIAN_COUNT } from "@/lib/schema";
 import PillButton from "@/components/ui/PillButton";
 import {
-  Activity, BodyScan, Clock, HeartMonitor, Herb, ListCheck, MapPin,
-  MessageCircle, Scan, Soup, Spine, Users,
+  Activity, BodyScan, HeartMonitor, Herb, ListCheck, MapPin,
+  MessageCircle, Scan, Soup, Spine,
 } from "@/components/ui/icons";
 
-const META = [
-  { icon: <Users size={16} />, label: `${CLINIC_PHYSICIAN_COUNT}인 의료진 시간표`, href: "/doctor#weekly-schedule" },
-  { icon: <HeartMonitor size={16} />, label: "초음파 진단" },
-  { icon: <Clock size={16} />, label: `평일 ${CLINIC.hours.weekdayAfternoon.closes} · 주말 ${CLINIC.hours.weekend.closes}까지` },
+const VISIT_LINKS = [
+  { label: "평일 야간진료", value: CLINIC.hours.weekdayAfternoon.closes + "까지", href: "/night" },
+  { label: "토·일·공휴일", value: CLINIC.hours.weekend.closes + "까지", href: "/sunday" },
+  { label: "의료진", value: CLINIC_PHYSICIAN_COUNT + "인 시간표", href: "/doctor#weekly-schedule" },
+  { label: "무료주차", value: "3시간", href: "/contact#parking" },
 ];
 
 const QUICK_LINKS = [
@@ -31,9 +32,9 @@ export default function Hero() {
       <link rel="preload" as="image" type="image/avif" href="/images/team-seven-natural-mobile.avif" media="(max-width: 767px)" fetchPriority="high" />
 
       <div className="mx-auto max-w-[1160px] px-5 pb-10 sm:px-8 lg:pb-14">
-        <div className="grid items-center gap-5 pb-5 pt-6 sm:gap-8 md:grid-cols-[1fr_1.08fr] md:gap-10 md:py-12 lg:gap-14 lg:py-14">
+        <div className="grid items-center gap-5 pb-5 pt-6 sm:gap-8 md:grid-cols-[1fr_1fr] md:gap-10 md:py-9 lg:gap-12 lg:py-11">
           <div>
-            <p className="text-sm font-semibold leading-relaxed text-primary">고양시 일산동구 · {CLINIC.building}</p>
+            <p className="text-sm font-semibold leading-relaxed text-primary">풍산역 2번 출구 도보 1분 · {CLINIC.building}</p>
             <h1 className="mt-3 text-[clamp(30px,8.9vw,36px)] font-bold leading-[1.18] tracking-[-0.04em] text-ink md:mt-5 md:text-[clamp(38px,4.3vw,56px)]">
               <span className="block">“이건 치료</span>
               <span className="relative isolate mt-1 inline-block text-primary">
@@ -45,10 +46,30 @@ export default function Hero() {
               저희가 자주 드리는 말씀입니다.<br />
               <strong className="font-semibold text-ink">필요한 치료만, 충분히 설명하고 권합니다.</strong>
             </p>
-            <p className="mt-2 text-base leading-[1.65] text-muted">통증·다이어트·피부 미용·기능성 소화불량을 진료합니다.</p>
-            <PillButton href={CLINIC.kakaoHref} variant="kakao" icon={<MessageCircle size={18} />} className="mt-6 min-h-12 !text-base max-lg:!hidden">
-              카카오톡 상담
-            </PillButton>
+            <p className="mt-2 text-base leading-relaxed text-muted">통증·다이어트·피부 미용·기능성 소화불량을 진료합니다.</p>
+            <nav aria-label="진료시간과 방문 안내" className="mt-5 border-y border-line py-3">
+              <ul className="grid grid-cols-2 gap-y-2 min-[365px]:grid-cols-4 md:grid-cols-2 lg:grid-cols-4">
+                {VISIT_LINKS.map(({ label, value, href }) => (
+                  <li key={href} className="border-line even:border-l min-[365px]:[&:nth-child(3)]:border-l md:[&:nth-child(3)]:border-0 lg:[&:nth-child(3)]:border-l">
+                    <Link href={href} className="group flex min-h-14 flex-col items-center justify-center gap-1">
+                      <span className="text-[13px] font-medium text-muted">{label}</span>
+                      <strong className="text-[15px] font-bold tracking-tight text-primary group-hover:underline sm:text-lg">{value}</strong>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <div className="mt-1 flex flex-wrap items-center gap-x-3 text-sm font-semibold text-primary">
+              <Link href="/examination" className="inline-flex min-h-11 items-center gap-1.5 hover:underline">
+                <HeartMonitor size={17} />초음파·혈액·소변검사 →
+              </Link>
+              <Link href="/skin" className="inline-flex min-h-11 items-center hover:underline">피부 정밀분석 →</Link>
+            </div>
+            <div className="mt-2 flex flex-wrap items-center gap-2">
+              <PillButton href={CLINIC.kakaoHref} variant="kakao" icon={<MessageCircle size={17} />} className="!px-4 max-lg:!hidden">카카오톡 상담</PillButton>
+              <PillButton href="/contact#visit-date" variant="solid" className="!px-4">오늘 진료시간</PillButton>
+              <PillButton href="/contact" variant="outline" icon={<MapPin size={16} />} className="!px-4">오시는 길</PillButton>
+            </div>
           </div>
           <Link href="/doctor" className="group relative mx-auto block w-full max-w-[21rem] rounded-2xl sm:max-w-md md:max-w-none">
             <picture>
@@ -79,14 +100,6 @@ export default function Hero() {
             ))}
           </ul>
         </nav>
-        <ul aria-label="의료진과 진료시간" className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm font-medium leading-relaxed text-primary">
-          {META.map(({ icon, label, href }) => (
-            <li key={label} className="flex items-center gap-1.5">
-              {icon && <span aria-hidden="true">{icon}</span>}
-              {href ? <Link href={href} className="inline-flex min-h-11 items-center underline underline-offset-4">{label}</Link> : label}
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );

@@ -8,6 +8,18 @@ export function koreaToday(now = new Date()) {
   return new Date(now.getTime() + 9 * 3600000).toISOString().slice(0, 10);
 }
 
+// 일요일 안내에는 가까운 일요일을 표시하며 휴진인 경우에도 건너뛰지 않는다.
+export function suggestedVisitDate(today: string, mode: "sunday" | "night" | "today") {
+  if (mode === "today") return today;
+  const from = Date.parse(today + "T00:00:00Z");
+  for (let i = 0; i < 7; i++) {
+    const day = new Date(from + i * 86400000);
+    const date = day.toISOString().slice(0, 10);
+    if (mode === "sunday" ? day.getUTCDay() === 0 : visitDay(date)?.kind === "weekday") return date;
+  }
+  return today;
+}
+
 export function visitDay(date: string) {
   const day = new Date(date + "T00:00:00Z");
   if (!Number.isFinite(day.getTime()) || day.toISOString().slice(0, 10) !== date) return null;
