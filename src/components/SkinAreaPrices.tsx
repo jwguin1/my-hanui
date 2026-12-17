@@ -1,8 +1,8 @@
 import PriceTable from "@/components/ui/PriceTable";
 import Image from "next/image";
-import { FLAT_WART_FACE_PRICES, FLAT_WART_PRICE_GROUPS, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, PIGMENTATION_PRICE_GROUPS, PIGMENTATION_AREA_PRICES, pigmentFivePrice, PIGMENTATION_PACKAGE_NOTE, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_LASER_FEE_NOTE, SPOT_PRICE_ROWS, SPOT_PRICE_HEADERS, SPOT_PRICE_NOTE, SPOT_RETOUCH_POLICY, SPOT_RETOUCH_TERMS, skinPrice, painWon, won } from "@/lib/pricing";
+import { FLAT_WART_FACE_PRICES, FLAT_WART_PRICE_GROUPS, FLAT_WART_SIDE_PRICES, FLAT_WART_PACKAGE_NOTE, FLAT_WART_HIP_NOTE, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, PIGMENTATION_PRICE_GROUPS, PIGMENTATION_AREA_PRICES, pigmentFivePrice, PIGMENTATION_PACKAGE_NOTE, PIGMENTATION_COUPON_NOTE, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_LASER_FEE_NOTE, SPOT_PRICE_ROWS, SPOT_PRICE_HEADERS, SPOT_PRICE_NOTE, SPOT_RETOUCH_POLICY, SPOT_RETOUCH_TERMS, skinPrice, painWon, won } from "@/lib/pricing";
 
-const posterRevision = "cffdb536";
+const posterRevision = "764daabe";
 const areaGuide = `/images/skin/flat-wart-area-guide.webp?v=${posterRevision}`;
 const pricePoster = `/images/skin/flat-wart-prices-20261121.png?v=${posterRevision}`;
 const posterWidth = 1350;
@@ -10,11 +10,11 @@ const posterHeight = 1910;
 
 // Both diagram crops use the same poster download.
 function AreaDiagram({ area }: { area: "face" | "body" }) {
-  const [x, y, width, height] = area === "face" ? [656, 340, 178, 191] : [579, 338, 697, 592];
+  const [x, y, width, height] = area === "face" ? [766, 293, 152, 160] : [696, 292, 603, 507];
   return (
     <div className="relative overflow-hidden rounded-xl" style={{ aspectRatio: `${width} / ${height}` }}>
       <Image src={areaGuide} width={posterWidth} height={posterHeight} unoptimized
-        alt={area === "face" ? "이마에서 턱선까지 보라색으로 표시한 얼굴 시술 범위" : "앞면은 목·윗가슴·복부, 뒷면은 등·허리로 나눈 편평사마귀 시술 부위"}
+        alt={area === "face" ? "이마에서 턱선까지 보라색으로 표시한 얼굴 시술 범위" : "앞면은 앞목·가슴·복부, 뒷면은 뒷목·등·허리로 나눈 편평사마귀 시술 부위"}
         className="absolute h-auto max-w-none"
         style={{ width: `${posterWidth / width * 100}%`, left: `${-x / width * 100}%`, top: `${-y / height * 100}%` }} />
     </div>
@@ -22,7 +22,6 @@ function AreaDiagram({ area }: { area: "face" | "body" }) {
 }
 
 export function SpotRemovalPrices() {
-  const [torso, ...otherGroups] = FLAT_WART_PRICE_GROUPS;
   return <div className="space-y-6 tabular-nums [&_li>p]:text-lg" data-price-kind="flat-wart">
     <p className="rounded-xl border border-line bg-surface px-5 py-4 text-base font-semibold leading-relaxed text-ink">{SPOT_LASER_FEE_NOTE}</p>
     <section aria-label="점·편평사마귀·검버섯 기본 가격" className="overflow-hidden rounded-2xl border border-line bg-card">
@@ -48,15 +47,37 @@ export function SpotRemovalPrices() {
         rows={SPOT_PRICE_ROWS.map(row => ({name: row.name, price: won(row.upTo100), price2: won(row.unlimited)}))}
         note={SPOT_PRICE_NOTE} /></div>
     </details>
-    <div className="pt-3"><h3 className="text-xl font-bold text-ink">목·몸통·팔·다리 기본 제거비</h3>
+    <div className="pt-3"><h3 className="text-xl font-bold text-ink">편평사마귀 부위별 무제한 가격</h3>
       <p className="mt-2 text-base leading-relaxed text-muted">아래 금액은 선택한 부위의 점·편평사마귀·검버섯을 한 번에 개수 제한 없이 제거하는 비용입니다.</p>
     </div>
     <div className="grid items-start gap-5 sm:grid-cols-2">
       <figure className="mx-auto w-full max-w-sm"><AreaDiagram area="body" />
         <figcaption><a href={pricePoster} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-base font-semibold text-primary underline underline-offset-4">팔·다리까지 부위별 무제한 가격표 크게 보기</a></figcaption>
       </figure>
-      <PriceTable caption={torso.title} rows={torso.rows.map(row => ({ ...row, price: skinPrice(row.price) }))} />
-      {otherGroups.map(group => <PriceTable key={group.title} caption={group.title} rows={group.rows.map(row => ({ ...row, price: skinPrice(row.price) }))} />)}
+      {FLAT_WART_PRICE_GROUPS.map(group => (
+        <PriceTable key={group.title} caption={group.title} rows={group.rows.map(row => ({ ...row, price: skinPrice(row.price) }))} />
+      ))}
+      <p className="rounded-xl bg-surface px-5 py-3 text-base font-semibold text-ink sm:col-span-2">{FLAT_WART_PACKAGE_NOTE}</p>
+    </div>
+    <div>
+      <div className="overflow-hidden rounded-2xl border border-line bg-card">
+        <table className="w-full text-base [&_th]:font-semibold [&_th]:px-2 [&_td]:px-2 [&_th]:py-3 [&_td]:py-3 sm:[&_th]:px-5 sm:[&_td]:px-5">
+          <caption className="bg-surface px-5 py-3.5 text-left font-semibold text-ink">팔·다리·기타 부위</caption>
+          <thead className="border-y border-line bg-surface text-right text-ink">
+            <tr><th scope="col" className="text-left">부위</th><th scope="col">한쪽</th><th scope="col">양쪽</th></tr>
+          </thead>
+          <tbody className="divide-y divide-line text-right font-semibold text-primary">
+            {FLAT_WART_SIDE_PRICES.map(row => (
+              <tr key={row.name}>
+                <th scope="row" className="text-left text-ink">{row.name}</th>
+                <td className="whitespace-nowrap">{skinPrice(row.one)}</td>
+                <td className="whitespace-nowrap">{skinPrice(row.both)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-3 text-base leading-relaxed text-muted">{FLAT_WART_HIP_NOTE}</p>
     </div>
     <PriceTable caption="편평사마귀 리터치 · 모든 패키지 별도" rows={[
       { name: "무제한 리터치", price: `부위별 1회 ${painWon(SPOT_RETOUCH_POLICY.perArea)}` },

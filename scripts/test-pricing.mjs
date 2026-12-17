@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { won, wonDigits, FLAT_WART_PRICE_GROUPS, SPOT_RETOUCH_POLICY, skinPrice } from "../src/lib/pricing.ts";
+import { won, wonDigits, FLAT_WART_PRICE_GROUPS, FLAT_WART_SIDE_PRICES, FLAT_WART_PACKAGE_NOTE, SPOT_RETOUCH_POLICY, skinPrice } from "../src/lib/pricing.ts";
 
 test("금액을 줄여 써도 만·천·백 자리의 값이 유지된다", () => {
   for (const [amount, label] of [
@@ -19,13 +19,23 @@ test("잘못된 금액을 반올림해 표시하지 않는다", () => {
 });
 
 test("편평사마귀 무제한 부위별 요금과 별도 리터치 기준", () => {
-  const [torso, packages, arms] = FLAT_WART_PRICE_GROUPS;
-  assert.equal(torso.rows.find(row => row.name === "복부")?.price, 330000);
-  assert.deepEqual(packages.rows.map(row => [row.name, skinPrice(row.price)]), [
-    ["얼굴＋목 앞뒤", "27.5만원"], ["윗가슴＋복부", "44만원"], ["등＋허리", "44만원"],
-    ["얼굴＋목＋상체 앞면", "66만원"], ["얼굴＋목＋상체 앞뒤", "110만원"],
+  const [torso, face, packages] = FLAT_WART_PRICE_GROUPS;
+  assert.deepEqual(torso.rows.map(r => [r.name, skinPrice(r.price)]), [
+    ["가슴", "27.5만원"], ["복부", "33만원"], ["등", "33만원"], ["허리", "27.5만원"],
   ]);
-  assert.equal(packages.rows.at(-1).priceNote, "※ 팔·겨드랑이 제외");
-  assert.equal(arms.rows.find(row => row.name === "겨드랑이")?.price, 110000);
+  assert.deepEqual(face.rows.map(r => [r.name, r.price]), [
+    ["얼굴 전체", 165000], ["목 전체", 165000], ["얼굴＋앞목", 220000], ["얼굴＋목 앞뒤", 275000],
+  ]);
+  assert.deepEqual(packages.rows.map(r => [r.name, r.includes, r.price]), [
+    ["상체 전면", "얼굴＋앞목＋가슴＋복부", 660000],
+    ["상체 후면", "뒷목＋등＋허리", 550000],
+    ["상반신 전체", "상체 전면＋상체 후면", 1100000],
+  ]);
+  assert.match(FLAT_WART_PACKAGE_NOTE, /팔·겨드랑이·엉덩이.*제외/);
+  assert.deepEqual(FLAT_WART_SIDE_PRICES.map(r => [r.name, r.one, r.both]), [
+    ["윗팔", 165000, 275000], ["아래팔", 165000, 275000], ["팔 전체", 275000, 440000],
+    ["허벅지", 220000, 330000], ["무릎 아래", 220000, 330000], ["다리 전체", 330000, 550000],
+    ["겨드랑이", 110000, 165000], ["엉덩이", 165000, 220000],
+  ]);
   assert.deepEqual(SPOT_RETOUCH_POLICY, { afterWeeks: 4, withinMonths: 6, perLesion: 4900, perArea: 55000 });
 });

@@ -64,6 +64,7 @@ import {
   SPOT_PRICE_ROWS,
   FLAT_WART_FACE_PRICES,
   FLAT_WART_PRICE_GROUPS,
+  FLAT_WART_SIDE_PRICES,
   EXTRA_REMOVAL_PRICES,
   LENTIGO_PRICES,
   PIGMENTATION_AREA_PRICES,
@@ -446,6 +447,16 @@ function checkPrices(pagePath, html, errors) {
 
   // 색소치료의 1회·5회 표와 잡티 제거의 100개·무제한 표에 같은 부위명이 있다.
   const rows = tableRows(html);
+  if (["/skin/spot", "/skin/일산-편평사마귀-가격"].includes(decodeURIComponent(pagePath))) {
+    for (const area of FLAT_WART_SIDE_PRICES) {
+      const matches = rows.filter(cells => cells[0] === area.name && cells.length === 3);
+      const values = matches[0]?.slice(1).map(cell => moneyTokens(cell)) ?? [];
+      if (matches.length !== 1 || [area.one, area.both].some((price, i) =>
+        values[i]?.length !== 1 || values[i][0].value !== price)) {
+        errors.push(`편평사마귀 "${area.name}" 한쪽·양쪽 금액을 확인하세요 — 정본 ${area.one} / ${area.both}원`);
+      }
+    }
+  }
   const pigmentPackages = decodeURIComponent(pagePath) === "/skin/pigmentation";
   if (pigmentPackages) {
     for (const area of PIGMENTATION_AREA_PRICES) {

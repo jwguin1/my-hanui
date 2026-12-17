@@ -110,40 +110,39 @@ export const LENTIGO_PRICES = [
 export const SPOT_RETOUCH_TERMS = `최초 시술 후 ${SPOT_RETOUCH_POLICY.withinMonths}개월 이내에 기존 시술 부위에만 적용됩니다.`;
 export const SPOT_RETOUCH_COST = `리터치는 모든 패키지에서 별도입니다. 무제한 리터치는 부위별 1회 ${painWon(SPOT_RETOUCH_POLICY.perArea)}이며, 개별 병변 리터치는 개당 ${painWon(SPOT_RETOUCH_POLICY.perLesion)}입니다.`;
 
-const FLAT_WART_FRONT_PACKAGE = {
-  name: "얼굴＋목＋상체 앞면",
-  includes: "목 앞뒤·윗가슴·복부 포함",
-  price: 660000,
-} as const;
-
-const FLAT_WART_UPPER_BODY_PACKAGE = {
-  name: "얼굴＋목＋상체 앞뒤",
-  includes: "목 앞뒤·윗가슴·복부·등·허리 포함",
-  price: 1100000,
-  priceNote: "※ 팔·겨드랑이 제외",
-} as const;
-
 /** 편평사마귀 부위별 무제한 가격 (한 번의 시술 기준). */
 export const FLAT_WART_PRICE_GROUPS = [
-  { title: "목·몸통", rows: [
+  { title: "몸통", rows: [
+    { name: "가슴", includes: "쇄골~가슴 아래선", price: 275000 },
+    { name: "복부", includes: "가슴 아래선~속옷 라인", price: 330000 },
+    { name: "등", includes: "견갑골 상단~갈비뼈 하단", price: 330000 },
+    { name: "허리", includes: "갈비뼈 하단~허리띠 라인", price: 275000 },
+  ] },
+  { title: "얼굴·목", rows: [
+    { name: "얼굴 전체", price: SPOT_ENTRY.unlimited },
     { name: "목 전체", includes: "앞·뒤 포함", price: 165000 },
-    { name: "윗가슴", includes: "쇄골 아래~가슴 위", price: 165000 }, { name: "복부", price: 330000 },
-    { name: "등", price: 275000 }, { name: "허리", price: 275000 },
+    { name: "얼굴＋앞목", price: SPOT_PRICE_ROWS[1].unlimited },
+    { name: "얼굴＋목 앞뒤", price: SPOT_PRICE_ROWS[2].unlimited },
   ] },
-  { title: "부위별 패키지", rows: [
-    { name: "얼굴＋목 앞뒤", price: SPOT_PRICE_ROWS[2].unlimited }, { name: "윗가슴＋복부", price: 440000 },
-    { name: "등＋허리", price: 440000 },
-    FLAT_WART_FRONT_PACKAGE, FLAT_WART_UPPER_BODY_PACKAGE,
+  { title: "상체 패키지", rows: [
+    { name: "상체 전면", includes: "얼굴＋앞목＋가슴＋복부", price: 660000 },
+    { name: "상체 후면", includes: "뒷목＋등＋허리", price: 550000 },
+    { name: "상반신 전체", includes: "상체 전면＋상체 후면", price: 1100000 },
   ] },
-  { title: "팔", rows: [
-    { name: "아래팔 한쪽", price: 165000 }, { name: "윗팔 한쪽", price: 165000 },
-    { name: "팔 한쪽 전체", price: 275000 }, { name: "양쪽 팔 전체", price: 440000 },
-    { name: "겨드랑이", price: 110000 },
-  ] },
-  { title: "다리", rows: [
-    { name: "무릎 아래 한쪽", price: 165000 }, { name: "허벅지 한쪽", price: 165000 },
-    { name: "다리 한쪽 전체", price: 275000 }, { name: "양쪽 다리 전체", price: 440000 },
-  ] },
+] as const;
+
+export const FLAT_WART_PACKAGE_NOTE = "모든 상체 패키지에서 팔·겨드랑이·엉덩이는 제외됩니다.";
+export const FLAT_WART_HIP_NOTE = "엉덩이는 허리띠 라인부터 엉덩이 아래 주름까지이며, 다리 전체에 포함되지 않습니다.";
+
+export const FLAT_WART_SIDE_PRICES = [
+  { name: "윗팔", one: 165000, both: 275000 },
+  { name: "아래팔", one: 165000, both: 275000 },
+  { name: "팔 전체", one: 275000, both: 440000 },
+  { name: "허벅지", one: 220000, both: 330000 },
+  { name: "무릎 아래", one: 220000, both: 330000 },
+  { name: "다리 전체", one: 330000, both: 550000 },
+  { name: "겨드랑이", one: 110000, both: 165000 },
+  { name: "엉덩이", one: 165000, both: 220000 },
 ] as const;
 
 export const SKIN_LASER_AFTERCARE = "비타민팩 + LED";
@@ -258,6 +257,7 @@ export function allowedSkinAmounts(): number[] {
   for (const row of FLAT_WART_FACE_PRICES) set.add(row.price);
   for (const row of [...EXTRA_REMOVAL_PRICES, ...LENTIGO_PRICES]) set.add(row.price);
   for (const group of FLAT_WART_PRICE_GROUPS) for (const row of group.rows) set.add(row.price);
+  for (const row of FLAT_WART_SIDE_PRICES) { set.add(row.one); set.add(row.both); }
   for (const row of PIGMENTATION_AREA_PRICES) { set.add(row.price); set.add(pigmentFivePrice(row)); }
   for (const amount of [DOUBLE_LIFTING.single, DOUBLE_LIFTING.triple, DOUBLE_LIFTING.triple / 3, PIGMENTATION_PRICES.five / 5, GENESIS_TONING.price, PIGMENTATION_PRICES.single, SHURINK_PRICES.single, SHURINK_PRICES.shots600, VOLNEWMER_PRICES.single, VOLNEWMER_PRICES.shots600, LIFTING_PACKAGE.shots300, LIFTING_PACKAGE.shots600]) set.add(amount);
   for (const row of HAIR_REMOVAL_PRICES) for (const amount of [row.single, row.five, row.annual]) set.add(amount);
