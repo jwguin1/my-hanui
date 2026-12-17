@@ -1,7 +1,24 @@
-import { DOUBLE_LIFTING, painWon, HAIR_REMOVAL_PRICES, LIFTING_PACKAGE, SHURINK_PRICES, VOLNEWMER_PRICES, SKIN_CARE_INCLUDED, skinPrice } from "@/lib/pricing";
+import { DOUBLE_LIFTING, HAIR_REMOVAL_PRICES, SHURINK_PRICES, VOLNEWMER_PRICES, SKIN_CARE_INCLUDED, skinPrice } from "@/lib/pricing";
 
 export function LiftingPrices() {
   return <div className="space-y-6">
+    <section aria-label={DOUBLE_LIFTING.name} className="rounded-2xl border border-[#ddc5cd] bg-[#fbf5f6] p-5 sm:p-7">
+      <h3 className="text-2xl font-bold text-ink">{DOUBLE_LIFTING.name}</h3>
+      <p className="mt-2 text-base text-muted">{DOUBLE_LIFTING.scope}</p>
+      <dl className="mt-5 flex flex-wrap items-baseline gap-x-8 gap-y-3 tabular-nums sm:grid sm:grid-cols-2">
+        <div className="flex items-baseline gap-2 whitespace-nowrap font-bold text-[#792d44]">
+          <dt className="text-xl">1회</dt>
+          <dd className="text-3xl sm:text-4xl">{skinPrice(DOUBLE_LIFTING.single)}</dd>
+        </div>
+        <div className="flex flex-wrap items-baseline gap-x-2 text-ink">
+          <dt>3회</dt>
+          <dd className="text-xl font-bold">{skinPrice(DOUBLE_LIFTING.triple)}
+            <span className="ml-2 inline-block text-base font-normal text-muted">회당 {skinPrice(DOUBLE_LIFTING.triple / 3)}</span>
+          </dd>
+        </div>
+      </dl>
+      <p className="mt-5 border-t border-[#ddc5cd] pt-4 text-base text-ink">더블리프팅 시술 간격 <strong className="ml-1 whitespace-nowrap">{DOUBLE_LIFTING.interval}</strong></p>
+    </section>
     <div className="overflow-hidden rounded-2xl border border-line bg-white">
       <table className="w-full text-left text-base tabular-nums text-ink">
         <caption className="bg-surface px-4 py-4 text-left font-bold">리프팅 단독 · 1회 시술</caption>
@@ -19,25 +36,7 @@ export function LiftingPrices() {
         ))}</tbody>
       </table>
     </div>
-    <section className="rounded-2xl border border-line bg-white p-5 sm:p-7">
-      <h3 className="text-xl font-bold text-ink">{DOUBLE_LIFTING.name}</h3>
-      <p className="mt-2 text-base text-muted">{DOUBLE_LIFTING.scope}</p>
-      <dl className="mt-4 grid gap-4 tabular-nums sm:grid-cols-2">
-        <div><dt>1회</dt><dd className="text-xl font-bold text-ink">{painWon(DOUBLE_LIFTING.single)}</dd></div>
-        <div><dt>3회</dt><dd className="text-xl font-bold text-ink">{painWon(DOUBLE_LIFTING.triple)}
-          <span className="block text-base font-normal text-muted">회당 {painWon(DOUBLE_LIFTING.triple / 3)}</span></dd></div>
-      </dl>
-    </section>
-    <div className="rounded-2xl border border-[#ddc5cd] bg-[#fbf5f6] p-5 sm:p-7">
-      <p className="text-sm font-semibold text-[#792d44]">추천 패키지</p>
-      <h3 className="mt-2 text-xl font-bold text-ink">{LIFTING_PACKAGE.name}</h3>
-      <dl className="mt-6 grid gap-5 sm:grid-cols-2">
-        <div><dt className="text-base text-muted">매회 각 300샷</dt><dd className="mt-2 text-3xl font-bold text-[#792d44]">{skinPrice(LIFTING_PACKAGE.shots300)}</dd></div>
-        <div><dt className="text-base text-muted">매회 각 600샷</dt><dd className="mt-2 text-2xl font-bold text-ink">{skinPrice(LIFTING_PACKAGE.shots600)}</dd></div>
-      </dl>
-      <p className="mt-5 text-sm leading-relaxed text-muted">샷 수는 매회 기준입니다. 슈링크 3회와 볼뉴머 1회에 각각 선택한 샷 수가 적용됩니다.</p>
-    </div>
-    <p className="text-base leading-relaxed text-muted">{SKIN_CARE_INCLUDED}<br />시술 간격: 슈링크 2~3개월 · 볼뉴머 4~6개월</p>
+    <p className="text-base leading-relaxed text-muted">{SKIN_CARE_INCLUDED}</p>
     <p className="text-sm text-muted">모든 가격은 부가세 포함입니다.</p>
   </div>;
 }

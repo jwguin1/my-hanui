@@ -192,15 +192,14 @@ export const GENESIS_TONING = {
 } as const;
 export const TONING_SESSION = `1회 ${GENESIS_TONING.shots.toLocaleString("ko-KR")}샷`;
 
-/** 2026-10-24 원장 확인. 슈링크 3회 단독 구성은 종료. */
+/** 단독 시술은 장비별 샷 수, 더블리프팅은 두 장비를 함께 받는 횟수 기준. */
 export const SHURINK_PRICES = { name: "슈링크 유니버스", single: 99000, shots600: 176000 } as const;
 export const VOLNEWMER_PRICES = { name: "볼뉴머", single: 299000, shots600: 549000 } as const;
 export const DOUBLE_LIFTING = {
   name: "더블리프팅", scope: "매회 슈링크 300샷 + 볼뉴머 300샷",
-  single: 379000, triple: 990000,
+  single: 379000, triple: 990000, interval: "3~6개월",
 } as const;
-export const DOUBLE_LIFTING_NOTE = `${DOUBLE_LIFTING.name}은 ${DOUBLE_LIFTING.scope} 구성으로 1회 ${painWon(DOUBLE_LIFTING.single)}, 3회 ${painWon(DOUBLE_LIFTING.triple)}(회당 ${painWon(DOUBLE_LIFTING.triple / 3)})입니다.`;
-export const LIFTING_PACKAGE = { name: "슈링크 3회＋볼뉴머 1회", shots300: 539000, shots600: 969000 } as const;
+export const DOUBLE_LIFTING_NOTE = `더블리프팅은 ${DOUBLE_LIFTING.scope} 구성으로 1회 ${skinPrice(DOUBLE_LIFTING.single)}, 3회 ${skinPrice(DOUBLE_LIFTING.triple)}(회당 ${skinPrice(DOUBLE_LIFTING.triple / 3)})입니다.`;
 export const HAIR_REMOVAL_PRICES = [
   { area: "인중＋앞턱", option: "기본", single: 17000, five: 74000, annual: 154000 },
   { area: "인중＋앞턱", option: "케어 포함", single: 22000, five: 99000, annual: 209000 },
@@ -259,7 +258,7 @@ export function allowedSkinAmounts(): number[] {
   for (const group of FLAT_WART_PRICE_GROUPS) for (const row of group.rows) set.add(row.price);
   for (const row of FLAT_WART_SIDE_PRICES) { set.add(row.one); set.add(row.both); }
   for (const row of PIGMENTATION_AREA_PRICES) { set.add(row.price); set.add(pigmentFivePrice(row)); }
-  for (const amount of [DOUBLE_LIFTING.single, DOUBLE_LIFTING.triple, DOUBLE_LIFTING.triple / 3, PIGMENTATION_PRICES.five / 5, GENESIS_TONING.price, PIGMENTATION_PRICES.single, SHURINK_PRICES.single, SHURINK_PRICES.shots600, VOLNEWMER_PRICES.single, VOLNEWMER_PRICES.shots600, LIFTING_PACKAGE.shots300, LIFTING_PACKAGE.shots600]) set.add(amount);
+  for (const amount of [DOUBLE_LIFTING.single, DOUBLE_LIFTING.triple, DOUBLE_LIFTING.triple / 3, PIGMENTATION_PRICES.five / 5, GENESIS_TONING.price, PIGMENTATION_PRICES.single, SHURINK_PRICES.single, SHURINK_PRICES.shots600, VOLNEWMER_PRICES.single, VOLNEWMER_PRICES.shots600]) set.add(amount);
   for (const row of HAIR_REMOVAL_PRICES) for (const amount of [row.single, row.five, row.annual]) set.add(amount);
   return [...set].sort((a, b) => a - b);
 }

@@ -111,7 +111,7 @@ export default function PricingPage() {
         <DetailLink href="/skin/toning">제네시스 토닝 구성과 관리 방법</DetailLink>
         <h3 className="pt-6 text-xl font-bold text-ink">슈링크·볼뉴머 리프팅</h3>
         <LiftingPrices />
-        <DetailLink href="/skin/lifting">리프팅 장비·샷 수·시술 간격 안내</DetailLink>
+        <DetailLink href="/skin/lifting">더블리프팅 시술 간격과 장비별 샷 수 안내</DetailLink>
         <h3 className="pt-6 text-xl font-bold text-ink">남녀 공통 얼굴 제모</h3>
         <HairRemovalPrices />
         <DetailLink href="/skin/hair-removal">엘리멘트 TL 제모·면도·관리 안내</DetailLink>

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { won, wonDigits, FLAT_WART_PRICE_GROUPS, FLAT_WART_SIDE_PRICES, FLAT_WART_PACKAGE_NOTE, SPOT_RETOUCH_POLICY, skinPrice } from "../src/lib/pricing.ts";
+import { DOUBLE_LIFTING, DOUBLE_LIFTING_NOTE, SHURINK_PRICES, VOLNEWMER_PRICES, won, wonDigits, FLAT_WART_PRICE_GROUPS, FLAT_WART_SIDE_PRICES, FLAT_WART_PACKAGE_NOTE, SPOT_RETOUCH_POLICY, skinPrice } from "../src/lib/pricing.ts";
 
 test("금액을 줄여 써도 만·천·백 자리의 값이 유지된다", () => {
   for (const [amount, label] of [
@@ -38,4 +38,14 @@ test("편평사마귀 무제한 부위별 요금과 별도 리터치 기준", ()
     ["겨드랑이", 110000, 165000], ["엉덩이", 165000, 220000],
   ]);
   assert.deepEqual(SPOT_RETOUCH_POLICY, { afterWeeks: 4, withinMonths: 6, perLesion: 4900, perArea: 55000 });
+});
+
+test("더블리프팅은 매회 각 300샷이며 단독 시술 요금은 별도로 유지한다", () => {
+  assert.equal(DOUBLE_LIFTING.scope, "매회 슈링크 300샷 + 볼뉴머 300샷");
+  assert.equal(DOUBLE_LIFTING.interval, "3~6개월");
+  assert.equal(skinPrice(DOUBLE_LIFTING.single), "37.9만원");
+  assert.equal(DOUBLE_LIFTING.triple, 990000);
+  assert.ok(DOUBLE_LIFTING_NOTE.includes("1회 37.9만원, 3회 99만원(회당 33만원)"));
+  assert.deepEqual([SHURINK_PRICES, VOLNEWMER_PRICES].map(p => [p.single, p.shots600]),
+    [[99000, 176000], [299000, 549000]]);
 });
