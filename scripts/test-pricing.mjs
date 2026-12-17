@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { won, wonDigits } from "../src/lib/pricing.ts";
+import { won, wonDigits, FLAT_WART_PRICE_GROUPS, SPOT_RETOUCH_POLICY, skinPrice } from "../src/lib/pricing.ts";
 
 test("금액을 줄여 써도 만·천·백 자리의 값이 유지된다", () => {
   for (const [amount, label] of [
@@ -16,4 +16,16 @@ test("금액을 줄여 써도 만·천·백 자리의 값이 유지된다", () =
 
 test("잘못된 금액을 반올림해 표시하지 않는다", () => {
   for (const amount of [-1, 88.8, NaN, Infinity]) assert.throws(() => won(amount), RangeError);
+});
+
+test("편평사마귀 무제한 부위별 요금과 별도 리터치 기준", () => {
+  const [torso, packages, arms] = FLAT_WART_PRICE_GROUPS;
+  assert.equal(torso.rows.find(row => row.name === "복부")?.price, 330000);
+  assert.deepEqual(packages.rows.map(row => [row.name, skinPrice(row.price)]), [
+    ["얼굴＋목 앞뒤", "27.5만원"], ["윗가슴＋복부", "44만원"], ["등＋허리", "44만원"],
+    ["얼굴＋목＋상체 앞면", "66만원"], ["얼굴＋목＋상체 앞뒤", "110만원"],
+  ]);
+  assert.equal(packages.rows.at(-1).priceNote, "※ 팔·겨드랑이 제외");
+  assert.equal(arms.rows.find(row => row.name === "겨드랑이")?.price, 110000);
+  assert.deepEqual(SPOT_RETOUCH_POLICY, { afterWeeks: 4, withinMonths: 6, perLesion: 4900, perArea: 55000 });
 });

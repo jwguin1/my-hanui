@@ -1,7 +1,7 @@
 import type { JourneyStep } from "@/components/PatientJourney";
 import { CARE_GUIDE } from "@/lib/care-guide";
 import { postPath } from "@/lib/slug";
-import { SPOT_RETOUCH_POLICY } from "@/lib/pricing";
+import { SPOT_RETOUCH_POLICY, SPOT_RETOUCH_TERMS, SPOT_RETOUCH_COST } from "@/lib/pricing";
 
 export const HOME_JOURNEY: JourneyStep[] = [
   { title: "불편한 점부터 말씀해 주세요", text: "어떤 치료를 받아야 할지 미리 정하지 않으셔도 됩니다. 언제부터, 어떤 상황에서 불편했는지 듣고 진료를 시작합니다. 복용 중인 약이나 기존 검사 결과가 있으면 함께 살펴봅니다.", href: "/pain/acute#visit-guide", linkLabel: "통증 진료 준비와 소요 시간" },
@@ -21,7 +21,7 @@ export const DIET_JOURNEY: JourneyStep[] = [
 export const SPOT_RETOUCH = {
   reason: "피부 손상과 회복을 고려해 제거 깊이를 정합니다. 깊은 점은 일부 남거나 편평사마귀가 다시 올라올 수 있습니다.",
   timing: `남거나 다시 올라온 병변은 시술 ${SPOT_RETOUCH_POLICY.afterWeeks}주 이후 피부가 충분히 아문 것을 확인하고 리터치로 제거할 수 있습니다.`,
-  cost: `리터치는 최초 시술 후 ${SPOT_RETOUCH_POLICY.withinMonths}개월 이내 기존 시술 부위에 개당 ${SPOT_RETOUCH_POLICY.perLesion.toLocaleString("ko-KR")}원, 개수 무제한 1회 ${SPOT_RETOUCH_POLICY.unlimited.toLocaleString("ko-KR")}원에 진행합니다. 방문 시마다 비용이 적용되며, 무제한은 해당 회차의 제거 개수입니다.`,
+  cost: SPOT_RETOUCH_COST + " " + SPOT_RETOUCH_TERMS,
 };
 
 export const SKIN_JOURNEY: JourneyStep[] = [

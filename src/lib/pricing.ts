@@ -52,7 +52,7 @@ export const SPOT_RETOUCH_POLICY = {
   afterWeeks: 4,
   withinMonths: 6,
   perLesion: 4900,
-  unlimited: 55000,
+  perArea: 55000,
 } as const;
 
 /** 읽기 쉬운 원화 표기: 88000 → "8만8천원", 14300 → "1만4천3백원". */
@@ -107,33 +107,38 @@ export const LENTIGO_PRICES = [
   { name: "1cm 초과", price: 33000 },
 ] as const;
 
-export const FLAT_WART_UPPER_BODY_PACKAGE = {
-  name: "얼굴 + 상반신 앞뒤 전체",
-  includes: "얼굴·목·윗가슴·복부·등·허리 포함",
-  price: 1100000,
-  priceNote: "※ 팔·겨드랑이 제외",
-  displayInManwon: true,
+export const SPOT_RETOUCH_TERMS = `최초 시술 후 ${SPOT_RETOUCH_POLICY.withinMonths}개월 이내에 기존 시술 부위에만 적용됩니다.`;
+export const SPOT_RETOUCH_COST = `리터치는 모든 패키지에서 별도입니다. 무제한 리터치는 부위별 1회 ${painWon(SPOT_RETOUCH_POLICY.perArea)}이며, 개별 병변 리터치는 개당 ${painWon(SPOT_RETOUCH_POLICY.perLesion)}입니다.`;
+
+const FLAT_WART_FRONT_PACKAGE = {
+  name: "얼굴＋목＋상체 앞면",
+  includes: "목 앞뒤·윗가슴·복부 포함",
+  price: 660000,
 } as const;
 
-export function flatWartPrice(row: { price: number; displayInManwon?: boolean }): string {
-  return row.displayInManwon ? skinPrice(row.price) : painWon(row.price);
-}
+const FLAT_WART_UPPER_BODY_PACKAGE = {
+  name: "얼굴＋목＋상체 앞뒤",
+  includes: "목 앞뒤·윗가슴·복부·등·허리 포함",
+  price: 1100000,
+  priceNote: "※ 팔·겨드랑이 제외",
+} as const;
 
 /** 편평사마귀 부위별 무제한 가격 (한 번의 시술 기준). */
 export const FLAT_WART_PRICE_GROUPS = [
   { title: "목·몸통", rows: [
     { name: "목 전체", includes: "앞·뒤 포함", price: 165000 },
-    { name: "윗가슴", includes: "쇄골 아래~가슴 위", price: 165000 }, { name: "복부", price: 440000 },
+    { name: "윗가슴", includes: "쇄골 아래~가슴 위", price: 165000 }, { name: "복부", price: 330000 },
     { name: "등", price: 275000 }, { name: "허리", price: 275000 },
   ] },
   { title: "부위별 패키지", rows: [
-    { name: "얼굴＋목 전체", price: 275000 }, { name: "윗가슴＋복부", price: 440000 },
-    { name: "등＋허리", price: 440000 }, FLAT_WART_UPPER_BODY_PACKAGE,
+    { name: "얼굴＋목 앞뒤", price: SPOT_PRICE_ROWS[2].unlimited }, { name: "윗가슴＋복부", price: 440000 },
+    { name: "등＋허리", price: 440000 },
+    FLAT_WART_FRONT_PACKAGE, FLAT_WART_UPPER_BODY_PACKAGE,
   ] },
   { title: "팔", rows: [
     { name: "아래팔 한쪽", price: 165000 }, { name: "윗팔 한쪽", price: 165000 },
     { name: "팔 한쪽 전체", price: 275000 }, { name: "양쪽 팔 전체", price: 440000 },
-    { name: "겨드랑이", price: 110000, displayInManwon: true },
+    { name: "겨드랑이", price: 110000 },
   ] },
   { title: "다리", rows: [
     { name: "무릎 아래 한쪽", price: 165000 }, { name: "허벅지 한쪽", price: 165000 },
@@ -243,7 +248,7 @@ export function perSpot(row: SpotPriceRow): number {
  * 검증기가 화이트리스트로 쓴다 — 여기 없는 금액이 skin 페이지에 보이면 FAIL.
  */
 export function allowedSkinAmounts(): number[] {
-  const set = new Set<number>([SPOT_RETOUCH_POLICY.perLesion, SPOT_RETOUCH_POLICY.unlimited]);
+  const set = new Set<number>([SPOT_RETOUCH_POLICY.perLesion, SPOT_RETOUCH_POLICY.perArea]);
   for (const r of SPOT_PRICE_ROWS) {
     set.add(r.upTo100);
     set.add(r.unlimited);
