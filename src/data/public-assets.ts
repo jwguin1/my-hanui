@@ -2557,12 +2557,12 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "height": 800
   },
   "/images/skin/flat-wart-area-guide.webp": {
-    "width": 1350,
-    "height": 1910
+    "width": 1110,
+    "height": 925
   },
   "/images/skin/flat-wart-prices-20261121.png": {
-    "width": 2480,
-    "height": 3508
+    "width": 2400,
+    "height": 3488
   },
   "/images/skin/pigment-region-arm.webp": {
     "width": 123,

@@ -33,7 +33,7 @@ import { buildGraph, faqEntities } from "@/lib/schema";
 import LocalBlock from "@/components/LocalBlock";
 import { LOCAL_BLOCKS, localFaqEntities } from "@/lib/local-blocks";
 import { postPath } from "@/lib/slug";
-import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, FLAT_WART_FACE_SUMMARY, GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_LASER_FEE_NOTE, TONING_SESSION, painWon } from "@/lib/pricing";
+import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, FLAT_WART_FACE_SUMMARY, FLAT_WART_PACKAGE_SUMMARY, FLAT_WART_PACKAGE_NOTE, FLAT_WART_EXCLUSION, FLAT_WART_NECK_SCOPE, GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_LASER_FEE_NOTE, TONING_SESSION, painWon } from "@/lib/pricing";
 
 const laserDescription = "일산한의원은 점·편평사마귀 등 잡티 제거에 샤인필 어븀야그와 유펄스 CO₂를 사용합니다. 병변의 종류와 깊이, 피부 상태에 맞춰 레이저를 안내합니다.";
 
@@ -41,7 +41,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/skin/spot",
   title: "일산 점제거·점빼기 | 편평사마귀 제거·가격",
   description:
-    `${laserDescription} ${SPOT_LASER_FEE_NOTE}`,
+    `${laserDescription} 편평사마귀 1회 기준 ${FLAT_WART_PACKAGE_SUMMARY}입니다. ${SPOT_LASER_FEE_NOTE}`,
   routeOgImage: true,
 });
 
@@ -53,6 +53,8 @@ const QUESTIONS = [
   { quote: "점인지 편평사마귀인지 모르겠어요", answer: "병변 이름을 알고 오실 필요는 없습니다. 의료진이 확대경으로 모양과 분포를 살펴 제거할 부위를 정합니다. 색이나 모양이 변하는 등 추가 검사가 필요한 병변은 검사받을 의료기관으로 의뢰합니다." },
   { quote: "튀어나온 점이나 쥐젖도 기본 가격에 포함되나요?", answer: `${EXTRA_REMOVAL_TARGETS}은 기본 제거비에 추가 비용이 붙습니다. 추가 금액은 ${EXTRA_REMOVAL_SUMMARY}입니다.` },
   { quote: "얼굴에 편평사마귀가 100개 정도면 얼마인가요?", answer: `${FLAT_WART_FACE_SUMMARY} 목까지 함께 제거할 때에는 얼굴·목 패키지 가격을 따로 안내합니다.` },
+  { quote: "얼굴과 목의 시술 범위는 어디까지인가요?", answer: `얼굴은 이마부터 턱선까지입니다. ${FLAT_WART_NECK_SCOPE}` },
+  { quote: "편평사마귀 상체 패키지 가격과 제외 부위는 어떻게 되나요?", answer: `1회 시술 기준 ${FLAT_WART_PACKAGE_SUMMARY}입니다. ${FLAT_WART_PACKAGE_NOTE} ${FLAT_WART_EXCLUSION}` },
   { quote: "흉터가 걱정되는데 어떻게 시술하나요?", answer: SPOT_RETOUCH.reason + " 병변의 깊이와 피부 상태에 따라 흉터나 색소 변화가 생길 수 있어, 한 번에 깊게 제거하기보다 회복을 살피며 치료합니다." },
   { quote: "남거나 다시 올라온 병변은 언제 리터치하나요?", answer: SPOT_RETOUCH.timing + " " + SPOT_RETOUCH.cost },
   { quote: "시술이 많이 아픈가요?", answer: "시술 전 마취 연고를 충분히 바른 뒤 진행합니다. 통증에 민감하거나 이전 시술이 힘드셨다면 미리 말씀해 주세요. 시술 중에도 불편한 정도를 의료진에게 알려주시면 상태를 살피며 진행합니다." },
@@ -126,7 +128,7 @@ const AFTERCARE = [
 const graph = buildGraph({
   path: "/skin/spot",
   name: "잡티 제거 (점·편평사마귀·쥐젖) – 일산한의원",
-  description: `${laserDescription} ${SPOT_LASER_FEE_NOTE}`,
+  description: `${laserDescription} 편평사마귀 1회 기준 ${FLAT_WART_PACKAGE_SUMMARY}입니다. ${SPOT_LASER_FEE_NOTE}`,
   about: {
     "@type": "MedicalCondition",
     name: "피부 양성 병변",

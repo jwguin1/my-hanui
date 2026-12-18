@@ -112,37 +112,39 @@ export const SPOT_RETOUCH_COST = `리터치는 모든 패키지에서 별도입�
 
 /** 편평사마귀 부위별 무제한 가격 (한 번의 시술 기준). */
 export const FLAT_WART_PRICE_GROUPS = [
+  { title: "얼굴·목", rows: [
+    { name: "얼굴 전체", includes: "이마~턱선", price: SPOT_ENTRY.unlimited },
+    { name: "목 전체", includes: "앞목·뒷목 포함", price: 165000 },
+    { name: "얼굴＋앞목", price: SPOT_PRICE_ROWS[1].unlimited },
+    { name: "얼굴＋목 앞뒤", price: SPOT_PRICE_ROWS[2].unlimited },
+  ] },
   { title: "몸통", rows: [
     { name: "가슴", includes: "쇄골~가슴 아래선", price: 275000 },
     { name: "복부", includes: "가슴 아래선~속옷 라인", price: 330000 },
     { name: "등", includes: "견갑골 상단~갈비뼈 하단", price: 330000 },
     { name: "허리", includes: "갈비뼈 하단~허리띠 라인", price: 275000 },
   ] },
-  { title: "얼굴·목", rows: [
-    { name: "얼굴 전체", price: SPOT_ENTRY.unlimited },
-    { name: "목 전체", includes: "앞·뒤 포함", price: 165000 },
-    { name: "얼굴＋앞목", price: SPOT_PRICE_ROWS[1].unlimited },
-    { name: "얼굴＋목 앞뒤", price: SPOT_PRICE_ROWS[2].unlimited },
-  ] },
   { title: "상체 패키지", rows: [
     { name: "상체 전면", includes: "얼굴＋앞목＋가슴＋복부", price: 660000 },
     { name: "상체 후면", includes: "뒷목＋등＋허리", price: 550000 },
-    { name: "상반신 전체", includes: "상체 전면＋상체 후면", price: 1100000 },
+    { name: "상반신 전체", includes: "얼굴＋앞목＋뒷목＋가슴＋복부＋등＋허리", price: 1100000 },
   ] },
 ] as const;
 
-export const FLAT_WART_PACKAGE_NOTE = "모든 상체 패키지에서 팔·겨드랑이·엉덩이는 제외됩니다.";
-export const FLAT_WART_HIP_NOTE = "엉덩이는 허리띠 라인부터 엉덩이 아래 주름까지이며, 다리 전체에 포함되지 않습니다.";
+export const FLAT_WART_NECK_SCOPE = "앞목은 턱선부터 쇄골 라인까지, 뒷목은 뒷머리 헤어라인부터 승모근을 거쳐 견갑골 상단까지입니다.";
+export const FLAT_WART_PACKAGE_NOTE = "모든 상체 패키지에서 팔과 겨드랑이는 제외됩니다.";
+export const FLAT_WART_EXCLUSION = "엉덩이와 사타구니는 시술하지 않습니다.";
+export const FLAT_WART_PACKAGES = FLAT_WART_PRICE_GROUPS[2].rows;
+export const FLAT_WART_PACKAGE_SUMMARY = FLAT_WART_PACKAGES.map(row => row.name + " " + skinPrice(row.price)).join(", ");
 
 export const FLAT_WART_SIDE_PRICES = [
-  { name: "윗팔", one: 165000, both: 275000 },
+  { name: "위팔", one: 165000, both: 275000 },
   { name: "아래팔", one: 165000, both: 275000 },
   { name: "팔 전체", one: 275000, both: 440000 },
   { name: "허벅지", one: 220000, both: 330000 },
   { name: "무릎 아래", one: 220000, both: 330000 },
   { name: "다리 전체", one: 330000, both: 550000 },
   { name: "겨드랑이", one: 110000, both: 165000 },
-  { name: "엉덩이", one: 165000, both: 220000 },
 ] as const;
 
 export const SKIN_LASER_AFTERCARE = "비타민팩 + LED";
