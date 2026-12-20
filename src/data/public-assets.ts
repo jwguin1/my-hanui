@@ -2588,7 +2588,15 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/daily-container.webp": {
+    "width": 750,
+    "height": 500
+  },
   "/images/pain-guide/daily-cool.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-cradle.webp": {
     "width": 750,
     "height": 500
   },
@@ -2668,6 +2676,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/daily-racket.webp": {
+    "width": 750,
+    "height": 500
+  },
   "/images/pain-guide/daily-rest.webp": {
     "width": 750,
     "height": 500
@@ -2725,6 +2737,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "height": 500
   },
   "/images/pain-guide/daily-warm.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-wrist-night.webp": {
     "width": 750,
     "height": 500
   },
