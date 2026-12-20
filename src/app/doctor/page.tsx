@@ -59,7 +59,7 @@ export const metadata: Metadata = {
  * 원문 명칭과 발급기관만 쓴다. 발급기관을 정확히 밝히는 쪽이
  * 오인 소지를 없애고 신뢰도 올린다.
  *
- * APCA RMSK — 기존 의료진 6인 보유. 새 의료진에게 자동 적용하지 않는다.
+ * APCA RMSK는 보유가 확인된 의료진의 프로필에만 개별 등록한다.
  *
  * APCA 발급 자격은 ABVM · CBCCT · CBNC · CBCMR · RPVI · RPVI-China · RMSK 다.
  * 「APCA RMDS」는 이 목록에 없는 조합이라 삭제했다 — 복부 초음파 계열의
@@ -112,7 +112,7 @@ const doctors: Doctor[] = [
     careLinks: [{ href: "/pain/acute", label: "삐끗했을 때 받는 진료" }],
     image: "/images/doctor-2.JPG",
     school: "상지대학교 한의과대학",
-    credentials: [RMSK],
+    credentials: [],
     societies: [
 
       "척추신경추나의학회",
@@ -158,7 +158,7 @@ const doctors: Doctor[] = [
     careLinks: [{ href: "/pain/chronic", label: "오래된 통증 진료" }],
     image: "/images/doctor-4.jpg",
     school: "상지대학교 한의과대학",
-    credentials: [RMSK],
+    credentials: [],
     societies: [
 
       "척추신경추나의학회",
@@ -182,7 +182,7 @@ const doctors: Doctor[] = [
     careLinks: [{ href: "/accident", label: "교통사고 후 진료" }],
     image: "/images/doctor-5.png",
     school: "부산대학교 한의과대학",
-    credentials: [RMSK],
+    credentials: [],
     societies: [
 
       "한의영상학회",

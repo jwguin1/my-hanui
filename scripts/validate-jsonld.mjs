@@ -908,6 +908,14 @@ function validate(pagePath, html) {
       if (Boolean(laserMember) !== (physician.name === "장경진"))
         errors.push(`${physician.name}: 레이저학회 회원 표시는 장경진 원장만 허용`);
     }
+    const rmskHolders = physicians.flatMap(physician =>
+      (physician.hasCredential ?? [])
+        .filter(c => /\bRMSK\b|Registered in Musculoskeletal Sonography/i.test(c.name))
+        .map(() => physician.name)
+    );
+    const expectedRmsk = ["장경진", "박건희", "이명주"];
+    if (rmskHolders.length !== expectedRmsk.length || !expectedRmsk.every(name => rmskHolders.includes(name)))
+      errors.push("/doctor RMSK 자격은 확인된 원장 3명에게 각각 한 건씩만 표시해야 합니다.");
     const specialist = physicians.find(p => p.name === "오서혜");
     const specialistCredentials = (specialist?.hasCredential ?? []).filter(c => JSON.stringify(c).includes("전문의"));
     if (specialist?.jobTitle !== "한의사 · 한방내과 전문의" || specialistCredentials.length !== 1 ||
