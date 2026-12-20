@@ -6,6 +6,7 @@ export type PatientQuestion = {
   a?: string;
   href?: string;
   label?: string;
+  photo?: { name: string; alt: string };
 };
 
 type QuestionGroup = { title: string; items: PatientQuestion[] };

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { CLINIC } from "@/lib/clinic";
 import { clinicQuestionGroups, type PatientQuestion } from "@/lib/clinic-patient-questions";
@@ -5,9 +6,10 @@ import { clinicQuestionGroups, type PatientQuestion } from "@/lib/clinic-patient
 const textLink = "inline-flex min-h-11 items-center py-2 font-medium text-primary underline underline-offset-4";
 
 function Question({ item }: { item: PatientQuestion }) {
+  const photo = item.photo && <Image unoptimized src={`/images/pain-guide/${item.photo.name}.webp`} width={750} height={500} alt={item.photo.alt} className={item.a ? "mb-3 w-full max-w-lg rounded-xl" : "w-[78px] shrink-0 rounded-lg sm:w-28"} />;
   if (!item.a && item.href) {
     return <Link href={item.href} className="flex min-h-12 items-center justify-between gap-3 px-4 py-3 text-base font-semibold leading-7 text-ink hover:text-primary sm:px-6">
-      {item.q}<span aria-hidden="true" className="shrink-0 text-primary">→</span>
+      {photo}<span className="flex-1">{item.q}</span><span aria-hidden="true" className="shrink-0 text-primary">→</span>
     </Link>;
   }
   return <details className="faq-item group/item">
@@ -17,6 +19,7 @@ function Question({ item }: { item: PatientQuestion }) {
     </summary>
     <div id={`faq-${item.id}`} className="scroll-mt-44 px-4 pb-3 text-base leading-[1.85] text-ink sm:px-6 md:text-[17px]">
       <p>{item.a}</p>
+      <div className="mt-3">{photo}</div>
       <div className="mt-1 flex flex-wrap items-center gap-x-5">
         {item.href && <a className={textLink} href={item.href}>{item.label}</a>}
         <a className={textLink} href={CLINIC.kakaoHref}>카카오톡으로 진료 문의</a>

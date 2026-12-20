@@ -2556,6 +2556,182 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 1440,
     "height": 960
   },
+  "/images/pain-guide/daily-ankle-us.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-arm.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-bags.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-basin.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-blade.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-brisk.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-button.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-consult.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-cool.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-cup.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-cushion.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-dining.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-drive.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-feet.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-fingers.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-heel.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-hip-test.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-jar.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-jaw.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-knee-us.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-meal.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-mouse.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-neck-test.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-palm.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-pan.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-park.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-phone.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-pocket.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-rest.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-seat.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-shelf.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-shoe-fit.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-shoes.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-shoulder-test.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-shoulder-us.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-side.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-slippers.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-swollen.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-talk.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-thigh.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-time.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-twist.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-warm.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/daily-xray.webp": {
+    "width": 750,
+    "height": 500
+  },
   "/images/pain-guide/elbow.webp": {
     "width": 1440,
     "height": 960

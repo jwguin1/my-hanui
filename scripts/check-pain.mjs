@@ -12,7 +12,8 @@ const items = new Map();
 const images = new Set();
 const titles = new Set();
 const slugs = PAIN_GROUP_ORDER.flatMap(name => PAIN_GROUP_POSTS[name]);
-const regions = PAIN_GROUP_ORDER.filter(n => PAIN_GROUP_IDS[n] !== "accident");
+const sections = PAIN_GROUP_ORDER.filter(n => PAIN_GROUP_IDS[n] !== "accident");
+const regions = sections.filter(n=>PAIN_GROUP_IDS[n] !== "care");
 assert.deepEqual(regions.map(n=>PAIN_GROUP_IDS[n]), ["neck","shoulder","elbow","hand","back","hip","knee","ankle"]);
 assert.equal(slugs.length,new Set(slugs).size);
 for (const file of readdirSync("content/pain").filter(f=>f.endsWith(".md"))) {
@@ -25,7 +26,9 @@ for (const file of readdirSync("content/pain").filter(f=>f.endsWith(".md"))) {
   items.set(data.slug,{data, content});
 }
 assert.equal(items.size,slugs.length);
-const questions = regions.flatMap(n=>PAIN_GROUP_POSTS[n]);
+const questions = sections.flatMap(n=>PAIN_GROUP_POSTS[n]);
+assert.equal(questions.length,66);
+for(const [slug,post] of items)assert(post.content.includes("](/images/pain-guide/"),slug);
 assert.deepEqual(Object.keys(related).sort(),questions.slice().sort());
 for (const key of questions) {
   const {data,content} = items.get(key);
@@ -49,6 +52,18 @@ for(const [key,photo] of Object.entries(motions)){
 }
 for(const name of regions)assert(PAIN_GROUP_POSTS[name].some(s=>items.get(s).content.includes("![")),name);
 console.log(regions.length,"regions",questions.length,"questions",images.size,"photos",questions.length*2,"related links");
+const shortcuts = json("src/lib/pain-shortcuts.json");
+const extra = json("src/lib/clinic-patient-questions.json");
+const linked = ["/pain/acute","/pain/chronic"];
+const allPics = new Set(images);
+for(const {content} of items.values())for(const [,path] of content.matchAll(/!\[.*?\]\((.*?)\)/g))allPics.add(path);
+for (const path of linked) for (const group of extra[path]) for (const item of group.items) {
+  assert(item.photo?.alt && item.photo?.name,item.id);
+  allPics.add("/images/pain-guide/"+item.photo.name+".webp");
+}
+for(const path of allPics)assert(readFileSync("public"+path).length>1000,path);
+for(const slug of Object.values(shortcuts))assert(questions.includes(slug),slug);
+console.log(items.size,"illustrated posts,",allPics.size,"photos overall,",Object.keys(shortcuts).length,"SMS paths");
 if(process.env.BASE){
   const get=async path=>{
     const response=await fetch(new URL(path,process.env.BASE),{signal:AbortSignal.timeout(25000)});
@@ -57,7 +72,7 @@ if(process.env.BASE){
   };
   const readable = html => html.split("</main>")[0].replace(/href="(\/pain\/[^"]+)"/g,(_,path)=>'href="'+decodeURI(path)+'"');
   const hub=readable(await (await get("/pain")).text());
-  for(const name of regions) assert(hub.includes('id="'+PAIN_GROUP_IDS[name]+'"'),name);
+  for(const name of sections) assert(hub.includes('id="'+PAIN_GROUP_IDS[name]+'"'),name);
   const check=async key=>{
     const {data}=items.get(key);
     assert(hub.includes("/pain/"+key) && hub.includes(data.title),key);
@@ -72,7 +87,20 @@ if(process.env.BASE){
     for(const [,path] of items.get(key).content.matchAll(/!\[.*?\]\((.*?)\)/g)) assert(screen.includes(path),path);
   };
   for(let i=0;i<questions.length;i+=4)await Promise.all(questions.slice(i,i+4).map(check));
-  for(const path of images){
+  for (const path of linked) {
+    const html=readable(await (await get(path)).text());
+    for(const group of extra[path])for(const item of group.items)assert(html.includes(item.photo.name+".webp") && html.includes(item.q),item.id);
+  }
+  for(const slug of slugs.filter(n=>!questions.includes(n))) {
+    const html=readable(await (await get(postPath("pain",slug))).text());
+    assert(html.includes("/images/pain-guide/daily-"),slug);
+  }
+  for(const [code,slug] of Object.entries(shortcuts)) {
+    const response=await get("/go/"+code);
+    assert.equal(decodeURI(new URL(response.url).pathname),"/pain/"+slug);
+    assert(readable(await response.text()).includes(items.get(slug).data.title),code);
+  }
+  for(const path of allPics){
     const response=await get(path);
     assert.match(response.headers.get("content-type"),/image\/webp/);
     assert((await response.arrayBuffer()).byteLength>1000,path);
