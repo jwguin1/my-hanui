@@ -35,6 +35,10 @@ type CalendarHoliday = { date: string; name: string } & (
 
 const receptionClose = { weekday: "19:30", weekendAndHoliday: "15:30" } as const;
 
+// 네이버 간단 체크 권장 길이(공백 포함 80자 이내). 홈 메타 태그와 JSON-LD에 함께 사용한다.
+export const HOME_DESCRIPTION =
+  "고양시 일산동구 풍산역 2번 출구 도보 1분, 이마트 풍산점 3층. 평일 야간·일요일·공휴일 진료와 휴진 일정, 통증·한약·피부 진료 안내.";
+
 export const CLINIC = {
   name: "일산한의원",
   alternateName: "일산한의원 이마트풍산점",

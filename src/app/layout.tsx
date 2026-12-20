@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { HOME_DESCRIPTION } from "@/lib/clinic";
 import { SITE_VERIFICATION } from "@/lib/site-verification";
 import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
@@ -14,16 +15,14 @@ export const metadata: Metadata = {
     default: "일산한의원 | 이마트풍산점 – 고양시 일산 한의원",
     template: "%s | 일산한의원",
   },
-  description:
-    "고양시 일산동구 풍산역 2번 출구 도보 1분, 이마트 풍산점 3층. 평일 야간·일요일·공휴일 진료와 휴진 일정, 초음파·혈액검사, 통증·한약·피부 진료 안내. 주차 3시간 무료.",
+  description: HOME_DESCRIPTION,
   openGraph: {
     type: "website",
     locale: "ko_KR",
     url: SITE_URL,
     siteName: "일산한의원",
     title: "일산한의원 | 이마트풍산점 – 고양시 일산 한의원",
-    description:
-      "고양시 일산동구 풍산역 2번 출구 도보 1분, 이마트 풍산점 3층. 평일 야간·일요일·공휴일 진료와 휴진 일정, 초음파·혈액검사, 통증·한약·피부 진료 안내. 주차 3시간 무료.",
+    description: HOME_DESCRIPTION,
     // 실제 파일 치수와 일치시킬 것 (public/og-image.jpg = 1200x630).
     // 하위 페이지는 openGraph 를 선언하는 순간 이 images 를 상속받지 못하므로
     // 반드시 lib/page-metadata.ts 의 pageMetadata() 를 통해 metadata 를 만든다.

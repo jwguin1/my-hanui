@@ -28,6 +28,7 @@ import {
   CLINIC_HOURS_WEEKDAY,
   CLINIC_HOURS_WEEKEND,
   CLINIC_WEEKEND_HOLIDAY_LABEL,
+  HOME_DESCRIPTION,
 } from "@/lib/clinic";
 import JsonLd from "@/components/JsonLd";
 import {
@@ -119,8 +120,7 @@ export default async function Home() {
   const graph = buildGraph({
     path: "/",
     name: "일산한의원 | 이마트풍산점 – 고양시 일산 한의원",
-    description:
-      "고양시 일산동구 풍산역 2번 출구 도보 1분, 이마트 풍산점 3층. 평일 야간·일요일·공휴일 진료와 휴진 일정, 초음파·혈액검사, 통증·한약·피부 진료 안내. 주차 3시간 무료.",
+    description: HOME_DESCRIPTION,
     image: CAROUSEL_TARGETS.doctor.hero.src,
     faq: faqEntities(FAQS),
     nodes: [
