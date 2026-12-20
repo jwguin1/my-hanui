@@ -1,3 +1,5 @@
+import PainGuidePhoto from "./PainGuidePhoto";
+import photos from "@/lib/pain-photos.json";
 import Image from "next/image";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -57,8 +59,19 @@ export default function PostContent({ markdown, headingAnchors = false }: { mark
           const isPrice = /^\s*\d[\d,.]*(?:만(?:\d+천)?(?:\d+백)?|천(?:\d+백)?|백)?원\s*$/.test(content);
           return <td style={style} className={isPrice ? "prose-price" : undefined}>{children}</td>;
         },
+        p({ node, children }) {
+          const first = node?.children[0];
+          if (node?.children.length === 1 && first?.type === "element" && first.tagName === "img" && String(first.properties.src).startsWith("/images/pain-guide/")) {
+            return <div>{children}</div>;
+          }
+          return <p>{children}</p>;
+        },
         img({ src, alt }) {
           if (!src || typeof src !== "string") return null;
+          if (src.startsWith("/images/pain-guide/")) {
+            const name = src.split("/").pop()?.replace(/\.webp$/, "") as keyof typeof photos;
+            return <PainGuidePhoto src={src} alt={alt ?? ""} motion={photos[name]} />;
+          }
           const current = imgIndex++;
           const isFirst = current === 0;
           return (

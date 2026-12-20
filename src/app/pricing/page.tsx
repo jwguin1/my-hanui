@@ -45,10 +45,11 @@ export default function PricingPage() {
           { name: "단순추나", includes: "기본 진료비 포함", price: painWon(PAIN_PRICES.simpleChuna) },
           { name: "복잡추나", includes: "기본 진료비 포함", price: painWon(PAIN_PRICES.complexChuna) },
         ]} />
-        <p>{PAIN_INSURANCE_NOTE}</p>
+        <p>{PAIN_INSURANCE_NOTE} 추나치료와 함께 받는 체외충격파는 비용을 따로 받지 않습니다.</p>
         <PriceTable caption="초음파 유도 약침 · 1회 비급여" rows={[
           { name: "기본 통원약침", includes: "포도당 5%", price: painWon(PAIN_PRICES.dextrose) },
-          { name: "PDRN 약침", price: painWon(PAIN_PRICES.pdrn) },
+          { name: "소염약침 · 봉침", includes: "각 1회", price: painWon(PAIN_PRICES.dextrose) },
+          { name: "재생약침(PDRN) · 태반약침", includes: "각 1회", price: painWon(PAIN_PRICES.pdrn) },
         ]} />
         <p className="font-medium text-ink">{PHARMACOPUNCTURE_NOTE}</p>
         <div className="rounded-2xl bg-[var(--surface)] p-5">

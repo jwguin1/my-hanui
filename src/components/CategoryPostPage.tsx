@@ -1,3 +1,5 @@
+import { PainQuestion } from "./PainQuestions";
+import { PAIN_GROUP_POSTS } from "@/lib/pain-groups";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import {
@@ -57,7 +59,10 @@ export default function CategoryPostPage({
     : category === "skin" && PIGMENTATION_SLUGS.includes(post.slug) ? "색소 진료·예약 문의"
     : "진료·예약 문의";
   // 새 글은 본문에 문맥에 맞는 링크를 직접 배치했다.
-  const linkedContent = isSkinGuide || isSpotQuestion ? post.content : autoLinkMarkdown(post.content, post.slug);
+  const painGroup = category === "pain" && Object.keys(PAIN_GROUP_POSTS).find(group =>
+    group !== "교통사고" && PAIN_GROUP_POSTS[group].includes(post.slug)
+  );
+  const linkedContent = painGroup || isSkinGuide || isSpotQuestion ? post.content : autoLinkMarkdown(post.content, post.slug);
   const relatedPosts = getRelatedPosts(post.slug, 3, category);
   // 그룹 배열(lib/pain-groups.ts)이 정본이다. 글 쪽 프론트매터에 넣지 않는다.
   const hub = category === "pain" ? painPostHub(post.slug) : category === "skin" ? skinPostHub(post.slug) : undefined;
@@ -101,6 +106,10 @@ export default function CategoryPostPage({
       physicianStub(post.author),
     ],
   });
+
+  if (painGroup) {
+    return <><JsonLd graph={graph} /><PainQuestion post={post} group={painGroup} /></>;
+  }
 
   return (
     <>

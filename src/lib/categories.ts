@@ -25,7 +25,7 @@ export const CATEGORY_META: Record<Category, CategoryMeta> = {
     label: "통증",
     fullLabel: "통증 · 근골격계",
     description:
-      "목·허리·어깨·무릎·발 통증, 어디부터 진료받아야 할까요? 일산한의원에서 증상별 환자 질문과 침·추나·초음파 유도 약침, 초진 비용·소요 시간·치료 후 관리까지 확인하세요.",
+      "일산한의원 통증 Q&A. 목·어깨·팔꿈치·손목과 손가락·허리·고관절·무릎·발목 통증의 생활 관리와 초음파 검사, 치료와 진료비를 확인하세요.",
     ogImage: "/images/pain-og.jpg",
   },
   autonomic: {

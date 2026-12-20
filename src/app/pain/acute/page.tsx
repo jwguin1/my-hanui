@@ -47,16 +47,7 @@ export const metadata: Metadata = pageMetadata({
   routeOgImage: true,
 });
 
-/**
- * 내원 **전에** 다른 기관을 먼저 가야 하는 경우.
- *
- * 감별 가능한 것을 여기 넣지 않는다. 복사뼈 압통(Ottawa ankle rule 계열)은
- * 진료실에서 초음파로 인대 손상인지 뼈 문제인지 가려내므로 red flag 가 아니라
- * **진료 항목**이다 — SYMPTOMS 의 발목 카드 설명이 그 역할을 한다.
- *
- * 목록이 길어질수록 급한 신호가 묻힌다. 늘리지 말 것.
- * 의학적 판단이 들어가는 문안이므로 원장 승인 없이 문장을 고치지 않는다.
- */
+// 즉각적인 평가가 필요한 증상은 일반 상담과 구분한다.
 const RED_FLAGS = [
   "발목을 접질린 뒤 네 걸음을 딛기 어렵다",
   "관절이 눈에 띄게 어긋나 보인다",
@@ -85,20 +76,20 @@ const SYMPTOMS: Array<{
   {
     icon: <AlertTriangle />,
     title: "허리 삐끗",
-    body: "무거운 걸 들다가, 혹은 재채기 한 번에 허리가 꺾이셨나요?",
+    body: "짐을 옮기거나 재채기를 한 뒤 허리를 펴기 힘드신가요?",
   },
   {
     icon: <Footprint />,
     title: "발목 접질림",
     // 복사뼈 압통을 red flag 에서 뺀 근거를 여기 한 줄로 밝힌다 —
     // 뺀 항목이 오히려 "여기서는 확인해 준다"는 근거가 된다.
-    body: "계단이나 운동 중 발목이 꺾이고 부었나요? 눌러서 아픈 위치를 초음파로 확인해 인대 손상인지 뼈 문제인지 가려냅니다.",
+    body: "복사뼈와 주변 인대 중 어디가 아픈지 진찰해요. 초음파로 인대와 힘줄을 살피고 뼈를 확인할 추가 검사가 필요한지 판단합니다.",
     // 발목만 관련 글이 3편 있다. 새 페이지를 만들지 않고 기존 글로 보낸다.
     // 경로는 반드시 postPath() 로 만든다 — lib/slug.ts 가 인코딩의 유일한 지점이고,
     // 여기서 한글을 그대로 쓰면 사이트맵·canonical 과 문자열이 갈린다.
     links: [
-      { href: postPath("pain", "발목-삐었을때-초기대처"), label: "냉찜질인가 온찜질인가" },
-      { href: postPath("pain", "발목염좌-오래가는이유"), label: "몇 주째 안 낫는 이유" },
+      { href: postPath("pain", "발목-삐었을때-초기대처"), label: "발목을 삐었을 때 먼저 할 일" },
+      { href: postPath("pain", "발목염좌-오래가는이유"), label: "발목이 계속 붓는 이유" },
       { href: postPath("pain", "발목-자꾸-접질리는이유"), label: "자꾸 접질리는 이유" },
     ],
   },
@@ -171,7 +162,7 @@ const REASONS = [
   {
     no: "01",
     title: "횟수를 먼저 말씀드립니다",
-    body: "몇 회쯤 필요할지 첫날 안내드립니다. 끝을 모르고 다니시지 않도록.",
+    body: "첫날 진찰을 마치고 언제쯤 움직임과 통증을 다시 확인할지 말씀드립니다.",
   },
   {
     no: "02",
@@ -209,7 +200,7 @@ const PROCESS = [
   },
   {
     title: "종결 또는 정밀 확인",
-    body: "회복되면 종결하고, 그대로면 초음파로 원인을 봅니다.",
+    body: "편해졌다면 치료를 마무리합니다. 여전히 불편하다면 처음 아팠던 동작을 다시 보고 초음파 등 필요한 검사를 정합니다.",
   },
 ];
 
@@ -275,9 +266,7 @@ export default function AcutePainPage() {
 
           그래서 증상 목록 **앞에** 둔다. 순서가 곧 우선순위다.
 
-          담는 기준: **내원 전에 다른 기관을 먼저 가야 하는 경우만.**
-          복사뼈 압통처럼 진료실에서 초음파로 감별 가능한 것은 넣지 않는다 —
-          목록이 길어지면 진짜 급한 신호가 그 안에 묻힌다. */}
+          골절 여부는 초음파만으로 판단하지 않는다. */}
       <section className="bg-[var(--bg)]">
         <div className="section-padding !pt-0">
           <SectionReveal>
@@ -286,7 +275,7 @@ export default function AcutePainPage() {
                 먼저 확인해야 할 신호
               </h2>
               <p className="mt-3 text-[0.95rem] leading-relaxed text-muted">
-                다음에 해당하면 침 치료보다 다른 검사나 진료가 먼저입니다.
+                다음 증상이 있다면 집에서 무리하게 움직여 보지 마세요.
               </p>
 
               <ul className="mt-5 space-y-2.5">
@@ -304,7 +293,7 @@ export default function AcutePainPage() {
               </ul>
 
               <p className="mt-6 border-t border-line pt-5 text-[0.9rem] leading-relaxed text-muted">
-                이 경우 영상 검사가 가능한 의료기관을 먼저 방문하시기 바랍니다.
+                관절 모양이 변했거나 허리를 다친 뒤 대소변 조절이 어려워졌다면 상담 답변을 기다리지 말고 즉시 응급 진료를 받으세요. 발을 딛기 어렵거나 열이 나거나 이유 없이 체중이 줄었다면 당일 진찰을 받으세요.
               </p>
             </div>
           </SectionReveal>

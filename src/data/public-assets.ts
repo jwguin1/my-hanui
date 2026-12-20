@@ -2544,6 +2544,98 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 640,
     "height": 680
   },
+  "/images/pain-guide/ankle.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/balance.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/chair.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/elbow.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/finger.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/hand.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/hip.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/leg.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/lift.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/neck-arm.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/neck-desk.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/neck-manual.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/neck-pillow.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/neck-scan.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/neck-turn.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/rise.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/shockwave.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/shouldersleep.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/sleep.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/slide.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/stairs.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/ultrasound.webp": {
+    "width": 1440,
+    "height": 960
+  },
+  "/images/pain-guide/walk.webp": {
+    "width": 1440,
+    "height": 960
+  },
   "/images/pain-og.jpg": {
     "width": 1200,
     "height": 630

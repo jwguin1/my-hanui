@@ -1,3 +1,4 @@
+import { postPath } from "@/lib/slug";
 import ClinicPatientQuestions from "@/components/ClinicPatientQuestions";
 import { clinicFaqItems } from "@/lib/clinic-patient-questions";
 import MobileConsultationBar from "@/components/MobileConsultationBar";
@@ -93,14 +94,7 @@ const QUESTIONS = [
   },
 ];
 
-/**
- * href/linkLabel 은 선택 필드다.
- *
- * 지금은 링크가 걸린 항목이 하나도 없다 — 유일하게 있던
- * 「석회성 건염 → 관련 연구 보기」가 심사 중인 글을 가리켜 제거했다.
- * 타입을 명시하지 않으면 TS 가 두 필드를 없는 것으로 추론해서
- * 아래 렌더링부(c.href)가 깨진다. 재공개 시 값만 되돌리면 되도록 남긴다.
- */
+
 const CONDITIONS: Array<{
   icon: React.ReactElement;
   title: string;
@@ -120,22 +114,26 @@ const CONDITIONS: Array<{
   {
     icon: <ArrowsUp />,
     title: "오십견",
-    body: "어깨가 굳어 팔이 올라가지 않습니다. 어느 방향이 얼마나 제한됐는지부터 봅니다.",
+    body: "어깨가 굳어 팔이 올라가지 않을 때 어느 방향으로 움직이기가 힘든지 확인합니다.",
+    href: postPath("pain","오십견-수건-운동"), linkLabel: "집에서 수건으로 어깨 운동하기",
   },
   {
     icon: <Walk />,
     title: "무릎 관절염",
-    body: "계단을 내려올 때 특히 아프신가요? 물이 찼는지, 주변 구조는 어떤지 확인합니다.",
+    body: "어느 높이에서 아픈지 확인하고, 붓기가 있다면 초음파로 관절에 물이 찼는지도 봅니다.",
+    href: postPath("pain","계단-내려갈때-무릎통증"), linkLabel: "계단 내려가는 순서 보기",
   },
   {
     icon: <Spine />,
     title: "목·허리 디스크",
-    body: "팔다리로 뻗치는 통증이 있다면 신경이 눌리는 위치를 확인해야 합니다.",
+    body: "팔다리의 힘과 감각을 확인해요. 진찰 결과에 따라 초음파 유도 신경치료를 합니다.",
+    href: postPath("pain","허리디스크-침치료-원리"), linkLabel: "초음파를 보면서 어떻게 치료하나요?",
   },
   {
     icon: <Stairs />,
     title: "척추관 협착증",
-    body: "조금 걸으면 다리가 저려 쉬었다 가야 하시나요?",
+    body: "걷다가 다리가 저려 쉴 때까지 얼마나 걸리는지, 발목 힘은 어떤지 확인해요. 필요하면 초음파로 신경과 혈관을 보며 신경 주변을 치료합니다.",
+    href: postPath("pain","척추관협착증-걸을때-다리저림"), linkLabel: "다리가 저릴 때 걷는 방법",
   },
   {
     icon: <HandFinger />,
@@ -159,36 +157,36 @@ const TREATMENTS = [
   {
     icon: <Hands />,
     title: "추나요법",
-    body: "굳은 관절과 틀어진 정렬을 손으로 직접 교정합니다. 건강보험이 적용되며 연 20회까지 가능합니다.",
+    body: "한의사가 손으로 관절을 부드럽게 움직이고 주변 근육을 풀어 줍니다. 건강보험 적용 대상이면 연 20회까지 가능합니다.",
   },
   {
     icon: <Scan />,
     title: "초음파 약침",
-    body: "초음파 화면을 보면서 문제 부위에 정확히 주입합니다. 감으로 놓지 않습니다.",
+    body: "아픈 곳을 화면에서 함께 확인하고, 바늘 끝의 위치를 보면서 약침을 놓습니다.",
   },
   {
     icon: <Zap />,
     title: "체외충격파",
-    body: "석회나 오래된 힘줄 병변의 회복을 돕습니다.",
+    body: "힘줄 통증이 오래갈 때 쓰는 치료입니다. 추나치료와 함께 받으시면 체외충격파 비용은 따로 받지 않습니다.",
   },
   {
     icon: <Decompress />,
     title: "무중력 감압치료",
-    body: "척추 사이 압력을 낮춰 신경 눌림을 줄입니다.",
+    body: "목이나 허리를 천천히 당기는 치료로, 다친 경위와 신경 증상을 확인한 뒤 적합한지 판단합니다.",
   },
 ];
 
 const PROCESS = [
-  { title: "초음파 검사", body: "아픈 부위를 화면으로 함께 봅니다." },
+  { title: "진찰과 검사", body: "어느 동작이 힘든지 확인하고 필요하면 초음파로 아픈 부위를 함께 봅니다." },
   {
     title: "원인 설명과 계획 안내",
     body: "무엇이 문제인지, 몇 회가 필요한지, 비용은 얼마인지 먼저 말씀드립니다.",
   },
-  { title: "추나·약침 시작", body: "상태에 맞는 조합으로 진행합니다." },
+  { title: "치료 시작", body: "근육이 뭉쳐 아프면 침과 물리치료부터, 움직임에 제한이 있으면 추나도 고려합니다." },
   { title: "5회 치료 후 재평가", body: CARE_GUIDE.chronicReview },
   {
-    title: "종결 또는 상급 의뢰",
-    body: "변화가 없으면 영상 검사나 수술 상담을 권해드립니다.",
+    title: "다음 치료는 어떻게 할까요?",
+    body: "일상이 편해지면 간격을 늘리거나 마무리해요. 여전히 아프다면 일산한의원에서 다시 진찰한 뒤 약침, 추나와 체외충격파, 매선 중 어떤 치료가 적합할지 설명드립니다.",
   },
 ];
 
@@ -336,8 +334,7 @@ export default function ChronicPainPage() {
               <CompareTable rows={COMPARE_ROWS} />
 
               <blockquote className="mt-8 border-l-[3px] border-primary bg-surface p-5 text-[15px] leading-[1.8] text-ink">
-                급성기 치료를 반복해도 변화가 없다면, 치료가 부족한 게 아니라
-                원인이 다른 곳에 있다는 뜻입니다.
+                같은 치료를 받아도 나아지지 않는다면 처음 불편했던 동작부터 다시 확인합니다.
               </blockquote>
 
               <div className="mt-6 text-center">

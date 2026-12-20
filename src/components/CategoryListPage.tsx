@@ -1,12 +1,10 @@
-import PatientJourney from "@/components/PatientJourney";
+import { Fragment } from "react";
+import { PainCare, PainTopics } from "./PainQuestions";
 import { FocusReadings } from "@/components/FocusGuides";
 import { GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, TONING_SESSION, painWon } from "@/lib/pricing";
 import MobileConsultationBar from "@/components/MobileConsultationBar";
-import ConsultationActions from "@/components/ConsultationActions";
-import { PAIN_JOURNEY } from "@/lib/patient-journeys";
 import { CONSULTATION_GUIDE_SLUGS } from "@/lib/regional-guides";
 import Link from "next/link";
-import PainSymptomFinder from "@/components/PainSymptomFinder";
 import DietQuestionGuide from "@/components/DietQuestionGuide";
 import { DIET_QUESTIONS } from "@/lib/diet-questions";
 import {
@@ -90,6 +88,7 @@ function formatDate(dateStr: string): string {
 }
 
 export default function CategoryListPage({ category }: { category: Category }) {
+  const GroupWrapper = category === "pain" ? Fragment : SectionReveal;
   const label = CATEGORY_LABEL[category];
   const description = CATEGORY_DESCRIPTION[category];
   const all = getAllPosts(category);
@@ -175,13 +174,13 @@ export default function CategoryListPage({ category }: { category: Category }) {
       <JsonLd graph={graph} />
       {category === "skin" && <nav aria-label="피부 고민별 질문" className="mx-auto max-w-5xl px-6 pt-8"><Link href="/skin/questions" className="block rounded-xl border border-line bg-surface p-5 font-semibold text-primary">내 고민에 맞는 피부 진료·질문 찾아보기 →</Link></nav>}
       {/* 통증은 증상별 진료 안내와 환자 질문을 함께 제공한다. */}
-      <PageHeader
-        badge={category === "pain" ? "통증 진료·환자 질문" : category === "diet" ? "일산한의원 · 감비환 안내" : "의학정보"}
+      {category === "pain" ? <PainTopics /> : <PageHeader
+        badge={category === "diet" ? "일산한의원 · 감비환 안내" : "의학정보"}
         icon={<Microscope size={15} />}
         lead={label}
         subtitle={category === "diet" ? "다이어트" : undefined}
-        description={category === "pain" ? "어디가 아픈지, 어떤 움직임이 불편한지부터 말씀해 주세요. 의료진이 원인을 살피고 침·추나·약침의 필요성과 비용, 경과를 다시 볼 시점을 설명합니다." : description}
-      />
+        description={description}
+      />}
 
       {/* 네이버 하위링크 카드용 대표이미지 — 본문 최상단의 첫 이미지이자 최대 이미지.
           /autonomic 은 이번 캐러셀 타깃이 아니라 배너를 두지 않는다. */}
@@ -241,17 +240,6 @@ export default function CategoryListPage({ category }: { category: Category }) {
         </section>
       )}
 
-      {category === "pain" && <>
-        <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-x-6 gap-y-2 px-6 pb-6 text-base font-semibold text-primary">
-          <Link href="#symptom-finder" className="inline-flex min-h-11 items-center underline underline-offset-4">내 증상에 맞는 질문</Link>
-          <Link href="/pricing#pain" className="inline-flex min-h-11 items-center underline underline-offset-4">침·추나·약침 비용</Link>
-          <Link href="/pain/acute#visit-guide" className="inline-flex min-h-11 items-center underline underline-offset-4">처음 방문 준비·소요 시간</Link>
-        </div>
-        <PatientJourney id="pain-visit" title="아픈 이유를 살피고, 치료 후 변화를 다시 봅니다" intro="어떤 치료를 받을지 미리 정하지 않고 오셔도 됩니다. 진찰 결과에 맞는 치료를 설명하고, 호전 정도에 따라 다음 계획을 정합니다." steps={PAIN_JOURNEY} />
-        <PainSymptomFinder /><PageHeroBanner page="pain" />
-        <section className="mx-auto max-w-3xl px-6 py-8 text-center"><h2 className="text-xl font-semibold text-ink">오늘 진료가 필요하신가요?</h2><p className="mt-3 text-base leading-7 text-muted">아픈 부위와 방문하려는 시간을 남겨주세요. 진료시간과 준비할 내용을 안내해 드립니다.</p><ConsultationActions kakaoLabel="오늘 진료 가능 시간 문의" className="mt-5" /></section>
-      </>}
-
       {/* Diet 전문 페이지 배너 */}
       {category === "diet" && (
         <section className="section-padding !pb-4 !pt-8">
@@ -294,20 +282,18 @@ export default function CategoryListPage({ category }: { category: Category }) {
         </section>
       )}
 
-      {/* 부위별 목록 — /pain 만. 표시 순서는 lib/pain-groups.ts 의 명시 배열이고,
-          앵커는 글 제목 그대로 쓴다 (「자세히 보기」 금지).
-          카드 격자 대신 이걸 쓴다 — 25편을 날짜순 격자로 늘어놓으면
-          어느 부위 글인지 훑어서 알 수 없다. */}
+      {/* 부위와 질문의 순서는 구조화 데이터와 일치시킨다. */}
       {groups.length > 0 && (
         <section className="section-padding !pt-8">
-          <div className="mx-auto max-w-3xl space-y-10">
+          <div className="mx-auto max-w-3xl space-y-10 [word-break:keep-all]">
             {groups.map((group) => (
-              <SectionReveal key={group.name}>
-                <div id={category === "pain" ? PAIN_GROUP_IDS[group.name] : undefined} className="scroll-mt-24">
+              <GroupWrapper key={group.name}>
+                <div id={category === "pain" ? PAIN_GROUP_IDS[group.name] : undefined} className="scroll-mt-32">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-line pb-3">
                     <h2 className="font-serif text-[1.05rem] font-semibold leading-snug text-ink">
-                      {group.name}
+                      {category === "pain" ? (group.name === "손목·손" ? "손목과 손가락" : group.name === "목·팔저림" ? "목과 팔 저림" : group.name === "허리" ? "허리와 다리 저림" : group.name) : group.name}
                     </h2>
+                    {category === "pain" && <a href="#symptom-finder" className="py-2 text-sm font-semibold text-[#155449] underline underline-offset-4">부위 다시 선택 ↑</a>}
                     {group.hub && (
                       <Link
                         href={group.hub.href}
@@ -337,8 +323,13 @@ export default function CategoryListPage({ category }: { category: Category }) {
                       </li>
                     ))}
                   </ul>
+                  {category === "pain" && group.name === "어깨" && (
+                    <Link href={postPath("pain","목디스크-등통증")} className="mt-3 block rounded-xl bg-[#eff6f2] px-4 py-4 text-[16px] font-semibold text-[#155449]">
+                      승모근이 자꾸 뭉쳐요. 목 때문인가요, 어깨 때문인가요? →
+                    </Link>
+                  )}
                 </div>
-              </SectionReveal>
+              </GroupWrapper>
             ))}
           </div>
         </section>
@@ -465,7 +456,8 @@ export default function CategoryListPage({ category }: { category: Category }) {
       </section>
       )}
 
-      {category !== "autonomic" && <FocusReadings focus={category} questions={false} />}
+      {category === "pain" && <><section className="px-5"><PainCare /></section><PageHeroBanner page="pain" /></>}
+      {category !== "autonomic" && category !== "pain" && <FocusReadings focus={category} questions={false} />}
       {category === "pain" && <MobileConsultationBar label="통증 진료 문의" />}
     </>
   );
