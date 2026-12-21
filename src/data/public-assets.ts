@@ -2544,6 +2544,70 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 640,
     "height": 680
   },
+  "/images/pain-guide/activity-bag.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-bend.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-coat.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-desk.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-driver.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-floor.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-grasp.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-hair.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-mirror.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-plate.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-racket.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-reach.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-sole.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-stand.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-steps.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/activity-wake.webp": {
+    "width": 750,
+    "height": 500
+  },
   "/images/pain-guide/ankle.webp": {
     "width": 1440,
     "height": 960
