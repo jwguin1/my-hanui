@@ -2544,6 +2544,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 640,
     "height": 680
   },
+  "/images/pain-guide/activity-achilles.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-anklerest.webp": {
     "width": 760,
     "height": 504
@@ -2624,6 +2628,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 762,
     "height": 506
   },
+  "/images/pain-guide/activity-golf.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-grasp.webp": {
     "width": 750,
     "height": 500
@@ -2644,9 +2652,17 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 762,
     "height": 506
   },
+  "/images/pain-guide/activity-hipseat.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-indoors.webp": {
     "width": 762,
     "height": 506
+  },
+  "/images/pain-guide/activity-keys.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-kneerise.webp": {
     "width": 758,
@@ -2656,9 +2672,17 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 760,
     "height": 504
   },
+  "/images/pain-guide/activity-leg.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-level.webp": {
     "width": 762,
     "height": 506
+  },
+  "/images/pain-guide/activity-look.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-low.webp": {
     "width": 758,
@@ -2736,6 +2760,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 762,
     "height": 506
   },
+  "/images/pain-guide/activity-shoes.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-sole.webp": {
     "width": 750,
     "height": 500
@@ -2771,6 +2799,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-upright.webp": {
     "width": 762,
     "height": 506
+  },
+  "/images/pain-guide/activity-vacuum.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-wake.webp": {
     "width": 750,

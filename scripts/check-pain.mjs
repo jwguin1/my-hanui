@@ -27,7 +27,7 @@ for (const file of readdirSync("content/pain").filter(f=>f.endsWith(".md"))) {
 }
 assert.equal(items.size,slugs.length);
 const questions = sections.flatMap(n=>PAIN_GROUP_POSTS[n]);
-assert.equal(questions.length,121);
+assert.equal(questions.length,129);
 for(const [slug,post] of items)assert(post.content.includes("](/images/pain-guide/"),slug);
 assert.deepEqual(Object.keys(related).sort(),questions.slice().sort());
 for (const key of questions) {
@@ -62,8 +62,8 @@ for (const path of linked) for (const group of extra[path]) for (const item of g
   allPics.add("/images/pain-guide/"+item.photo.name+".webp");
 }
 for(const path of allPics)assert(readFileSync("public"+path).length>1000,path);
-assert.equal(Object.keys(shortcuts).length,93);
-assert.equal(new Set(Object.values(shortcuts)).size,93);
+assert.equal(Object.keys(shortcuts).length,101);
+assert.equal(new Set(Object.values(shortcuts)).size,101);
 for(const slug of Object.values(shortcuts))assert(questions.includes(slug),slug);
 console.log(items.size,"illustrated posts,",allPics.size,"photos overall,",Object.keys(shortcuts).length,"SMS paths");
 if(process.env.BASE){
