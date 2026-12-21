@@ -2560,6 +2560,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 762,
     "height": 506
   },
+  "/images/pain-guide/activity-backrest.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-bag.webp": {
     "width": 750,
     "height": 500
@@ -2580,6 +2584,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 900,
     "height": 600
   },
+  "/images/pain-guide/activity-blades.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-breaks.webp": {
     "width": 900,
     "height": 600
@@ -2587,6 +2595,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-carry.webp": {
     "width": 762,
     "height": 506
+  },
+  "/images/pain-guide/activity-chairmove.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-climb.webp": {
     "width": 758,
@@ -2631,6 +2643,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-floor.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/activity-footflat.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-forearm.webp": {
     "width": 760,
@@ -2680,6 +2696,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 900,
     "height": 600
   },
+  "/images/pain-guide/activity-kneepause.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-kneerise.webp": {
     "width": 758,
     "height": 502
@@ -2723,6 +2743,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-neckside.webp": {
     "width": 758,
     "height": 502
+  },
+  "/images/pain-guide/activity-nightarm.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-pace.webp": {
     "width": 760,
@@ -2784,11 +2808,19 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 762,
     "height": 506
   },
+  "/images/pain-guide/activity-shoechair.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-shoes.webp": {
     "width": 900,
     "height": 600
   },
   "/images/pain-guide/activity-sleeve.webp": {
+    "width": 900,
+    "height": 600
+  },
+  "/images/pain-guide/activity-sock.webp": {
     "width": 900,
     "height": 600
   },
@@ -2836,9 +2868,17 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 758,
     "height": 502
   },
+  "/images/pain-guide/activity-unfold.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-upright.webp": {
     "width": 762,
     "height": 506
+  },
+  "/images/pain-guide/activity-upseat.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-vacuum.webp": {
     "width": 900,

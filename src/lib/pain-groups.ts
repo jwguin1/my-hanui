@@ -16,6 +16,7 @@ export const PAIN_GROUP_ORDER = Object.keys(PAIN_GROUP_IDS);
 
 export const PAIN_GROUP_POSTS: Record<string, string[]> = {
   "목·팔저림": [
+    "자다가-팔저림-팔위치",
     "오래-앉으면-목어깨-거북목",
     "고개-돌릴때-날개뼈",
     "옆으로-누울때-목통증",
@@ -40,6 +41,7 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "목통증-후-손저림"
   ],
   "어깨": [
+    "날개뼈-사이-등통증-책읽기",
     "날개뼈-찌릿-목어깨-팔받치기",
     "누우면-날개뼈-아래통증",
     "청소기-어깨-손목-허리",
@@ -62,6 +64,7 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "어깨통증-치료-기간"
   ],
   "팔꿈치": [
+    "의자-옮긴뒤-팔꿈치통증",
     "팔꿈치통증-팔받치기",
     "팔저림-잘때-팔꿈치",
     "팔꿈치통증-짐옮기기",
@@ -73,6 +76,7 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "팔꿈치-아플때-운동복귀"
   ],
   "손목·손": [
+    "손가락-펼때-통증",
     "손목-무릎-같이-아플때",
     "타이핑-엄지-손목통증",
     "손바닥-손가락-저림",
@@ -92,6 +96,8 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "손가락-아침에-걸림"
   ],
   "허리": [
+    "목과-허리-함께-아플때-등받이",
+    "허리통증-양말신기",
     "다리-들때-허리통증-바지입기",
     "허리-뻐근할때-자세바꾸기",
     "계단-다리저림-난간",
@@ -137,6 +143,8 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "고관절-걷기-치료"
   ],
   "무릎": [
+    "가만히-있어도-무릎통증",
+    "무릎통증-신발신기",
     "아침-일어날때-무릎통증",
     "의자에서-일어날때-무릎통증",
     "등산-내리막-무릎통증",
@@ -154,6 +162,8 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "무릎통증-치료-기간"
   ],
   "발목": [
+    "바닥에서-일어날때-발목통증",
+    "발끝-내릴때-발목앞쪽",
     "발목-다친뒤-반대쪽-골반",
     "아킬레스건-종아리-걷기",
     "발등-엄지발가락-신발",
