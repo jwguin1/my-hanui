@@ -32,6 +32,7 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "목통증-후-손저림"
   ],
   "어깨": [
+    "어깨통증-반대쪽-어깨",
     "어깨통증-팔올릴때",
     "어깨통증-옷입기",
     "팔이-안올라감-오십견-회전근개",
@@ -52,6 +53,7 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "팔꿈치-아플때-운동복귀"
   ],
   "손목·손": [
+    "손목통증-짐들기",
     "손바닥통증-설거지",
     "손가락통증-쥐는동작",
     "손목염좌-넘어져서-손짚었을때",
@@ -91,6 +93,7 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "고관절-걷기-치료"
   ],
   "무릎": [
+    "무릎통증-하체운동",
     "계단-내려갈때-무릎통증",
     "무릎통증-쪼그려앉기",
     "무릎통증-걷기운동",

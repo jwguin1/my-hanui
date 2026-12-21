@@ -2552,9 +2552,17 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/activity-carry.webp": {
+    "width": 762,
+    "height": 506
+  },
   "/images/pain-guide/activity-coat.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/activity-cross.webp": {
+    "width": 762,
+    "height": 506
   },
   "/images/pain-guide/activity-desk.webp": {
     "width": 750,
@@ -2592,9 +2600,17 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/activity-rest.webp": {
+    "width": 762,
+    "height": 506
+  },
   "/images/pain-guide/activity-sole.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/activity-squat.webp": {
+    "width": 762,
+    "height": 506
   },
   "/images/pain-guide/activity-stand.webp": {
     "width": 750,
