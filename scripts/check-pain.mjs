@@ -62,8 +62,8 @@ for (const path of linked) for (const group of extra[path]) for (const item of g
   allPics.add("/images/pain-guide/"+item.photo.name+".webp");
 }
 for(const path of allPics)assert(readFileSync("public"+path).length>1000,path);
-assert.equal(Object.keys(shortcuts).length,87);
-assert.equal(new Set(Object.values(shortcuts)).size,87);
+assert.equal(Object.keys(shortcuts).length,89);
+assert.equal(new Set(Object.values(shortcuts)).size,89);
 for(const slug of Object.values(shortcuts))assert(questions.includes(slug),slug);
 console.log(items.size,"illustrated posts,",allPics.size,"photos overall,",Object.keys(shortcuts).length,"SMS paths");
 if(process.env.BASE){
