@@ -2544,6 +2544,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 640,
     "height": 680
   },
+  "/images/pain-guide/activity-armrest.webp": {
+    "width": 762,
+    "height": 506
+  },
   "/images/pain-guide/activity-bag.webp": {
     "width": 750,
     "height": 500
@@ -2576,6 +2580,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/activity-field.webp": {
+    "width": 762,
+    "height": 506
+  },
   "/images/pain-guide/activity-fingers.webp": {
     "width": 762,
     "height": 506
@@ -2583,6 +2591,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-floor.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/activity-furniture.webp": {
+    "width": 762,
+    "height": 506
   },
   "/images/pain-guide/activity-grasp.webp": {
     "width": 750,
@@ -2593,6 +2605,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "height": 500
   },
   "/images/pain-guide/activity-hipbed.webp": {
+    "width": 762,
+    "height": 506
+  },
+  "/images/pain-guide/activity-indoors.webp": {
     "width": 762,
     "height": 506
   },

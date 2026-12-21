@@ -48,6 +48,7 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "어깨통증-치료-기간"
   ],
   "팔꿈치": [
+    "팔저림-잘때-팔꿈치",
     "팔꿈치통증-짐옮기기",
     "팔꿈치통증-세수",
     "팔꿈치-바깥쪽-통증",
@@ -103,6 +104,7 @@ export const PAIN_GROUP_POSTS: Record<string, string[]> = {
     "고관절-걷기-치료"
   ],
   "무릎": [
+    "무릎통증-축구복귀",
     "무릎통증-굽힐때",
     "무릎통증-하체운동",
     "계단-내려갈때-무릎통증",
