@@ -2548,6 +2548,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 900,
     "height": 600
   },
+  "/images/pain-guide/activity-align.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-anklerest.webp": {
     "width": 760,
     "height": 504
@@ -2576,6 +2580,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 900,
     "height": 600
   },
+  "/images/pain-guide/activity-breaks.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-carry.webp": {
     "width": 762,
     "height": 506
@@ -2599,6 +2607,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-cross.webp": {
     "width": 762,
     "height": 506
+  },
+  "/images/pain-guide/activity-cushion.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-desk.webp": {
     "width": 750,
@@ -2724,6 +2736,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 760,
     "height": 519
   },
+  "/images/pain-guide/activity-pinpoint.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-pivot.webp": {
     "width": 758,
     "height": 502
@@ -2772,6 +2788,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 900,
     "height": 600
   },
+  "/images/pain-guide/activity-sleeve.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-sole.webp": {
     "width": 750,
     "height": 500
@@ -2792,6 +2812,14 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/activity-stretch.webp": {
+    "width": 900,
+    "height": 600
+  },
+  "/images/pain-guide/activity-stride.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-swim.webp": {
     "width": 758,
     "height": 502
@@ -2799,6 +2827,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-swing.webp": {
     "width": 758,
     "height": 502
+  },
+  "/images/pain-guide/activity-table.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-tingle.webp": {
     "width": 758,
