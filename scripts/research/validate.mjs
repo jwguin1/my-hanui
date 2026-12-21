@@ -7,6 +7,7 @@ for(const a of articles){
   if(ids.has(a.paper.doi.toLowerCase()))throw Error('Duplicate DOI');ids.add(a.paper.doi.toLowerCase());
   if(!/^pmid-\d+$/.test(a.slug)||!['pain','diet','skin','digestive','korean'].includes(a.category))throw Error('Invalid route');
   if(!Number.isFinite(Date.parse(a.publishedAt)))throw Error('Invalid publication date');
+  if(a.status==='published' && Date.parse(a.publishedAt)>Date.parse('2026-12-21T23:59:59+09:00'))throw Error('Research archive cannot contain new scheduled posts: '+a.slug);
   const xml=await fs.readFile(`public/research-assets/${a.paper.pmcid}/source.xml`,'utf8');
   const p=parsePaper(xml);validateDraft(a,p);
   if(!allowedLicense(a.paper.licenseUrl)||sha256(xml)!==a.paper.sourceHash||p.ids.doi.toLowerCase()!==a.paper.doi.toLowerCase())throw Error('Source/license mismatch');
