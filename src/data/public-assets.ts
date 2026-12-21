@@ -2556,6 +2556,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 760,
     "height": 504
   },
+  "/images/pain-guide/activity-armfoot.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-armrest.webp": {
     "width": 762,
     "height": 506
@@ -2676,6 +2680,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/activity-handoff.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-hike.webp": {
     "width": 758,
     "height": 502
@@ -2693,6 +2701,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "height": 506
   },
   "/images/pain-guide/activity-keys.webp": {
+    "width": 900,
+    "height": 600
+  },
+  "/images/pain-guide/activity-kneeback.webp": {
     "width": 900,
     "height": 600
   },
@@ -2715,6 +2727,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-level.webp": {
     "width": 762,
     "height": 506
+  },
+  "/images/pain-guide/activity-logbook.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-look.webp": {
     "width": 900,
@@ -2867,6 +2883,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-tingle.webp": {
     "width": 758,
     "height": 502
+  },
+  "/images/pain-guide/activity-underknees.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-unfold.webp": {
     "width": 900,
