@@ -2572,6 +2572,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/activity-blade.webp": {
+    "width": 900,
+    "height": 600
+  },
   "/images/pain-guide/activity-carry.webp": {
     "width": 762,
     "height": 506
@@ -2735,6 +2739,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-racket.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/activity-rail.webp": {
+    "width": 900,
+    "height": 600
   },
   "/images/pain-guide/activity-reach.webp": {
     "width": 750,
