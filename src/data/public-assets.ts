@@ -2560,6 +2560,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 762,
     "height": 506
   },
+  "/images/pain-guide/activity-bedpush.webp": {
+    "width": 758,
+    "height": 502
+  },
   "/images/pain-guide/activity-bend.webp": {
     "width": 750,
     "height": 500
@@ -2568,9 +2572,17 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 762,
     "height": 506
   },
+  "/images/pain-guide/activity-climb.webp": {
+    "width": 758,
+    "height": 502
+  },
   "/images/pain-guide/activity-coat.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/activity-court.webp": {
+    "width": 758,
+    "height": 502
   },
   "/images/pain-guide/activity-cross.webp": {
     "width": 762,
@@ -2620,6 +2632,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/activity-hike.webp": {
+    "width": 758,
+    "height": 502
+  },
   "/images/pain-guide/activity-hipbed.webp": {
     "width": 762,
     "height": 506
@@ -2628,9 +2644,17 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 762,
     "height": 506
   },
+  "/images/pain-guide/activity-kneerise.webp": {
+    "width": 758,
+    "height": 502
+  },
   "/images/pain-guide/activity-level.webp": {
     "width": 762,
     "height": 506
+  },
+  "/images/pain-guide/activity-low.webp": {
+    "width": 758,
+    "height": 502
   },
   "/images/pain-guide/activity-mirror.webp": {
     "width": 750,
@@ -2644,6 +2668,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 760,
     "height": 489
   },
+  "/images/pain-guide/activity-neckside.webp": {
+    "width": 758,
+    "height": 502
+  },
   "/images/pain-guide/activity-path.webp": {
     "width": 762,
     "height": 506
@@ -2651,6 +2679,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-pause.webp": {
     "width": 760,
     "height": 519
+  },
+  "/images/pain-guide/activity-pivot.webp": {
+    "width": 758,
+    "height": 502
   },
   "/images/pain-guide/activity-plate.webp": {
     "width": 750,
@@ -2708,6 +2740,18 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/activity-swim.webp": {
+    "width": 758,
+    "height": 502
+  },
+  "/images/pain-guide/activity-swing.webp": {
+    "width": 758,
+    "height": 502
+  },
+  "/images/pain-guide/activity-tingle.webp": {
+    "width": 758,
+    "height": 502
+  },
   "/images/pain-guide/activity-upright.webp": {
     "width": 762,
     "height": 506
@@ -2719,6 +2763,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/activity-wash.webp": {
     "width": 762,
     "height": 506
+  },
+  "/images/pain-guide/activity-wristrest.webp": {
+    "width": 758,
+    "height": 502
   },
   "/images/pain-guide/ankle.webp": {
     "width": 1440,
