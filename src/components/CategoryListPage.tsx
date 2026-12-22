@@ -5,6 +5,7 @@ import { GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, TONING_SESSI
 import MobileConsultationBar from "@/components/MobileConsultationBar";
 import { CONSULTATION_GUIDE_SLUGS } from "@/lib/regional-guides";
 import Link from "next/link";
+import DietVisitNotice from "@/components/DietVisitNotice";
 import DietQuestionGuide from "@/components/DietQuestionGuide";
 import { DIET_QUESTIONS } from "@/lib/diet-questions";
 import {
@@ -182,6 +183,7 @@ export default function CategoryListPage({ category }: { category: Category }) {
         description={description}
       />}
 
+      {category === "diet" && <DietVisitNotice />}
       {/* 네이버 하위링크 카드용 대표이미지 — 본문 최상단의 첫 이미지이자 최대 이미지.
           /autonomic 은 이번 캐러셀 타깃이 아니라 배너를 두지 않는다. */}
       {category === "diet" && <DietQuestionGuide showCost />}

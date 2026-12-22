@@ -7,6 +7,7 @@ import MobileConsultationBar from "@/components/MobileConsultationBar";
 import { DIET_JOURNEY } from "@/lib/patient-journeys";
 import { DIET_PRICES, won } from "@/lib/pricing";
 import { DIET_COST_ANSWER } from "@/lib/diet-questions";
+import DietVisitNotice from "@/components/DietVisitNotice";
 import DietQuestionGuide from "@/components/DietQuestionGuide";
 import PriceTable from "@/components/ui/PriceTable";
 import ConsultationActions from "@/components/ConsultationActions";
@@ -75,6 +76,7 @@ export default function DietProgramPage() {
         description="내 몸에 맞는지, 얼마나 먹어야 하는지부터 상담하세요. 일산한의원은 식사·수면·건강 상태를 살펴 일산감비환을 처방하고, 복용 중 변화와 감량 이후의 유지 계획까지 함께 봅니다."
       />
 
+      <DietVisitNotice />
       <SectionJumpNav label="일산감비환 안내 목차" items={[["prices", "가격·복용 기간"], ["diet-visit", "상담·처방 과정"], ["diet-faq", "복용 전 궁금한 점"], ["patient-faq", "감량 중 궁금한 점"], ["diet-safety", "복용 중 확인"]]} />
 
       <section id="prices" className="scroll-mt-24 mx-auto max-w-4xl px-6 py-10">
