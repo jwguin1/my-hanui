@@ -19,6 +19,6 @@ published: true
 
 ## 다음 예약까지 기다려도 될까요?
 
-음식을 삼키기 어렵거나, 의도치 않게 체중이 줄거나, 구토가 반복되면 예약일까지 기다리지 말고 진료받으세요. **피를 토하거나 검고 끈적한 변을 보면 즉시 응급실로 가세요.** [미국 국립당뇨·소화기·신장질환연구소의 소화불량 증상 안내](https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes)
+음식을 삼키기 어렵거나, 의도치 않게 체중이 줄거나, 구토가 반복되면 예약일까지 기다리지 말고 진료받으세요. **피를 토하거나 검고 끈적한 변을 보면 바로 119에 연락하세요.** [미국 국립당뇨·소화기·신장질환연구소의 소화불량 증상 안내](https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes)
 
 [기능성 소화불량 진료 과정](/internal/dyspepsia)에서 첫 방문부터 재진까지의 흐름을 보실 수 있습니다. [오서혜 한방내과 전문의](/doctor#oh-seohye)의 재진 일정은 [카카오톡으로 문의하세요](https://pf.kakao.com/_eXXun/chat).

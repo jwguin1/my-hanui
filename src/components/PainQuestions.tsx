@@ -35,19 +35,20 @@ export function PainTopics() {
   </section>;
 }
 
-export const painConsultation = "문자로 안내받은 다음 진료일에 어떤 동작이 편해졌는지 들려주세요. 그전에 궁금한 점이 생기면 카카오톡으로 연락 주세요. 진료시간에 담당 원장님과 상담을 연결해 드릴게요.";
+export const painConsultation = "문자로 안내받은 다음 진료일에 달라진 점이나 여전히 불편한 점을 말씀해 주세요. 그전에 궁금한 점은 카카오톡으로 남겨 주세요. 진료시간에 담당 원장님과 상담하실 수 있도록 연결해 드릴게요.";
 
 export function PainCare() {
   const p = PAIN_PRICES;
   const won = (n:number) => n.toLocaleString("ko-KR")+"원";
   return <div id="pain-visit" className="mx-auto my-7 max-w-3xl scroll-mt-28 rounded-2xl bg-[#eff6f2] p-5 text-base leading-7 text-ink sm:p-7">
     <h2 className="text-xl font-bold">진료받은 원장님께 편하게 물어봐 주세요</h2>
+    <p className="mt-2">원장님이 직접 진찰하고 진단합니다. 필요하면 원내에서 초음파나 혈액검사를 하고, 추가 검사가 필요한지도 설명해 드립니다.</p>
     <p className="mt-2">{painConsultation}</p>
     <ConsultationActions kakaoLabel="카카오톡으로 원장님 상담 요청" className="my-3" />
     <details className="mt-3 border-t border-[#ceded7]">
       <summary className="cursor-pointer py-3 font-semibold">어떤 검사를 받을 수 있나요?</summary>
-      <p>원장님이 먼저 어디가 어떻게 아픈지 듣고 움직임과 힘, 감각을 살펴봅니다. 힘줄이나 관절을 확인할 때는 초음파 화면을 함께 보며 설명해 드려요.</p>
-      <p className="mt-2">여러 관절이 붓고 아침마다 뻣뻣하면 필요에 따라 원내에서 혈액검사를 해 드려요. 두근거림이나 어지럼이 반복될 때는 증상에 따라 원내에서 자율신경계 검사도 해 드립니다. MRI 등 추가 검사가 필요하면 이유와 검사받는 방법도 안내해 드립니다.</p>
+      <p>힘줄이나 관절이 아프면 움직임과 힘, 감각을 확인하고 필요한 경우 초음파 화면을 함께 보며 설명합니다.</p>
+      <p className="mt-2">여러 관절이 붓고 아침마다 뻣뻣할 때는 혈액검사가, 두근거림이나 어지럼이 반복될 때는 자율신경계 검사가 필요할 수 있습니다. MRI 등 추가 검사가 필요하면 원장님이 이유와 검사 방법을 안내해 드립니다.</p>
       <Link href="/pain/초음파-정상인데-통증" className={green+" mt-2 inline-block"}>초음파는 정상인데 왜 아플까요?</Link>
     </details>
     <details className="border-t border-[#ceded7]">

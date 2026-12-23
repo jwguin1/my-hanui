@@ -23,7 +23,7 @@ export default function ConditionsPage() {
     <JsonLd graph={buildGraph({ path: "/conditions", name: "일산 증상·검사별 진료 선택", description, mainEntity: ref(pageId("/conditions", "question-list")), nodes: [list] })} />
     <PageHeader badge="증상별 질문과 답" lead="불편한 증상부터," accent="의료진이 함께 살핍니다" stacked description={description} />
     <div className="mx-auto max-w-6xl px-6">
-      <p className="rounded-2xl border border-line bg-surface p-5 text-[16px] leading-8 text-ink">증상의 원인이나 필요한 검사를 미리 정하지 않고 오셔도 됩니다. 일산한의원 의료진이 문진과 진찰로 원인을 감별하고 필요한 치료를 합니다. 추가 검사·전문 치료·입원이 필요하면 상급병원 등 적절한 의료기관으로 의뢰·전원합니다. 각 글에서 증상별 진료 과정과 실제 치료 내용을 확인하세요.</p>
+      <p className="rounded-2xl border border-line bg-surface p-5 text-[16px] leading-8 text-ink">증상의 원인이나 필요한 검사를 미리 정하지 않고 오셔도 됩니다. 원장님이 직접 진찰하고 필요하면 원내에서 초음파나 혈액검사를 합니다. 추가 검사가 필요할 때는 그 이유를 설명합니다. 각 글에서 증상별 진료 과정과 실제 치료 내용을 확인하세요.</p>
       <nav aria-label="원내 진료와 방문 안내" className="mt-6 flex flex-wrap gap-x-6 gap-y-4 text-primary">
         <Link href="/pain/chronic" className="underline underline-offset-4">침·추나·약침</Link>
         <Link href="/internal/dyspepsia" className="underline underline-offset-4">소화불량</Link>

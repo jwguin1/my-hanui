@@ -293,7 +293,7 @@ export default function AcutePainPage() {
               </ul>
 
               <p className="mt-6 border-t border-line pt-5 text-[0.9rem] leading-relaxed text-muted">
-                관절 모양이 변했거나 허리를 다친 뒤 대소변 조절이 어려워졌다면 상담 답변을 기다리지 말고 즉시 응급 진료를 받으세요. 발을 딛기 어렵거나 열이 나거나 이유 없이 체중이 줄었다면 당일 진찰을 받으세요.
+                관절 모양이 변했거나 허리를 다친 뒤 대소변 조절이 어려워졌다면 상담 답변을 기다리지 말고 바로 119에 연락하세요. 발을 딛기 어렵거나 열이 나거나 이유 없이 체중이 줄었다면 당일 진찰을 받으세요.
               </p>
             </div>
           </SectionReveal>

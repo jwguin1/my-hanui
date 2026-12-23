@@ -112,7 +112,7 @@ export const REGIONAL_GUIDE_GROUPS = [
   },
   {
     "name": "피부 고민과 치료 선택",
-    "description": "증상 구분과 진료 선택 안내입니다. 글마다 원내 시행 범위와 다른 의료기관에서 상담할 항목을 구분했습니다.",
+    "description": "증상 구분과 진료 선택 안내입니다. 글마다 원내 시행 범위와 추가로 확인할 항목을 구분했습니다.",
     "items": [
       {
         "category": "skin",

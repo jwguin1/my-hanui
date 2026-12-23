@@ -17,7 +17,7 @@ const questions = [
   { q: "수요일 저녁에도 진료하나요?", a: CLINIC.closedNote + " " + CLINIC.holidayClosedNote + " 방문 날짜를 선택하시면 그날의 일정을 확인할 수 있습니다." },
   { q: "평일이 공휴일이면 저녁에도 진료하나요?", a: "공휴일 진료일에는 " + CLINIC.receptionClose.weekendAndHoliday + "에 접수를 마치고 " + CLINIC.hours.holiday.closes + "에 진료를 마칩니다.", href: "/sunday", label: "공휴일 진료 안내" },
   { q: "퇴근 후 초음파 검사도 받을 수 있나요?", a: "검사 부위와 도착 예정 시간을 알려주시면 당일 검사 가능 여부를 확인해 드립니다. 검사나 피부 시술은 일반 접수 마감보다 일찍 오셔야 할 수 있습니다.", href: "/examination", label: "초음파·혈액검사 안내" },
-  { q: "24시간 진료하거나 입원할 수 있나요?", a: "일산한의원은 외래 진료를 합니다. 24시간 응급실과 입원실은 운영하지 않습니다.", href: "/blog/일산-야간진료-24시병원", label: "야간 외래와 응급실 이용 안내" },
+  { q: "24시간 진료하거나 입원할 수 있나요?", a: "일산한의원은 외래 진료를 합니다. 24시간 응급실과 입원실은 운영하지 않습니다.", href: "/blog/일산-야간진료-24시병원", label: "야간 외래와 119 연락이 필요한 상황" },
 ];
 
 export default function NightPage() {

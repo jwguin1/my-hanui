@@ -51,7 +51,7 @@ export default function DyspepsiaPage() {
     <aside className="mx-auto max-w-4xl px-6 py-8" aria-labelledby="digestive-urgent-title">
       <h2 id="digestive-urgent-title" className="text-lg font-semibold text-ink">진료할 때 함께 알려주실 증상</h2>
       <p className="mt-3 text-base leading-8 text-muted">의도치 않게 체중이 줄거나 음식을 삼키기 어렵다면 진료를 미루지 마세요. 빈혈 진단을 받으셨다면 그 사실도 첫 진료 때 말씀해 주세요.</p>
-      <p className="mt-3 text-base leading-8 text-muted">갑작스러운 심한 복통·흉통·호흡곤란·토혈·의식 저하 등 응급 증상은 일반 예약을 기다리지 말고 119 또는 응급실로 바로 도움을 요청하세요.</p>
+      <p className="mt-3 text-base leading-8 text-muted">갑작스러운 심한 복통·흉통·호흡곤란·토혈·의식 저하 등 응급 증상은 일반 예약을 기다리지 말고 바로 119에 연락하세요.</p>
     </aside>
     <HerbalPrices />
     <HerbalQuestions faqs={faqs} id="insurance-questions" title="소화불량 진료, 궁금한 점" />

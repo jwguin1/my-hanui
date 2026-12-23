@@ -18,7 +18,7 @@ export const DIET_QUESTIONS = [
 ] as const;
 
 export const DIET_COMPARISON_QUESTIONS = [
-  { href: "/diet/해인감비환-일산감비환", title: "해인감비환과 일산감비환, 같은 감비환일까요?" },
-  { href: "/diet/모래내-감비환-가격비교", title: "모래내 감비환 가격을 비교할 때, 포 수보다 먼저 볼 것" },
-  { href: "/diet/해인부부-감비환-복용문의", title: "해인부부 감비환 복용 문의, 처방기관에 무엇을 알려야 하나요?" },
+  { href: "/diet/해인감비환-일산감비환", title: "이름이 비슷한 감비환, 같은 처방일까요?" },
+  { href: "/diet/모래내-감비환-가격비교", title: "감비환 비용을 알아볼 때 포 수보다 먼저 확인할 것" },
+  { href: "/diet/해인부부-감비환-복용문의", title: "감비환 복용 중 불편할 때 원장님께 무엇을 알려야 하나요?" },
 ] as const;

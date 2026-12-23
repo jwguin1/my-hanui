@@ -135,7 +135,7 @@ export default function PricingPage() {
     </div>
     <section className="bg-[var(--surface)] px-6 py-12 text-center">
       <h2 className="font-serif text-2xl font-semibold text-ink">내 진료의 비용과 시간이 궁금하신가요?</h2>
-      <p className="mx-auto mt-4 max-w-xl leading-relaxed text-muted">불편한 부위와 받고 싶은 진료, 방문 희망 시간을 카카오톡으로 남겨주세요. 진료시간 내 의료진이 직접 상담합니다.</p>
+      <p className="mx-auto mt-4 max-w-xl leading-relaxed text-muted">불편한 부위와 받고 싶은 진료, 방문 희망 시간을 카카오톡으로 남겨주세요. 진료시간에 담당 원장님과 상담하실 수 있도록 연결해 드립니다.</p>
       <ConsultationActions directions className="mt-6" />
     </section>
   </>;

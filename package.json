@@ -5,8 +5,9 @@
   "scripts": {
     "predev": "node scripts/build-public-assets.mjs && node scripts/build-analytics-pages.mjs",
     "dev": "next dev",
-    "prebuild": "npm run lint && node scripts/build-public-assets.mjs && node scripts/build-analytics-pages.mjs",
-    "build": "next build",
+    "test:clinical": "node scripts/check-clinical-copy.mjs",
+    "prebuild": "npm run test:clinical && npm run lint && node scripts/build-public-assets.mjs && node scripts/build-analytics-pages.mjs",
+    "build": "next build && node scripts/check-clinical-copy.mjs --built",
     "start": "next start",
     "lint": "eslint src scripts *.config.* --max-warnings 0",
     "icons": "node scripts/build-icons.mjs",
