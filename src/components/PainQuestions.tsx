@@ -7,7 +7,7 @@ import { PAIN_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE } from "@/lib/p
 import { postPath } from "@/lib/slug";
 import PostContent from "./PostContent";
 
-const groups = PAIN_GROUP_ORDER.filter(name => !["accident", "care"].includes(PAIN_GROUP_IDS[name]));
+const groups = PAIN_GROUP_ORDER.filter(name => !["accident", "care", "daily", "treatment"].includes(PAIN_GROUP_IDS[name]));
 const shared = "목디스크-등통증";
 const label = (name: string) => name === "손목·손" ? "손목·손가락" : name === "목·팔저림" ? "목·팔 저림" : name;
 const green = "font-semibold text-[#155449] underline underline-offset-4";
@@ -25,27 +25,37 @@ export function PainTopics() {
     <div className="mt-3 flex flex-wrap gap-x-5 text-[15px]">
       <a href="#hand" className={green+" py-2"}>손가락 통증</a>
       <a href="#care" className={green+" py-2"}>찜질과 치료 후 관리</a>
+      <a href="#daily" className={green+" py-2"}>일과 운동</a>
+      <a href="#treatment" className={green+" py-2"}>검사와 치료</a>
       <a href="#accident" className={green+" py-2"}>교통사고</a>
       <a href="#pain-visit" className={green+" py-2"}>검사와 진료비</a>
     </div>
   </section>;
 }
 
+export const painConsultation = "문자로 안내받은 다음 진료일에 어떤 동작이 편해졌는지 들려주세요. 그전에 궁금한 점이 생기면 카카오톡으로 연락 주세요. 진료시간에 담당 원장님과 상담을 연결해 드릴게요.";
+
 export function PainCare() {
   const p = PAIN_PRICES;
   const won = (n:number) => n.toLocaleString("ko-KR")+"원";
   return <div id="pain-visit" className="mx-auto my-7 max-w-3xl scroll-mt-28 rounded-2xl bg-[#eff6f2] p-5 text-base leading-7 text-ink sm:p-7">
-    <h2 className="text-xl font-bold">일산한의원에 물어보세요</h2>
-    <p className="mt-2">집에서 해 보니 더 아프거나 같은 불편이 반복되나요? 어떤 동작이 가장 힘든지 알려 주시면 다음 진료에서 그 부분을 먼저 살펴볼게요.</p>
-    <ConsultationActions kakaoLabel="일산한의원 카톡 상담" className="my-3" />
+    <h2 className="text-xl font-bold">진료받은 원장님께 편하게 물어봐 주세요</h2>
+    <p className="mt-2">{painConsultation}</p>
+    <ConsultationActions kakaoLabel="카카오톡으로 원장님 상담 요청" className="my-3" />
     <details className="mt-3 border-t border-[#ceded7]">
-      <summary className="cursor-pointer py-3 font-semibold">초음파가 괜찮아도 아플 수 있나요?</summary>
-      <p>누워서 검사할 때는 괜찮다가 일어서거나 팔을 들 때만 아플 수 있어요. 진료실에서 그 동작을 살펴보고, 양쪽 힘과 감각을 비교하는 이학적 검사를 해요. 힘과 감각에 이상이 없고 근육이 뭉쳐 아프다면 침과 물리치료로 시작할 수 있습니다. 여러 관절이 붓거나 아침마다 뻣뻣함이 오래가면 염증을 살피기 위해 원내에서 혈액검사를 하기도 해요.</p>
+      <summary className="cursor-pointer py-3 font-semibold">어떤 검사를 받을 수 있나요?</summary>
+      <p>원장님이 먼저 어디가 어떻게 아픈지 듣고 움직임과 힘, 감각을 살펴봅니다. 힘줄이나 관절을 확인할 때는 초음파 화면을 함께 보며 설명해 드려요.</p>
+      <p className="mt-2">여러 관절이 붓고 아침마다 뻣뻣하면 필요에 따라 원내에서 혈액검사를 해 드려요. 두근거림이나 어지럼이 반복될 때는 증상에 따라 원내에서 자율신경계 검사도 해 드립니다. MRI 등 추가 검사가 필요하면 이유와 검사받는 방법도 안내해 드립니다.</p>
+      <Link href="/pain/초음파-정상인데-통증" className={green+" mt-2 inline-block"}>초음파는 정상인데 왜 아플까요?</Link>
     </details>
     <details className="border-t border-[#ceded7]">
       <summary className="cursor-pointer py-3 font-semibold">잘 낫지 않으면 다음에는 뭘 하나요?</summary>
-      <p>지난번에 불편했던 동작이 얼마나 편해졌는지 확인합니다. 진찰한 곳과 초음파에서 보이는 변화가 일치하면 먼저 화면으로 보여드려요. 약침이 필요하다면 초음파로 바늘 끝을 보며 소염약침이나 재생약침(PDRN)을 놓기도 합니다.</p>
+      <p>지난번에 불편했던 동작이 얼마나 편해졌는지 확인합니다. 통증이 그대로라면 처음 진찰했을 때와 달라진 점이 있는지 다시 짚어 봐요. 약침이 필요하다면 초음파로 바늘 끝을 보며 소염약침이나 재생약침(PDRN)을 놓기도 합니다.</p>
       <p className="mt-2">관절 움직임이 불편해 추나치료를 할 때는 체외충격파도 함께 진행해요. 근육 통증이 오래가면 가느다란 흡수성 실을 넣는 매선치료가 적합한지도 살펴봅니다. 일상생활이 편해졌다면 치료 간격을 늘리거나 마무리할 수 있어요.</p>
+      <div className="mt-2 flex flex-wrap gap-x-5">
+        <Link href="/pain/일반-침치료만-받아도" className={green+" py-2"}>일반 침치료만 받아도 될까요?</Link>
+        <Link href="/pain/소염약침-재생약침-차이" className={green+" py-2"}>소염약침과 재생약침의 차이</Link>
+      </div>
       <p className="mt-2">침·약침·매선 후에는 멍이나 통증이 생길 수 있고 감염이나 알레르기 반응이 나타날 수 있습니다. 복용 중인 약이나 알레르기가 있다면 치료 전에 알려 주세요.</p>
     </details>
     <details className="border-y border-[#ceded7]">

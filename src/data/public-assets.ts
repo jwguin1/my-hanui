@@ -2924,6 +2924,54 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 1440,
     "height": 960
   },
+  "/images/pain-guide/care-appointment.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-brace.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-bruise.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-calendar.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-counter.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-metro.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-patch.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-roller.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-shower.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-sore.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-swelling.webp": {
+    "width": 750,
+    "height": 500
+  },
+  "/images/pain-guide/care-work.webp": {
+    "width": 750,
+    "height": 500
+  },
   "/images/pain-guide/chair.webp": {
     "width": 1440,
     "height": 960

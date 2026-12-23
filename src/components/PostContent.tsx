@@ -12,6 +12,10 @@ function cellText(children: ReactNode): string {
   }).join("");
 }
 
+function isGuidePhoto(src: string) {
+  return src.startsWith("/images/pain-guide/") || src === "/images/clinic/acupuncture.webp" || src === "/images/clinic/ultrasound.webp";
+}
+
 export default function PostContent({ markdown, headingAnchors = false }: { markdown: string; headingAnchors?: boolean }) {
   let imgIndex = 0;
   let headingIndex = 0;
@@ -61,16 +65,16 @@ export default function PostContent({ markdown, headingAnchors = false }: { mark
         },
         p({ node, children }) {
           const first = node?.children[0];
-          if (node?.children.length === 1 && first?.type === "element" && first.tagName === "img" && String(first.properties.src).startsWith("/images/pain-guide/")) {
+          if (node?.children.length === 1 && first?.type === "element" && first.tagName === "img" && isGuidePhoto(String(first.properties.src))) {
             return <div>{children}</div>;
           }
           return <p>{children}</p>;
         },
         img({ src, alt }) {
           if (!src || typeof src !== "string") return null;
-          if (src.startsWith("/images/pain-guide/")) {
+          if (isGuidePhoto(src)) {
             const name = src.split("/").pop()?.replace(/\.webp$/, "") as keyof typeof photos;
-            return <PainGuidePhoto src={src} alt={alt ?? ""} motion={photos[name]} />;
+            return <PainGuidePhoto src={src} alt={alt ?? ""} motion={src.startsWith("/images/pain-guide/") ? photos[name] : undefined} />;
           }
           const current = imgIndex++;
           const isFirst = current === 0;

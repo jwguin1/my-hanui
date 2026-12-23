@@ -1,4 +1,4 @@
-import { PainQuestion } from "./PainQuestions";
+import { painConsultation, PainQuestion } from "./PainQuestions";
 import { PAIN_GROUP_POSTS } from "@/lib/pain-groups";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -51,7 +51,7 @@ export default function CategoryPostPage({
   // 이후로는 params 의 slug 가 아니라 정규화된 post.slug 만 쓴다
   const isSkinGuide = category === "skin" && SKIN_GUIDE_SLUGS.includes(post.slug);
   const isSpotQuestion = category === "skin" && SPOT_QUESTION_SLUGS.includes(post.slug);
-  const kakaoLabel = category === "pain" ? "통증 진료·방문 시간 문의"
+  const kakaoLabel = category === "pain" ? "카카오톡으로 원장님 상담 요청"
     : category === "diet" ? "감비환 처방·비용 문의"
     : isSpotQuestion ? "제거 부위·비용·예약 문의"
     : category === "skin" && HAIR_REMOVAL_SLUGS.includes(post.slug) ? "얼굴·수염 제모 예약 문의"
@@ -174,7 +174,7 @@ export default function CategoryPostPage({
 
       {isSkinGuide && <SkinResearchLinks slug={post.slug} />}
       {(post.category === "pain" || post.category === "diet") && <FocusReadings focus={post.category} currentSlug={post.slug} />}
-      {!isSkinGuide && <ClinicCta note={post.clinicNote} kakaoLabel={kakaoLabel} consultationPrompt={isSpotQuestion ? "제거를 고민하는 부위나 시술 후 달라진 점을 카카오톡으로 남겨주세요. 진료시간 내 의료진이 상담합니다." : undefined} />}
+      {!isSkinGuide && <ClinicCta note={post.clinicNote} kakaoLabel={kakaoLabel} consultationPrompt={category === "pain" ? painConsultation : isSpotQuestion ? "제거를 고민하는 부위나 시술 후 달라진 점을 카카오톡으로 남겨주세요. 진료시간 내 의료진이 상담합니다." : undefined} />}
 
       {/* Related posts */}
       {relatedPosts.length > 0 && (
