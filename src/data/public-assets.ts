@@ -3260,6 +3260,134 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 1440,
     "height": 960
   },
+  "/images/pain-guide/more-bench.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-chew.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-chronic.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-chuna.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-clench.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-clickjaw.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-cramp.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-cups.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-deadlift.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-dual.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-headache.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-knead.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-knife.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-labs.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-mattress.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-mop.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-nightpain.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-nurse.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-pilates.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-plaster.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-progress.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-ride.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-runouter.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-salon.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-schedule.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-shin.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-sleepwell.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-stress.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-tail.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-tear.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-wave.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/more-wheel.webp": {
+    "width": 1080,
+    "height": 720
+  },
   "/images/pain-guide/neck-arm.webp": {
     "width": 1440,
     "height": 960

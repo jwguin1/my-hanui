@@ -7,7 +7,7 @@ import { PAIN_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE } from "@/lib/p
 import { postPath } from "@/lib/slug";
 import PostContent from "./PostContent";
 
-const groups = PAIN_GROUP_ORDER.filter(name => !["accident", "care", "daily", "treatment"].includes(PAIN_GROUP_IDS[name]));
+const groups = PAIN_GROUP_ORDER.filter(name => !["accident", "care", "daily", "jaw", "sleepcare", "treatment"].includes(PAIN_GROUP_IDS[name]));
 const shared = "목디스크-등통증";
 const label = (name: string) => name === "손목·손" ? "손목·손가락" : name === "목·팔저림" ? "목·팔 저림" : name;
 const green = "font-semibold text-[#155449] underline underline-offset-4";
@@ -26,6 +26,8 @@ export function PainTopics() {
       <a href="#hand" className={green+" py-2"}>손가락 통증</a>
       <a href="#care" className={green+" py-2"}>찜질과 치료 후 관리</a>
       <a href="#daily" className={green+" py-2"}>일과 운동</a>
+      <a href="#jaw" className={green+" py-2"}>두통·턱관절</a>
+      <a href="#sleepcare" className={green+" py-2"}>수면과 통증</a>
       <a href="#treatment" className={green+" py-2"}>검사와 치료</a>
       <a href="#accident" className={green+" py-2"}>교통사고</a>
       <a href="#pain-visit" className={green+" py-2"}>검사와 진료비</a>

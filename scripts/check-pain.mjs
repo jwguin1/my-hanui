@@ -13,7 +13,7 @@ const images = new Set();
 const titles = new Set();
 const slugs = PAIN_GROUP_ORDER.flatMap(name => PAIN_GROUP_POSTS[name]);
 const sections = PAIN_GROUP_ORDER.filter(n => PAIN_GROUP_IDS[n] !== "accident");
-const regions = sections.filter(n=>!["care","daily","treatment"].includes(PAIN_GROUP_IDS[n]));
+const regions = sections.filter(n=>!["care","daily","jaw","sleepcare","treatment"].includes(PAIN_GROUP_IDS[n]));
 assert.deepEqual(regions.map(n=>PAIN_GROUP_IDS[n]), ["neck","shoulder","elbow","hand","back","hip","knee","ankle"]);
 assert.equal(slugs.length,new Set(slugs).size);
 for (const file of readdirSync("content/pain").filter(f=>f.endsWith(".md"))) {
@@ -27,7 +27,7 @@ for (const file of readdirSync("content/pain").filter(f=>f.endsWith(".md"))) {
 }
 assert.equal(items.size,slugs.length);
 const questions = sections.flatMap(n=>PAIN_GROUP_POSTS[n]);
-assert.equal(questions.length,189);
+assert.equal(questions.length,221);
 const clinicPhotos = new Map([["일반-침치료만-받아도","/images/clinic/acupuncture.webp"],["신경치료-일반약침-차이","/images/clinic/ultrasound.webp"]]);
 for(const [slug,post] of items)assert(post.content.includes("]("+(clinicPhotos.get(slug)??"/images/pain-guide/")),slug);
 assert.deepEqual(Object.keys(related).sort(),questions.slice().sort());
@@ -64,8 +64,8 @@ for (const path of linked) for (const group of extra[path]) for (const item of g
   allPics.add("/images/pain-guide/"+item.photo.name+".webp");
 }
 for(const path of allPics)assert(readFileSync("public"+path).length>1000,path);
-assert.equal(Object.keys(shortcuts).length,161);
-assert.equal(new Set(Object.values(shortcuts)).size,161);
+assert.equal(Object.keys(shortcuts).length,193);
+assert.equal(new Set(Object.values(shortcuts)).size,193);
 for(const slug of Object.values(shortcuts))assert(questions.includes(slug),slug);
 console.log(items.size,"illustrated posts,",allPics.size,"photos overall,",Object.keys(shortcuts).length,"SMS paths");
 if(process.env.BASE){
