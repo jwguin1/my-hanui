@@ -2984,6 +2984,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/daily-baby.webp": {
+    "width": 1080,
+    "height": 720
+  },
   "/images/pain-guide/daily-bags.webp": {
     "width": 750,
     "height": 500
@@ -2991,6 +2995,14 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/daily-basin.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/daily-bedrise.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/daily-bike.webp": {
+    "width": 1080,
+    "height": 720
   },
   "/images/pain-guide/daily-blade.webp": {
     "width": 750,
@@ -3036,9 +3048,21 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/daily-drinks.webp": {
+    "width": 1080,
+    "height": 720
+  },
   "/images/pain-guide/daily-drive.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/daily-dryer.webp": {
+    "width": 1080,
+    "height": 720
+  },
+  "/images/pain-guide/daily-exitcar.webp": {
+    "width": 1080,
+    "height": 720
   },
   "/images/pain-guide/daily-feet.webp": {
     "width": 750,
@@ -3076,6 +3100,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/daily-mobile.webp": {
+    "width": 1080,
+    "height": 720
+  },
   "/images/pain-guide/daily-mouse.webp": {
     "width": 750,
     "height": 500
@@ -3083,6 +3111,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/daily-neck-test.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/daily-opposite.webp": {
+    "width": 1080,
+    "height": 720
   },
   "/images/pain-guide/daily-palm.webp": {
     "width": 750,
@@ -3104,9 +3136,17 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/daily-pills.webp": {
+    "width": 1080,
+    "height": 720
+  },
   "/images/pain-guide/daily-pocket.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/daily-pointer.webp": {
+    "width": 1080,
+    "height": 720
   },
   "/images/pain-guide/daily-prep.webp": {
     "width": 750,
@@ -3115,6 +3155,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/daily-racket.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/daily-range.webp": {
+    "width": 1080,
+    "height": 720
   },
   "/images/pain-guide/daily-rest.webp": {
     "width": 750,
@@ -3152,6 +3196,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 750,
     "height": 500
   },
+  "/images/pain-guide/daily-sofa.webp": {
+    "width": 1080,
+    "height": 720
+  },
   "/images/pain-guide/daily-swollen.webp": {
     "width": 750,
     "height": 500
@@ -3167,6 +3215,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/pain-guide/daily-time.webp": {
     "width": 750,
     "height": 500
+  },
+  "/images/pain-guide/daily-trip.webp": {
+    "width": 1080,
+    "height": 720
   },
   "/images/pain-guide/daily-twist.webp": {
     "width": 750,

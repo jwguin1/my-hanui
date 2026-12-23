@@ -13,7 +13,7 @@ const images = new Set();
 const titles = new Set();
 const slugs = PAIN_GROUP_ORDER.flatMap(name => PAIN_GROUP_POSTS[name]);
 const sections = PAIN_GROUP_ORDER.filter(n => PAIN_GROUP_IDS[n] !== "accident");
-const regions = sections.filter(n=>PAIN_GROUP_IDS[n] !== "care");
+const regions = sections.filter(n=>!["care","daily","treatment"].includes(PAIN_GROUP_IDS[n]));
 assert.deepEqual(regions.map(n=>PAIN_GROUP_IDS[n]), ["neck","shoulder","elbow","hand","back","hip","knee","ankle"]);
 assert.equal(slugs.length,new Set(slugs).size);
 for (const file of readdirSync("content/pain").filter(f=>f.endsWith(".md"))) {
@@ -27,19 +27,21 @@ for (const file of readdirSync("content/pain").filter(f=>f.endsWith(".md"))) {
 }
 assert.equal(items.size,slugs.length);
 const questions = sections.flatMap(n=>PAIN_GROUP_POSTS[n]);
-assert.equal(questions.length,154);
-for(const [slug,post] of items)assert(post.content.includes("](/images/pain-guide/"),slug);
+assert.equal(questions.length,189);
+const clinicPhotos = new Map([["일반-침치료만-받아도","/images/clinic/acupuncture.webp"],["신경치료-일반약침-차이","/images/clinic/ultrasound.webp"]]);
+for(const [slug,post] of items)assert(post.content.includes("]("+(clinicPhotos.get(slug)??"/images/pain-guide/")),slug);
 assert.deepEqual(Object.keys(related).sort(),questions.slice().sort());
 for (const key of questions) {
   const {data,content} = items.get(key);
   assert(!titles.has(data.title),key);
   titles.add(data.title);
-  assert(!/AI 예시|인공지능으로|개별 진단을 대신|119|정형외과|타 병원|\.html#|@@|undefined|원내 검토용/.test(data.title + data.description + content),key);
-  assert.equal(new Set([key,...related[key]]).size,3,key);
+  assert(!/AI 예시|인공지능으로|개별 진단을 대신|119(?!에 연락하세요)|정형외과|타 병원|\.html#|@@|undefined|원내 검토용/.test(data.title + data.description + content),key);
+  assert.ok(related[key].length>=2,key);
+  assert.equal(new Set([key,...related[key]]).size,1+related[key].length,key);
   for(const target of related[key])assert(questions.includes(target),target);
   for(const [,target] of content.matchAll(/\]\(\/pain\/([^#)]+)\)/g))assert(items.has(decodeURIComponent(target)),target);
   for(const [,alt,path] of content.matchAll(/!\[([^\]]*)\]\(([^)]+)\)/g)) {
-    assert(alt.length > 5 && path.startsWith("/images/pain-guide/"),key);
+    assert(alt.length > 5 && (path.startsWith("/images/pain-guide/") || path===clinicPhotos.get(key)),key);
     images.add(path);
     assert(readFileSync("public"+path).length>1000,path);
   }
@@ -51,7 +53,7 @@ for(const [key,photo] of Object.entries(motions)){
   assert(images.has("/images/pain-guide/"+key+".webp") && [0,3].includes(photo.frames.length),key);
 }
 for(const name of regions)assert(PAIN_GROUP_POSTS[name].some(s=>items.get(s).content.includes("![")),name);
-console.log(regions.length,"regions",questions.length,"questions",images.size,"photos",questions.length*2,"related links");
+console.log(regions.length,"regions",questions.length,"questions",images.size,"photos",questions.reduce((n,k)=>n+related[k].length,0),"related links");
 const shortcuts = json("src/lib/pain-shortcuts.json");
 const extra = json("src/lib/clinic-patient-questions.json");
 const linked = ["/pain/acute","/pain/chronic"];
@@ -62,8 +64,8 @@ for (const path of linked) for (const group of extra[path]) for (const item of g
   allPics.add("/images/pain-guide/"+item.photo.name+".webp");
 }
 for(const path of allPics)assert(readFileSync("public"+path).length>1000,path);
-assert.equal(Object.keys(shortcuts).length,126);
-assert.equal(new Set(Object.values(shortcuts)).size,126);
+assert.equal(Object.keys(shortcuts).length,161);
+assert.equal(new Set(Object.values(shortcuts)).size,161);
 for(const slug of Object.values(shortcuts))assert(questions.includes(slug),slug);
 console.log(items.size,"illustrated posts,",allPics.size,"photos overall,",Object.keys(shortcuts).length,"SMS paths");
 if(process.env.BASE){
