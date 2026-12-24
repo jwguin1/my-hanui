@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
-import { DOUBLE_LIFTING, DOUBLE_LIFTING_NOTE, SHURINK_PRICES, VOLNEWMER_PRICES, won, wonDigits, FLAT_WART_PRICE_GROUPS, FLAT_WART_SIDE_PRICES, FLAT_WART_FACE_PRICES, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, FLAT_WART_EXCLUSION, FLAT_WART_NECK_SCOPE, FLAT_WART_PACKAGE_NOTE, SPOT_RETOUCH_POLICY, skinPrice } from "../src/lib/pricing.ts";
+import { CERTIFICATE_FEES, painWon, DOUBLE_LIFTING, DOUBLE_LIFTING_NOTE, SHURINK_PRICES, VOLNEWMER_PRICES, won, wonDigits, FLAT_WART_PRICE_GROUPS, FLAT_WART_SIDE_PRICES, FLAT_WART_FACE_PRICES, EXTRA_REMOVAL_PRICES, LENTIGO_PRICES, FLAT_WART_EXCLUSION, FLAT_WART_NECK_SCOPE, FLAT_WART_PACKAGE_NOTE, SPOT_RETOUCH_POLICY, skinPrice } from "../src/lib/pricing.ts";
 
 test("금액을 줄여 써도 만·천·백 자리의 값이 유지된다", () => {
   for (const [amount, label] of [
@@ -81,4 +81,12 @@ test("더블리프팅은 매회 각 300샷이며 단독 시술 요금은 별도�
   assert.ok(DOUBLE_LIFTING_NOTE.includes("1회 37.9만원, 3회 99만원(회당 33만원)"));
   assert.deepEqual([SHURINK_PRICES, VOLNEWMER_PRICES].map(p => [p.single, p.shots600]),
     [[99000, 176000], [299000, 549000]]);
+});
+
+test("제증명 수수료와 사본 발급 단위", () => {
+  assert.deepEqual(CERTIFICATE_FEES.map(row => [row.name, row.includes, painWon(row.amount)]), [
+    ["진단서", undefined, "20,000원"],
+    ["진료확인서", undefined, "3,000원"],
+    ["제증명서 사본", "1장당", "1,000원"],
+  ]);
 });

@@ -51,6 +51,7 @@ export default function Footer() {
           <Link href="/sunday" className="text-sm text-primary">일요일·공휴일 진료</Link>
           <Link href="/examination" className="text-sm text-primary">초음파·혈액검사</Link>
           <Link href="/pricing" className="text-sm text-primary">진료비·시간 안내</Link>
+          <Link href="/pricing#certificates" className="text-sm text-primary">제증명 수수료</Link>
           {/* /about · /doctor 는 위 사이트맵으로 옮겼다 — 같은 URL 에
               "일산한의원" 같은 다른 앵커가 남으면 라벨 신호가 갈린다 */}
           <Link

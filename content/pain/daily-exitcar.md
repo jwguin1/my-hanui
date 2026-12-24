@@ -10,7 +10,7 @@ published: true
 
 안전하게 주차한 뒤 주변을 살피고 문을 충분히 여세요. 한 발만 바닥에 댄 채 몸을 비틀어 일어나지 않도록 먼저 앉은 방향을 바꿔 보세요.
 
-![몸을 문 쪽으로 돌려 두 발이 모두 바닥에 닿은 뒤에 일어나 보세요. (AI로 만든 예시 이미지)](/images/pain-guide/daily-exitcar.webp)
+![몸을 문 쪽으로 돌려 두 발이 모두 바닥에 닿은 뒤에 일어나 보세요.](/images/pain-guide/daily-exitcar.webp)
 
 ## 운전대 때문에 무릎이 걸려요
 

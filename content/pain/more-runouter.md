@@ -10,7 +10,7 @@ published: true
 
 출발할 때는 괜찮다가 비슷한 거리에서 아프다면 최근 늘린 거리나 내리막 구간을 확인해 보세요. 무릎 바깥을 지나는 장경인대 주변이 자극될 때도 이런 양상이 나타납니다.
 
-![달리기를 멈추고 아팠던 위치를 짚어 봅니다. (AI로 만든 예시 이미지)](/images/pain-guide/more-runouter.webp)
+![달리기를 멈추고 아팠던 위치를 짚어 봅니다.](/images/pain-guide/more-runouter.webp)
 
 ## 아픈 지점만 지나면 괜찮아지지 않을까요?
 

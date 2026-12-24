@@ -10,7 +10,7 @@ published: true
 
 잠을 설친 다음 날에는 평소와 같은 움직임도 더 아프게 느껴질 수 있습니다. 반대로 아파서 자꾸 깬다면 밤에 통증을 줄일 방법도 함께 찾아야 합니다.
 
-![아침에 일어나면 밤중에 통증 때문에 몇 번 깼는지 적어 보세요. (AI로 만든 예시 이미지)](/images/pain-guide/more-sleepwell.webp)
+![아침에 일어나면 밤중에 통증 때문에 몇 번 깼는지 적어 보세요.](/images/pain-guide/more-sleepwell.webp)
 
 ## 오늘 할 일을 얼마나 줄여야 할까요?
 

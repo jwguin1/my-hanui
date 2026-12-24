@@ -14,7 +14,7 @@ import { CARE_GUIDE } from "@/lib/care-guide";
 import { HOME_VISIT, HOME_VISIT_PRICES } from "@/lib/home-visit";
 import { LiftingPrices, HairRemovalPrices } from "@/components/SkinPrices";
 import {
-  PAIN_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE,
+  PAIN_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE, CERTIFICATE_FEES,
   HERBAL_PRICES, HERBAL_INSURANCE_CONDITIONS, HERBAL_INSURANCE_LIMIT,
   DIET_PRICES, AFTERCARE_PRODUCTS,
   GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, TONING_SESSION, painWon, won,
@@ -37,7 +37,7 @@ export default function PricingPage() {
   return <>
     <JsonLd graph={buildGraph({ path: "/pricing", name: "진료비·시간 안내 – 일산한의원", description, faq: faqEntities(PRICING_VISIT_FAQS) })} />
     <PageHeader badge="방문 전 안내" lead="진료비와 소요 시간," accent="미리 확인하세요" stacked description="받으실 치료의 비용과 포함 항목을 살펴보고, 방문 일정을 편하게 정하세요." />
-    <SectionJumpNav label="진료비 안내 항목" items={[["pain", "통증·추나·약침"], ["questions", "추가 비용·이용 질문"], ["home-visit", "방문진료"], ["herbal", "보험한약·체질보약"], ["diet", "일산감비환"], ["skin", "피부·제모·리프팅"], ["hours", "진료·접수 시간"]]} />
+    <SectionJumpNav label="진료비 안내 항목" items={[["pain", "통증·추나·약침"], ["certificates", "제증명 수수료"], ["questions", "추가 비용·이용 질문"], ["home-visit", "방문진료"], ["herbal", "보험한약·체질보약"], ["diet", "일산감비환"], ["skin", "피부·제모·리프팅"], ["hours", "진료·접수 시간"]]} />
     <div className="mx-auto max-w-4xl px-6">
       <PriceSection id="pain" title="통증치료 · 추나 · 초음파 유도 약침">
         <PriceTable caption="건강보험 진료 · 본인부담금" rows={[
@@ -59,6 +59,11 @@ export default function PricingPage() {
           <p className="mt-3">{CARE_GUIDE.extra}</p>
         </div>
         <div className="flex flex-wrap gap-5"><DetailLink href="/pain/acute#visit-guide">통증 치료 과정</DetailLink><DetailLink href="/pain/acute#physical-therapy">추가 물리치료실 이용</DetailLink><DetailLink href="/pain/chronic#treatment-photos">추나·약침 치료 모습</DetailLink><DetailLink href="/accident">교통사고 자동차보험 안내</DetailLink></div>
+      </PriceSection>
+      <PriceSection id="certificates" title="제증명 수수료">
+        <PriceTable caption="서류별 발급 비용" rows={CERTIFICATE_FEES.map(({ amount, ...row }) => ({
+          ...row, price: painWon(amount),
+        }))} />
       </PriceSection>
       <PriceSection id="questions" title="가격표를 보면서 궁금했던 점">
         <div className="space-y-3">{PRICING_VISIT_FAQS.map(faq => <details key={faq.q} className="faq-item group rounded-xl border border-line bg-white p-5"><summary className="flex cursor-pointer list-none items-start justify-between gap-3 text-base font-semibold text-ink [&::-webkit-details-marker]:hidden">{faq.q}<span aria-hidden="true" className="shrink-0 group-open:rotate-45">＋</span></summary><p className="mt-4 text-base leading-[1.9] text-muted">{faq.a}</p></details>)}</div>

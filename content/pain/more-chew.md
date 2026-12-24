@@ -10,7 +10,7 @@ published: true
 
 오늘은 달걀찜이나 두부처럼 부드러운 반찬을 드셔 보세요. 입을 크게 벌리지 않아도 되도록 밥도 한 숟갈에 조금씩 떠 보세요.
 
-![죽에 달걀찜과 두부를 곁들인 식사 예시입니다. (AI로 만든 예시 이미지)](/images/pain-guide/more-chew.webp)
+![죽에 달걀찜과 두부를 곁들인 식사 예시입니다.](/images/pain-guide/more-chew.webp)
 
 ## 평소 먹던 음식은 다 피해야 하나요?
 

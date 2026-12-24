@@ -10,7 +10,7 @@ published: true
 
 통증이 줄어드는 시기는 사람마다 다릅니다. 평소 자주 하는 일 중 불편했던 동작 하나를 골라 치료 전과 비교해 보세요.
 
-![늘 쓰던 컵을 들 때 손목이 어떤지 살펴봅니다. (AI로 만든 예시 이미지)](/images/pain-guide/more-progress.webp)
+![늘 쓰던 컵을 들 때 손목이 어떤지 살펴봅니다.](/images/pain-guide/more-progress.webp)
 
 ## 조금 나아진 것도 의미가 있나요?
 

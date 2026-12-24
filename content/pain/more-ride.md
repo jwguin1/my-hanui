@@ -10,7 +10,7 @@ published: true
 
 졸리거나 어지러운 동안에는 운전하지 마세요. 아직 한의원에 계시다면 자리에서 일어나기 전에 직원에게 말씀해 주세요.
 
-![어지러울 때는 차 키를 내려놓고 앉아서 쉽니다. (AI로 만든 예시 이미지)](/images/pain-guide/more-ride.webp)
+![어지러울 때는 차 키를 내려놓고 앉아서 쉽니다.](/images/pain-guide/more-ride.webp)
 
 ## 차를 가져왔는데 어떻게 하죠?
 

@@ -35,7 +35,7 @@ for (const key of questions) {
   const {data,content} = items.get(key);
   assert(!titles.has(data.title),key);
   titles.add(data.title);
-  assert(!/AI 예시|인공지능으로|개별 진단을 대신|119(?!에 연락하세요)|정형외과|타 병원|\.html#|@@|undefined|원내 검토용/.test(data.title + data.description + content),key);
+  assert(!/AI 예시|AI로 만든 예시 이미지|인공지능으로|개별 진단을 대신|119(?!에 연락하세요)|정형외과|타 병원|\.html#|@@|undefined|원내 검토용/.test(data.title + data.description + content),key);
   assert.ok(related[key].length>=2,key);
   assert.equal(new Set([key,...related[key]]).size,1+related[key].length,key);
   for(const target of related[key])assert(questions.includes(target),target);

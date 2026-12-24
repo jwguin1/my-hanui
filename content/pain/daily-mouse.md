@@ -10,7 +10,7 @@ published: true
 
 팔꿈치를 옆구리에 편하게 둔 채 마우스에 손을 얹어 보세요. 손이 닿으려면 팔을 뻗어야 한다면 마우스를 키보드 바로 옆으로 당겨 보세요.
 
-![위에서 봤을 때 손등이 아래팔과 나란한지 확인해 보세요. (AI로 만든 예시 이미지)](/images/pain-guide/daily-pointer.webp)
+![위에서 봤을 때 손등이 아래팔과 나란한지 확인해 보세요.](/images/pain-guide/daily-pointer.webp)
 
 ## 마우스를 옮겼는데도 오후가 되면 아파요
 

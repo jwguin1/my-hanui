@@ -21,7 +21,7 @@ export default function PainVisitSteps() {
     </ol>
     <div id="physical-therapy" className="mt-8 scroll-mt-24 rounded-2xl border border-line bg-white p-5 md:p-6">
       <h3 className="text-xl font-semibold text-ink">추가 물리치료실, 이렇게 이용하세요</h3>
-      <p className="mt-3 text-base font-semibold leading-relaxed text-primary">기본 보험진료를 받으신 분은 무료로 이용하실 수 있습니다.</p>
+      <p className="mt-3 text-base font-semibold leading-relaxed text-primary">기본 보험진료를 받으신 분은 이용하실 수 있습니다.</p>
       <ul className="mt-4 flex flex-wrap gap-2" aria-label="추가 물리치료실 장비">
         {["물침대", "세라젬", "안마의자", "골반교정기", "초음파치료기"].map(item => <li key={item} className="rounded-lg bg-surface px-3 py-2 text-base text-ink">{item}</li>)}
       </ul>

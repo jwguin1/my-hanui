@@ -211,6 +211,12 @@ export const HAIR_REMOVAL_PRICES = [
 export const SKIN_CARE_INCLUDED = "마취·비타민 쿨링팩·LED 포함";
 export function skinPrice(amount: number): string { return `${amount / 10000}만원`; }
 
+export const CERTIFICATE_FEES = [
+  { name: "진단서", amount: 20000 },
+  { name: "진료확인서", amount: 3000 },
+  { name: "제증명서 사본", includes: "1장당", amount: 1000 },
+] as const;
+
 /** 2026-10-16 원장 확인: 일반 근골격계 진료·추나·초음파 유도 약침. */
 export const PAIN_PRICES = {
   firstVisit: 14300, // 2026-10-20 원장 확인

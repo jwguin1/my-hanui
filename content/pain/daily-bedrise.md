@@ -10,7 +10,7 @@ published: true
 
 천장을 보고 누운 채 머리부터 번쩍 들기 힘들다면, 편한 쪽으로 어깨와 골반을 함께 돌려 옆으로 누워 보세요.
 
-![다리를 침대 아래로 내리면서 팔로 매트리스를 밀어 상체를 일으키는 모습이에요. (AI로 만든 예시 이미지)](/images/pain-guide/daily-bedrise.webp)
+![다리를 침대 아래로 내리면서 팔로 매트리스를 밀어 상체를 일으키는 모습이에요.](/images/pain-guide/daily-bedrise.webp)
 
 ## 어느 쪽 팔로 짚어야 하나요?
 

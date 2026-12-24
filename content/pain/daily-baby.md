@@ -10,7 +10,7 @@ published: true
 
 먼저 침대 가까이에 양발을 안정되게 디뎌 보세요. 아이를 멀리서 팔로만 들어 올리면 허리도 오래 숙이고 있어야 해요.
 
-![아기 침대에 바짝 다가선 모습을 인형으로 보여 드려요. (AI로 만든 예시 이미지)](/images/pain-guide/daily-baby.webp)
+![아기 침대에 바짝 다가선 모습을 인형으로 보여 드려요.](/images/pain-guide/daily-baby.webp)
 
 ## 안은 채로 바로 뒤를 돌아야 하는데요
 

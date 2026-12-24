@@ -10,7 +10,7 @@ published: true
 
 소리를 없애려고 일부러 입을 크게 벌렸다 닫지 마세요. 통증 없이 소리만 나고 입이 잘 벌어진다면 소리 자체를 치료할 필요가 없는 경우가 많습니다.
 
-![입을 벌리면 귀 바로 앞에서 턱관절이 움직입니다. (AI로 만든 예시 이미지)](/images/pain-guide/more-clickjaw.webp)
+![입을 벌리면 귀 바로 앞에서 턱관절이 움직입니다.](/images/pain-guide/more-clickjaw.webp)
 
 ## 하품할 때 또 소리가 나면요?
 

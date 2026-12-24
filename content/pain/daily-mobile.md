@@ -10,7 +10,7 @@ published: true
 
 한 손으로 휴대폰을 쥐고 같은 손 엄지로 화면 반대편까지 누르려면 손가락을 한껏 벌리게 돼요. 양손으로 받쳐 보세요.
 
-![쿠션에 팔을 받치고 휴대폰 무게를 두 손에 나눠 보세요. (AI로 만든 예시 이미지)](/images/pain-guide/daily-mobile.webp)
+![쿠션에 팔을 받치고 휴대폰 무게를 두 손에 나눠 보세요.](/images/pain-guide/daily-mobile.webp)
 
 ## 답장을 길게 쓸 때가 가장 힘들어요
 

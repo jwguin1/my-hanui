@@ -10,7 +10,7 @@ published: true
 
 허리가 아프다고 일부러 맨바닥에서 주무실 필요는 없습니다. 밤에 돌아눕기 편하고 아침에 일어날 때 덜 아픈 쪽을 골라 보세요.
 
-![매트리스가 있는 침대와 바닥에 요를 편 모습입니다. (AI로 만든 예시 이미지)](/images/pain-guide/more-mattress.webp)
+![매트리스가 있는 침대와 바닥에 요를 편 모습입니다.](/images/pain-guide/more-mattress.webp)
 
 ## 단단할수록 허리에 좋다던데요.
 
