@@ -44,6 +44,7 @@ const nextConfig: NextConfig = {
     // 이전 건강정보 경로 중 현재 같은 원고가 남아 있는 주소만 이전한다.
     // 미발행 welcome과 삭제된 글은 404를 유지하며, 검토 중 원고의 noindex도 유지한다.
     return [
+      { source: "/images/clinic/chuna.webp", destination: "/images/clinic/chuna-home.webp", permanent: true },
       // Stable, first-party SMS links. No patient or visit identifiers.
       ...Object.entries(painShortcuts).map(([key, slug]) => ({
         source: "/go/" + key, destination: encodeURI("/pain/" + slug), permanent: false,

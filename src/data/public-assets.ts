@@ -2304,10 +2304,6 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 1536,
     "height": 1024
   },
-  "/images/clinic/chuna.webp": {
-    "width": 1280,
-    "height": 853
-  },
   "/images/clinic/entrance.webp": {
     "width": 1280,
     "height": 846

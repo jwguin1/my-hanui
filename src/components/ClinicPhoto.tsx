@@ -6,7 +6,7 @@ export default function ClinicPhoto({ photo, caption = true, thumbnail = false }
   const useChunaThumbnail = thumbnail && photo === "chuna";
   const width = thumbnail ? 660 : item.width;
   return <figure className="overflow-hidden rounded-2xl border border-line bg-card">
-    <Image src={useChunaThumbnail ? CLINIC_PHOTOS.chuna.thumbnailSrc : item.src} alt={item.alt} width={width} height={Math.round(item.height * width / item.width)}
+    <Image src={item.src} alt={item.alt} width={width} height={Math.round(item.height * width / item.width)}
       sizes={thumbnail ? "(max-width: 767px) 30vw, 330px" : "(max-width: 767px) calc(100vw - 48px), (max-width: 1023px) 50vw, 600px"}
       className={useChunaThumbnail ? "block h-auto w-full object-[27%_center]" : "block h-auto w-full"} />
     {caption && <figcaption className="p-5">
