@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import Image from "next/image";
 import { PainCare, PainTopics } from "./PainQuestions";
 import { FocusReadings } from "@/components/FocusGuides";
 import { GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, TONING_SESSION, painWon } from "@/lib/pricing";
@@ -184,6 +185,18 @@ export default function CategoryListPage({ category }: { category: Category }) {
       />}
 
       {category === "diet" && <DietVisitNotice />}
+      {category === "autonomic" && (
+        <div className="mx-auto max-w-4xl px-5 pt-8">
+          <Link href="/autonomic/care#pharmacopuncture" className="flex items-center justify-between gap-3 overflow-hidden rounded-2xl border border-line bg-[#f4f8f4] hover:border-primary">
+            <div className="py-5 pl-5 sm:pl-8">
+              <h2 className="text-xl font-bold text-[#143d36] sm:text-2xl">자율신경 약침치료</h2>
+              <p className="mt-2 text-sm leading-relaxed text-ink sm:text-base">종아리부터 머리까지, 2주 동안 치료하는 부위를 그림으로 확인하세요.</p>
+              <p className="mt-3 text-sm font-semibold text-primary">치료 순서와 비용 보기 →</p>
+            </div>
+            <Image src="/images/autonomic/consultation.webp" width={948} height={1101} alt="" sizes="(min-width: 640px) 160px, 30vw" className="w-[30vw] max-w-40 shrink-0 self-stretch object-cover" />
+          </Link>
+        </div>
+      )}
       {/* 네이버 하위링크 카드용 대표이미지 — 본문 최상단의 첫 이미지이자 최대 이미지.
           /autonomic 은 이번 캐러셀 타깃이 아니라 배너를 두지 않는다. */}
       {category === "diet" && <DietQuestionGuide showCost />}

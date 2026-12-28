@@ -217,6 +217,13 @@ export const CERTIFICATE_FEES = [
   { name: "제증명서 사본", includes: "1장당", amount: 1000 },
 ] as const;
 
+/** 자율신경 약침 비급여 총액(원). 기본 진료비 별도. */
+export const AUTONOMIC_FEES = [
+  { sessions: 1, reishi: 5000, placenta: 30000 },
+  { sessions: 12, reishi: 48000, placenta: 240000 },
+  { sessions: 24, reishi: 72000, placenta: 360000 },
+] as const;
+
 /** 2026-10-16 원장 확인: 일반 근골격계 진료·추나·초음파 유도 약침. */
 export const PAIN_PRICES = {
   firstVisit: 14300, // 2026-10-20 원장 확인

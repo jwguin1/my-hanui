@@ -1,4 +1,5 @@
 import ConsultationActions from "@/components/ConsultationActions";
+import AutonomicPharmacopuncture from "@/components/AutonomicPharmacopuncture";
 import type { Metadata } from "next";
 import Link from "next/link";
 import DiseaseGuideLinks from "@/components/DiseaseGuideLinks";
@@ -35,7 +36,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/autonomic/care",
   title: "일산 이명·어지럼·두통 | 자율신경 치료",
   description:
-    "일산한의원에서 두통·어지럼·이명을 진료합니다. 편두통과 목 통증, 자세에 따른 어지럼, 이명으로 깨는 밤을 나눠 보고 침 치료와 한약 상담, 청력검사가 필요한 경우를 안내합니다.",
+    "일산한의원의 두통·어지럼·이명 진료 안내입니다. 증상에 따른 검사와 침·한약 치료, 자율신경 약침의 2주 치료 순서와 영지약침·태반약침 비용을 확인하세요.",
   routeOgImage: true,
 });
 
@@ -136,8 +137,8 @@ const TREATMENTS = [
   },
   {
     icon: <Scan />,
-    title: "약침",
-    body: "긴장이 집중된 부위에 진행합니다. 필요하면 초음파로 확인 후 진행합니다.",
+    title: "자율신경 약침",
+    body: "원장님이 진찰한 뒤 증상에 맞는 혈자리를 정하고 영지약침이나 태반약침을 사용합니다.",
   },
   {
     icon: <Herb />,
@@ -157,7 +158,7 @@ const PROCESS = [
   },
   {
     title: "치료 계획",
-    body: "진찰한 부위와 일상에서 가장 불편한 점에 맞춰 침·물리치료 또는 한약을 정합니다.",
+    body: "진찰 결과와 일상에서 가장 불편한 점을 바탕으로 침, 물리치료, 약침, 한약 중 어떤 치료가 적합할지 설명드립니다.",
   },
   {
     title: "재평가",
@@ -173,7 +174,7 @@ const graph = buildGraph({
   path: "/autonomic/care",
   name: "이명·어지럼·두통 치료 – 일산한의원",
   description:
-    "두통·어지럼·이명이 생기는 상황을 살피고, 진찰 결과에 따라 침·한약 치료와 청력검사 등 필요한 검사를 안내합니다.",
+    "두통·어지럼·이명이 생기는 상황과 진찰 결과에 따라 필요한 검사와 침·한약 치료를 안내합니다. 자율신경 약침의 치료 순서와 비급여 비용도 확인하실 수 있습니다.",
   faq: [
     ...faqEntities(QUESTIONS),
     ...localFaqEntities("/autonomic/care"),
@@ -192,7 +193,10 @@ export default function AutonomicCarePage() {
         stacked
       />
 
-      <nav aria-label="한약 진료 안내" className="border-y border-line px-6 py-5 text-center"><Link href="/herbal/tonic/autonomic" className="font-medium text-primary underline underline-offset-4">두통·어지럼의 한약 상담과 비급여 비용 보기 →</Link></nav>
+      <nav aria-label="비급여 진료 안내" className="flex flex-wrap justify-center gap-x-8 gap-y-3 border-y border-line px-5 py-5 text-center">
+        <a href="#pharmacopuncture" className="font-medium text-primary underline underline-offset-4">자율신경 약침 치료 순서와 비용 ↓</a>
+        <Link href="/herbal/tonic/autonomic" className="font-medium text-primary underline underline-offset-4">두통·어지럼 한약 상담과 비용 →</Link>
+      </nav>
 
       {/* ── 정의 + 지표 ── */}
       <section className="bg-[var(--bg)]">
@@ -342,6 +346,8 @@ export default function AutonomicCarePage() {
           </SectionReveal>
         </div>
       </section>
+
+      <AutonomicPharmacopuncture />
 
       {/* ── 치료 과정 ── */}
       <section className="bg-[var(--bg)]">

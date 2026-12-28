@@ -58,6 +58,7 @@ export default function PricingPage() {
           <p className="mt-3">{CARE_GUIDE.basic}</p>
           <p className="mt-3">{CARE_GUIDE.extra}</p>
         </div>
+        <DetailLink href="/autonomic/care#pharmacopuncture">자율신경 치료용 영지약침·태반약침 비용은 별도로 확인해 주세요</DetailLink>
         <div className="flex flex-wrap gap-5"><DetailLink href="/pain/acute#visit-guide">통증 치료 과정</DetailLink><DetailLink href="/pain/acute#physical-therapy">추가 물리치료실 이용</DetailLink><DetailLink href="/pain/chronic#treatment-photos">추나·약침 치료 모습</DetailLink><DetailLink href="/accident">교통사고 자동차보험 안내</DetailLink></div>
       </PriceSection>
       <PriceSection id="certificates" title="제증명 수수료">

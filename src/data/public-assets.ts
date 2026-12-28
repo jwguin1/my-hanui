@@ -2240,6 +2240,26 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 1200,
     "height": 630
   },
+  "/images/autonomic/abdomen.webp": {
+    "width": 474,
+    "height": 474
+  },
+  "/images/autonomic/consultation.webp": {
+    "width": 948,
+    "height": 1101
+  },
+  "/images/autonomic/head.webp": {
+    "width": 474,
+    "height": 474
+  },
+  "/images/autonomic/leg.webp": {
+    "width": 474,
+    "height": 474
+  },
+  "/images/autonomic/neck.webp": {
+    "width": 474,
+    "height": 474
+  },
   "/images/cards/accident.png": {
     "width": 1200,
     "height": 630
