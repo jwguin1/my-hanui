@@ -1932,14 +1932,6 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 1200,
     "height": 630
   },
-  "/blog-images/regional-booster/og.png": {
-    "width": 1200,
-    "height": 630
-  },
-  "/blog-images/regional-booster/og.webp": {
-    "width": 1200,
-    "height": 630
-  },
   "/blog-images/regional-botox-body/og.png": {
     "width": 1200,
     "height": 630

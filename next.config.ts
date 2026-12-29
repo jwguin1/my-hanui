@@ -54,7 +54,6 @@ const nextConfig: NextConfig = {
         destination: encodeURI(destination),
         permanent: true,
       })),
-      { source: encodeURI("/skin/일산-스킨부스터-리쥬란-쥬베룩"), destination: "/skin/pigmentation", permanent: true },
       // Host 조건으로 연구노트 서브도메인의 내부 rewrite와 충돌하지 않게 한다.
       {
         source: "/research/:path*",
