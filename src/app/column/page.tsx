@@ -37,7 +37,7 @@ export default async function ColumnPage() {
         icon={<Microscope size={15} />}
         lead="의학"
         accent="칼럼"
-        description="일산한의원이 전하는 건강 정보와 치료 이야기"
+
       />
 
       {/* Blog Posts */}

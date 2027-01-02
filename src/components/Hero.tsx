@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { CLINIC } from "@/lib/clinic";
 import { CLINIC_PHYSICIAN_COUNT } from "@/lib/schema";
-import { RoomGallery, CareSelector } from "./VisitGallery";
+import { RoomGallery, CareSelector, CareShortcuts } from "./VisitGallery";
 import styles from "./Visit.module.css";
 
 const visitLinks = [
@@ -30,8 +30,8 @@ export default function Hero() {
         <div className={styles.actions}>
           <Link href="/contact#visit-date">오늘 진료시간 <span aria-hidden="true">→</span></Link>
           <Link href="/contact">오시는 길 <span aria-hidden="true">↗</span></Link>
-          <a href="#treatment-guide">진료 선택 <span aria-hidden="true">↓</span></a>
         </div>
+        <CareShortcuts />
       </div>
       <RoomGallery />
     </section>

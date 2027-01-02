@@ -9,7 +9,6 @@ import { DIET_PRICES, won } from "@/lib/pricing";
 import { DIET_COST_ANSWER } from "@/lib/diet-questions";
 import DietVisitNotice from "@/components/DietVisitNotice";
 import DietQuestionGuide from "@/components/DietQuestionGuide";
-import PriceTable from "@/components/ui/PriceTable";
 import ConsultationActions from "@/components/ConsultationActions";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -68,14 +67,18 @@ export default function DietProgramPage() {
       <header id="prices" className="mx-auto grid max-w-5xl scroll-mt-32 items-center gap-6 px-5 py-8 md:grid-cols-2 md:gap-12 md:py-14">
         <div>
           <Link href="/" className="text-sm font-semibold text-primary">일산한의원　/　다이어트</Link>
-          <h1 className="mt-3 font-serif text-3xl font-semibold text-ink sm:text-4xl">일산감비환</h1>
-          <p className="mt-4 text-base leading-7">처음 오시면 원장님과 약 {DIET_PRICES.consultationMinutes}분 동안 상담합니다. 접수와 검사 시간은 별도입니다.</p>
-          <p className="mt-2 font-semibold text-primary">다이어트 진료와 처방은 한의원에 오셔야 가능합니다.</p>
-          <div className="mt-5"><PriceTable caption={`일산감비환 · 1상자 ${DIET_PRICES.sachets}포`} rows={[{name:"노랑",price:won(DIET_PRICES.yellow)}, {name:"핑크",price:won(DIET_PRICES.pink)}]} /></div>
-          <p className="mt-4 leading-7 text-muted">하루 한 포면 100일, 두 포면 50일 분량입니다. 하루에 몇 포씩 드실지는 진찰 후 정합니다.</p>
+          <h1 className="mt-3 font-serif text-3xl font-semibold leading-snug text-ink sm:text-4xl">감비환 한 상자, 얼마예요?</h1>
+          <p className="mt-4 text-lg font-semibold">일산감비환 · 한 상자 {DIET_PRICES.sachets}포</p>
+          <dl className="mt-4 grid grid-cols-2 gap-3 text-center">
+            {[["핑크", DIET_PRICES.pink, "bg-[#fae9e5]"],["노랑", DIET_PRICES.yellow, "bg-[#fbefc9]"]].map(([name, price, color]) =>
+              <div key={name} className={`rounded-lg py-4 ${color}`}><dt>{name}</dt><dd className="mt-1 text-2xl font-bold">{won(Number(price))}</dd></div>)}
+          </dl>
+          <p className="mt-4 leading-7">하루 한 포면 {DIET_PRICES.sachets}일, 두 포면 {DIET_PRICES.sachets / 2}일 분량입니다. 원장님이 진찰한 뒤 하루에 몇 포씩 드실지 정합니다.</p>
+          <p className="mt-4 font-semibold text-primary">처방을 받으려면 한의원에 직접 오셔야 합니다.</p>
+          <p className="mt-1 leading-7 text-muted">첫 상담은 약 {DIET_PRICES.consultationMinutes}분 걸립니다. 접수와 검사 시간은 별도입니다.</p>
           <Link href="/diet/다이어트한약-기간과-비용" className="mt-3 inline-block py-2 font-semibold text-primary">복용 기간과 비용 자세히 보기 →</Link>
         </div>
-        <Image src="/visit-media/gambi.webp" alt="핑크와 노랑 일산감비환 한 상자와 낱개 포장" width={678} height={566} unoptimized loading="eager" className="mx-auto w-full max-w-md rounded-xl" />
+        <figure><Image src="/visit-media/gambi.webp" alt="핑크와 노랑 일산감비환 한 상자와 낱개 포장" width={678} height={566} unoptimized loading="eager" className="mx-auto w-full max-w-md rounded-xl" /><figcaption className="mt-3 text-center text-sm text-muted">왼쪽은 핑크, 오른쪽은 노랑입니다.</figcaption></figure>
       </header>
       <SectionJumpNav label="일산감비환 안내 목차" items={[["prices", "가격·복용 기간"], ["diet-visit", "상담·처방 과정"], ["diet-faq", "복용 질문"], ["patient-faq", "증상별 질문"], ["diet-safety", "복용 중 주의사항"]]} />
       <details className="mx-auto max-w-4xl px-5 py-4"><summary className="cursor-pointer py-2 text-sm font-medium text-primary">비대면 진료 종료 공지 보기</summary><DietVisitNotice /></details>

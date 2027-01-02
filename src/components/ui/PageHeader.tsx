@@ -26,7 +26,7 @@ export default function PageHeader({
 }) {
   return (
     <section className="bg-[var(--surface)]">
-      <div className="mx-auto max-w-[1100px] px-5 py-8 text-center md:px-8 md:py-20">
+      <div className="mx-auto max-w-[1100px] px-5 py-6 text-center md:px-8 md:py-12">
         <SectionBadge icon={icon} label={badge} />
         <div className={subtitle ? "mt-4 flex flex-wrap items-baseline justify-center gap-x-3 gap-y-2" : "mt-4"}>
           <TwoTone as="h1" lead={lead} accent={accent} stacked={stacked} />

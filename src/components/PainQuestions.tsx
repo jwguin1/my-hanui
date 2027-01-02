@@ -18,26 +18,37 @@ const regionLink = (name: string) => "/pain#" + PAIN_GROUP_IDS[name];
 
 const options = [
   ["acupuncture", "침치료", "아픈 곳과 불편한 동작을 확인한 뒤 침을 놓습니다.", "/pain/acute#acupuncture"],
-  ["ict", "물리치료", "기본 물리치료와 추가로 받는 치료를 구분해 드립니다.", "/pain/acute#physical-therapy"],
+  ["ict", "물리치료", "침과 함께 받는 전기 물리치료입니다.", "/pain/acute#physical-therapy"],
   ["chuna", "추나치료", "손으로 움직임을 개선합니다.", "/pain/chuna"],
   ["ultrasound", "초음파 유도하 약침", "초음파로 바늘 끝을 보면서 약침을 놓습니다.", "/pain/pharmacopuncture"],
 ] as const;
 
 export function PainTopics() {
   return <>
+    <div className="flex flex-col">
+    <figure className="order-last mx-auto my-8 grid w-full max-w-6xl items-center gap-5 px-5 md:grid-cols-2 md:gap-10">
+      <Image src="/images/clinic/ultrasound-room.webp" width={1280} height={960} alt="일산한의원 통증 진료실의 추나 치료대와 초음파 검사 장비" loading="eager" unoptimized className="aspect-[1.8] w-full rounded-xl object-cover" />
+      <figcaption className="break-keep">
+        <h2 className="font-serif text-2xl font-semibold">추나와 약침은 언제 받나요?</h2>
+        <p className="mt-3 leading-7 text-muted">침과 물리치료를 받고도 고개를 돌리거나 허리를 숙일 때 계속 아프면 원장님이 다시 진찰합니다. 추나나 약침이 필요한 경우에는 치료 방법과 비용부터 말씀드립니다.</p>
+        <Link className="mt-3 inline-flex min-h-11 items-center font-semibold text-primary" href="/pain/pharmacopuncture">초음파 약침 영상 보기 →</Link>
+      </figcaption>
+    </figure>
     <VisitOpening type="pain">
-      <p>네. 담이 결리거나 허리를 삐끗했다면 침과 물리치료로 시작할 수 있습니다. 고개를 돌리거나 허리를 숙일 때 여전히 불편하다면 원장님이 다시 진찰하고 추나나 약침이 필요한지 설명해 드립니다.</p>
+      <p>네. 담이 결리거나 허리를 삐끗했다면 침과 물리치료로 시작할 수 있습니다. 통증이 나아지면 다른 치료를 더하지 않아도 됩니다.</p>
     </VisitOpening>
-    <nav aria-label="통증 치료별 안내" className="mx-auto grid max-w-6xl grid-cols-2 gap-x-3 gap-y-6 border-b border-line px-5 pb-9 md:grid-cols-4 md:gap-6">
+    <nav aria-label="통증 치료별 안내" className="mx-auto grid w-full max-w-6xl grid-cols-2 gap-x-3 gap-y-6 border-b border-line px-5 pb-9 md:grid-cols-4 md:gap-6">
       {options.map(([key, title, text, href]) => {
         const photo = CLINIC_PHOTOS[key];
-        return <Link href={href} key={href} className="group block break-keep">
-          <Image src={photo.src} alt={photo.alt} width={540} height={360} unoptimized className="aspect-[1.35] w-full rounded-lg object-cover"/>
+        return <Link href={href} key={href} className="group flex flex-col break-keep">
+          <Image src={key === "ultrasound" ? "/visit-media/ultrasound.webp" : photo.src} alt={key === "ultrasound" ? "치료 부위에 댄 초음파 탐촉자와 한의사의 손" : photo.alt} width={540} height={360} unoptimized className="aspect-square w-full rounded-lg object-cover"/>
           <span className="mt-3 block text-base font-semibold text-primary group-hover:underline md:text-lg">{title} <span aria-hidden="true">→</span></span>
           <p className="mt-1 text-sm leading-6 text-muted md:text-base">{text}</p>
+          <span className="mt-auto inline-block pt-3 text-sm font-medium text-primary underline underline-offset-4">{key==="acupuncture" ? "침치료 과정" : key==="ict" ? "기본·추가 물리치료" : key==="chuna" ? "추나 비용과 과정" : "시술 영상과 비용"}</span>
         </Link>;
       })}
     </nav>
+    </div>
     <section id="symptom-finder" className="mx-auto max-w-3xl scroll-mt-28 px-5 pt-7 md:pt-10">
     <p className="font-semibold text-[#32655b]">일산한의원 · 통증 Q&amp;A</p>
     <h2 className="mt-2 text-[28px] font-bold leading-tight text-ink sm:text-4xl">어디가 불편하세요?</h2>

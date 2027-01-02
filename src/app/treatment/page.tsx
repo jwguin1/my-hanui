@@ -32,7 +32,10 @@ export default function TreatmentPage() {
   const [nextClosure] = upcomingClinicClosedDates();
   return <>
     <JsonLd graph={buildGraph({ path: "/treatment", name: "진료 안내 – 일산한의원", description, faq: faqEntities(clinicFaqItems("/treatment")) })} />
-    <PageHeader badge="진료 안내" lead="내 증상에 맞는 치료와" accent="비용을 확인하세요" stacked description={description} />
+    <PageHeader badge="진료 안내" lead="어떤 진료를 " accent="찾으세요?" />
+    <nav aria-label="주요 진료" className="mx-auto grid max-w-5xl grid-cols-2 gap-3 px-5 py-6 sm:grid-cols-4">
+      {[["피부미용","/skin"],["다이어트","/diet/program"],["교통사고","/accident"],["통증진료","/pain"]].map(([name,href])=><Link key={href} href={href} className="rounded-lg border border-line bg-card px-3 py-4 text-center font-semibold text-primary hover:bg-surface">{name} →</Link>)}
+    </nav>
     <div className="mx-auto flex max-w-5xl flex-wrap justify-center gap-x-6 px-6 pt-2 text-center">
       <Link href="/examination" className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">검사 항목과 금식·준비사항 →</Link>
       <a href="#patient-faq" className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">원내 초음파·혈액검사와 건강보험 추나 안내</a></div>

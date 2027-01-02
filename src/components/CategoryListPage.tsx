@@ -180,16 +180,19 @@ export default function CategoryListPage({ category }: { category: Category }) {
         badge={category === "diet" ? "일산한의원 · 감비환 안내" : "의학정보"}
         icon={<Microscope size={15} />}
         lead={label}
-        subtitle={category === "diet" ? "다이어트" : undefined}
-        description={description}
+        subtitle={category === "diet" ? "복용 질문" : undefined}
+        description={category === "diet" ? "감비환은 한의원에 오셔서 진료를 받으신 후 처방받으실 수 있습니다." : category === "autonomic" ? "수면이나 소화, 어지럼 때문에 불편하신가요?" : description}
       />}
 
-      {category === "diet" && <DietVisitNotice />}
+      {category === "diet" && <div className="mx-auto max-w-3xl px-5 pt-5">
+        <nav className="flex flex-wrap gap-x-6 font-semibold text-primary"><Link className="py-3" href="/diet/program#prices">한 상자 가격과 분량 →</Link><a className="py-3" href="#diet-questions-title">복용 질문 보기 ↓</a></nav>
+        <details><summary className="cursor-pointer py-3 text-sm text-muted">비대면 진료 종료 공지</summary><DietVisitNotice /></details>
+      </div>}
       {category === "autonomic" && (
         <div className="mx-auto max-w-4xl px-5 pt-8">
           <Link href="/autonomic/care#pharmacopuncture" className="flex items-center justify-between gap-3 overflow-hidden rounded-2xl border border-line bg-[#f4f8f4] hover:border-primary">
             <div className="py-5 pl-5 sm:pl-8">
-              <h2 className="text-xl font-bold text-[#143d36] sm:text-2xl">자율신경 약침치료</h2>
+              <h2 className="text-xl font-bold text-[#143d36] sm:text-2xl">2주 동안 어디에 약침을 맞나요?</h2>
               <p className="mt-2 text-sm leading-relaxed text-ink sm:text-base">종아리부터 머리까지, 2주 동안 치료하는 부위를 그림으로 확인하세요.</p>
               <p className="mt-3 text-sm font-semibold text-primary">치료 순서와 비용 보기 →</p>
             </div>

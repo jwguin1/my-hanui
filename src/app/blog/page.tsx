@@ -14,6 +14,8 @@ import { HERBAL_GUIDES, herbalPath } from "@/lib/herbal-guides";
 import { postPath } from "@/lib/slug";
 import { pageMetadata } from "@/lib/page-metadata";
 import { buildGraph, itemListNode, pageId, ref } from "@/lib/schema";
+import { FLAT_WART_FACE_SUMMARY } from "@/lib/pricing";
+import { DIET_COST_ANSWER } from "@/lib/diet-questions";
 import JsonLd from "@/components/JsonLd";
 import PageHeader from "@/components/ui/PageHeader";
 import QuestionDirectory, { type QuestionEntry } from "@/components/QuestionDirectory";
@@ -33,14 +35,18 @@ export default function BlogArchivePage() {
     { path: "/pricing", label: "가격 비용 건강보험 추나 약침", group: "비용·방문 안내", faqs: PRICING_VISIT_FAQS },
   ];
   const directory: QuestionEntry[] = [
+    { title:"점 한 개 빼는 데 얼마예요?", href:"/skin/spot#prices", group:"미용", description:FLAT_WART_FACE_SUMMARY, keywords:"하나 점빼기 점 제거 가격 비용 잡티" },
+    { title:"감비환 한 상자 가격과 분량은요?", href:"/diet/program#prices", group:"다이어트", description:DIET_COST_ANSWER, keywords:"감비환 비용 노랑 핑크 대면 처방" },
+    { title:"교통사고 대인 접수번호는 어떻게 받나요?", href:"/accident#arrival", group:"교통사고", description:"보험사에 한의원에서 진료받을 예정이라고 말씀하시고 대인 접수번호를 요청하세요. 오실 때 신분증을 챙겨 주세요.", keywords:"자동차보험 사고 접수번호 대인 사고 접수번호 준비물" },
+    { title:"침과 물리치료만 받아도 되나요?", href:"/pain", group:"통증", description:"네. 침과 물리치료로 편해지면 다른 치료를 더하지 않아도 됩니다.", keywords:"침만 물리치료만 침치료" },
     {
       title: "추나치료는 언제 받고 비용은 얼마인가요?", group: "통증",
-      description: "움직임을 살피는 과정과 건강보험 적용 후 단순추나·복잡추나 비용을 확인하세요.",
+      description: "침을 맞고 나서도 고개가 잘 안 돌아가시나요? 단순추나와 복잡추나 비용에는 기본 진료비가 포함됩니다.",
       href: "/pain/chuna", keywords: "추나요법 체외충격파 허리디스크 목 통증 건강보험",
     },
     {
       title: "초음파 유도하 약침치료는 어떻게 하나요?", group: "통증",
-      description: "초음파로 치료 부위를 확인하는 과정과 약침 종류별 비용, 주의사항을 안내합니다.",
+      description: "원장님이 초음파 화면으로 바늘 끝을 보면서 약침을 놓습니다. 실제 시술 영상과 비용을 볼 수 있습니다.",
       href: "/pain/pharmacopuncture", keywords: "초음파 약침 소염약침 재생약침 PDRN 봉침 태반약침",
     },
     ...serviceQuestions.map(({ path, label, faqs, group }) => ({
@@ -84,7 +90,8 @@ export default function BlogArchivePage() {
   const list = itemListNode("/blog", "post-list", "환자 질문과 진료 안내", directory.map(e => ({ url: new URL(e.href, "https://www.ilsanhan.com").href, name: e.title })));
   return <>
     <JsonLd graph={buildGraph({ path: "/blog", name: "환자 질문 모음 – 일산한의원", description, mainEntity: ref(pageId("/blog", "post-list")), nodes: [list] })} />
-    <PageHeader badge="진료별 질문과 답" lead="내 고민과 닮은" accent="질문을 찾아보세요" stacked description={description} />
+    <PageHeader badge="진료별 질문과 답" lead="무엇이 " accent="궁금하세요?" />
+    <QuestionDirectory entries={directory} />
     <nav aria-label="지금 필요한 안내" className="mx-auto grid max-w-5xl grid-cols-2 gap-3 px-5 md:grid-cols-4">
       {[
         { href: "/contact#before-visit", title: "오늘 진료받고 싶어요", detail: "접수 마감·휴진일·주차" },
@@ -94,6 +101,5 @@ export default function BlogArchivePage() {
       ].map(item => <Link key={item.href} href={item.href} className="min-w-0 rounded-xl border border-line bg-surface p-4 transition-colors hover:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span className="block text-base font-semibold leading-7 text-ink">{item.title}</span><span className="mt-1 block text-sm leading-6 text-muted">{item.detail}</span></Link>)}
     </nav>
     <FocusGuides />
-    <QuestionDirectory entries={directory} />
   </>;
 }

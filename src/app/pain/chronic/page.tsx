@@ -215,8 +215,9 @@ export default function ChronicPainPage() {
       <PageHeader
         badge="통증 치료"
         icon={<Stethoscope size={15} />}
-        lead="치료를 받아도"
-        accent="같은 곳이 자꾸 아프다면"
+        lead="치료받으면 괜찮다가"
+        accent="왜 다시 아플까요?"
+        description="지난번 치료를 받고 며칠 동안 편하셨나요? 통증이 다시 시작됐을 때 하던 일이나 자세를 알려주세요. 원장님이 아픈 동작을 직접 확인하고 치료 방법을 다시 상의합니다."
         stacked
       />
       <TreatmentPriceLink />
@@ -387,7 +388,7 @@ export default function ChronicPainPage() {
             <div className="mx-auto max-w-3xl text-center">
               <SectionBadge icon={<ListCheck size={15} />} label="치료 과정" />
               <div className="mt-4">
-                <TwoTone as="h2" lead="첫 방문부터 " accent="종결까지" />
+                <TwoTone as="h2" lead="첫 방문부터 " accent="치료를 마칠 때까지" />
               </div>
             </div>
 

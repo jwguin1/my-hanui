@@ -33,7 +33,7 @@ import { buildGraph, faqEntities } from "@/lib/schema";
 import LocalBlock from "@/components/LocalBlock";
 import { LOCAL_BLOCKS, localFaqEntities } from "@/lib/local-blocks";
 import { postPath } from "@/lib/slug";
-import { EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, FLAT_WART_FACE_SUMMARY, FLAT_WART_PACKAGE_SUMMARY, FLAT_WART_PACKAGE_NOTE, FLAT_WART_EXCLUSION, FLAT_WART_NECK_SCOPE, GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_LASER_FEE_NOTE, TONING_SESSION, painWon } from "@/lib/pricing";
+import { FLAT_WART_FACE_PRICES, EXTRA_REMOVAL_TARGETS, EXTRA_REMOVAL_SUMMARY, FLAT_WART_FACE_SUMMARY, FLAT_WART_PACKAGE_SUMMARY, FLAT_WART_PACKAGE_NOTE, FLAT_WART_EXCLUSION, FLAT_WART_NECK_SCOPE, GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, SPOT_LASER_FEE_NOTE, TONING_SESSION, painWon } from "@/lib/pricing";
 
 const laserDescription = "일산한의원은 점·편평사마귀 등 잡티 제거에 샤인필 어븀야그와 유펄스 CO₂를 사용합니다. 병변의 종류와 깊이, 피부 상태에 맞춰 레이저를 안내합니다.";
 
@@ -147,9 +147,17 @@ export default function SkinSpotPage() {
       <JsonLd graph={graph} />
       <SkinTreatmentHeader
         kind="spot"
-        title="점·편평사마귀·쥐젖 제거"
-          description="어븀야그와 CO₂의 기본 제거비는 같습니다. 원장님이 피부를 보고 어느 레이저로 제거할지 설명드립니다."
-          extra={<p className="mt-3 text-base font-semibold leading-relaxed text-ink">돌출점·쥐젖·비립종은 크기와 제거 방법에 따라 비용이 더 들 수 있습니다.</p>}
+        title="점 한두 개만 빼도 되나요?"
+        description={`네. 신경 쓰이는 곳만 골라서 빼실 수 있습니다. 점·편평사마귀·검버섯은 한 개에 ${painWon(FLAT_WART_FACE_PRICES[0].price)}입니다.`}
+        extra={<>
+          <dl className="mt-4 divide-y divide-line border-y border-line">
+            {FLAT_WART_FACE_PRICES.slice(1).map(row => <div key={row.name} className="flex justify-between gap-3 py-3">
+              <dt>{row.name}</dt><dd className="font-bold tabular-nums text-primary">{painWon(row.price)}</dd>
+            </div>)}
+          </dl>
+          <p className="mt-3 text-sm leading-6 text-muted">첫 시술 기준 · 부가세 포함</p>
+          <p className="mt-1 text-base leading-7">{EXTRA_REMOVAL_TARGETS}은 비용이 더 듭니다.</p>
+        </>}
         />
       <SectionJumpNav label="잡티 제거 안내 목차" items={[["prices", "시술 비용"], ["lasers", "레이저 비교"], ["skin-visit", "진찰·시술 과정"], ["retouch", "리터치 안내"], ["skin-faq", "자주 묻는 질문"], ["skin-aftercare", "회복 관리"], ["spot-questions", "질문별 글"]]} />
 

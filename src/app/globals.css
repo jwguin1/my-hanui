@@ -582,3 +582,28 @@ article p > em:only-child,
 @media (min-width: 768px) {
   .faq-item summary, .faq-item summary h3 { font-size: 1.125rem; }
 }
+
+@media (max-width:1023px) {
+  body:has([data-mobile-consultation]) .clinic-header .header-contact { display:none }
+}
+
+main h1, main h2 { word-break:keep-all; overflow-wrap:anywhere }
+main :is(h1,h2):not(.sr-only){font-family:var(--font-serif);letter-spacing:-.04em}
+main article h2 {font-family:inherit}
+main nav a[aria-current="location"] {background:var(--primary);border-color:var(--primary);color:white}
+main :is(a,button,summary):focus-visible{outline:3px solid var(--primary);outline-offset:3px}
+@media (max-width:767px) {
+  main:has(nav .group summary) section[id] {scroll-margin-top:calc(var(--header-offset) + 4rem)}
+}
+.schedule-day[data-weekday="1"] + div tr > :nth-child(2),
+.schedule-day[data-weekday="2"] + div tr > :nth-child(3),
+.schedule-day[data-weekday="3"] + div tr > :nth-child(4),
+.schedule-day[data-weekday="4"] + div tr > :nth-child(5),
+.schedule-day[data-weekday="5"] + div tr > :nth-child(6),
+.schedule-day[data-weekday="6"] + div tr > :nth-child(7),
+.schedule-day[data-weekday="0"] + div tr > :nth-child(8) {background:#f4e8d7;color:var(--primary);font-weight:700}
+
+@media (min-width:360px) and (max-width:639px){
+ body:has([data-mobile-consultation]) .clinic-header{padding-bottom:0}
+ body:has([data-mobile-consultation]) .clinic-header .clinic-status{position:static}
+}

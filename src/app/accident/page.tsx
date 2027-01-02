@@ -43,7 +43,7 @@ export const metadata: Metadata = pageMetadata({
   routeOgImage: true,
 });
 
-const insuranceNote = "일산한의원이 보험사에 지급보증 범위를 확인하고 해당 사고 진료비를 청구합니다. 별도 부담이 필요한 항목은 치료 전에 설명해 드립니다.";
+const insuranceNote = "지급보증 범위는 저희가 보험사에 확인하고 청구합니다. 직접 부담하실 비용이 있으면 치료 전에 말씀드립니다.";
 
 /**
  * 교통사고 질문형 글 — `/pain` 아래 「교통사고」 그룹.
@@ -228,9 +228,18 @@ export default function AccidentPage() {
         <p className="mb-6 border-l-4 border-amber-600 bg-amber-50 px-4 py-3 text-amber-950">
           사고 후 의식을 잃었거나 심한 두통, 구토, 시야 이상, 갑작스러운 팔다리 힘 빠짐, 걷기 어려움 중 하나라도 있으면 <strong>바로 119에 연락하세요.</strong>
         </p>
-      <h2 id="arrival" className="scroll-mt-32 font-serif text-2xl font-bold">자동차보험 접수 준비물</h2>
-        <p className="mt-3 text-lg font-semibold text-primary">보험사 이름 · 대인 사고 접수번호 · 신분증</p>
-        <p className="mt-2">아직 대인 접수번호가 없으세요? <a className="underline underline-offset-4" href={CLINIC.telHref}>접수 방법 전화 문의</a></p>
+        <div id="arrival" className="scroll-mt-32 divide-y divide-line border-y border-line">
+          <div className="pb-4 pt-5">
+            <h2 className="font-serif text-xl font-bold">접수번호를 받으셨나요?</h2>
+            <p className="mt-2">신분증을 챙겨 오세요. 접수대에 보험사 이름과 대인 사고 접수번호를 알려주세요.</p>
+          </div>
+          <div className="py-4">
+            <h2 className="font-serif text-xl font-bold">아직 대인 접수번호가 없으세요?</h2>
+            <p className="mt-2">보험사에 이렇게 말씀해 주세요.</p>
+            <blockquote className="mt-2 rounded-lg bg-surface p-4 font-semibold leading-7 text-primary">“한의원에서 진료받으려고 합니다. 대인 접수번호를 알려주세요.”</blockquote>
+            <a href={CLINIC.telHref}>접수 방법 전화 문의 →</a>
+          </div>
+        </div>
         <p className="mt-3">{insuranceNote}</p>
       </VisitOpening>
 

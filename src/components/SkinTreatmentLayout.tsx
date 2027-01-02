@@ -1,6 +1,7 @@
 import FaqList from "./ui/FaqList";
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { AreaDiagram } from "./SkinAreaPrices";
 import Image from "next/image";
 import ConsultationActions from "./ConsultationActions";
 import ClinicVisitInfo from "./ClinicVisitInfo";
@@ -18,16 +19,18 @@ export function SkinTreatmentHeader({ kind, title, description, extra }: HeaderP
       <div className="mx-auto grid max-w-5xl items-center gap-5 md:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] md:gap-8">
         <div>
           <Link href="/skin" className="inline-flex min-h-11 items-center text-sm font-semibold text-primary underline-offset-4 hover:underline">일산한의원 피부클리닉</Link>
-          <h1 className="mt-1 text-[clamp(1.8rem,3.6vw,2.85rem)] font-bold leading-[1.27] tracking-tight text-ink">{title}</h1>
+          <h1 className="mt-1 text-[clamp(1.8rem,3.6vw,2.85rem)] font-serif font-semibold leading-[1.4] tracking-tight text-ink">{title}</h1>
           <p className="mt-3 max-w-xl text-base leading-[1.65] text-muted sm:text-lg">{description}</p>
           {extra}
           <nav aria-label="페이지 바로가기" className="mt-4 flex flex-wrap gap-2 sm:mt-6">
             <a href="#prices" className={jumpClass}>가격·구성</a>
             <a href={kind === "spot" ? "#skin-faq" : "#questions"} className={jumpClass}>궁금한 질문</a>
-            <a href={CLINIC.kakaoHref} target="_blank" rel="noopener noreferrer" className="hidden min-h-11 items-center justify-center rounded-full bg-[#fee500] md:inline-flex px-3 py-2 text-base font-semibold text-[#3c1e1e] hover:bg-[#f2d900] sm:px-4">카카오톡 상담</a>
           </nav>
         </div>
-        {kind === "spot" ? <Image src="/images/clinic/laser-room.webp" alt="점과 편평사마귀를 제거하는 피부 진료실" width={1280} height={960} unoptimized className="aspect-[2.3] w-full rounded-xl object-cover md:aspect-[1.6]" /> :
+        {kind === "spot" ? <figure className="flex items-center justify-center gap-5 rounded-xl bg-card p-4 md:flex-col md:p-7">
+          <div className="w-24 shrink-0 md:w-44"><AreaDiagram area="face" /></div>
+          <figcaption className="text-sm leading-6 text-muted"><strong className="block text-base text-ink">얼굴 전체는 어디까지인가요?</strong>이마부터 턱선까지입니다.<br/>목은 별도입니다.</figcaption>
+        </figure> :
           <section aria-label="시술에 쓰는 장비" className={`grid gap-2 ${devices.length > 1 ? "grid-cols-2" : ""}`}>
           {devices.map((device) => (
             <figure key={device.id} className={`flex items-center justify-center gap-3 rounded-2xl border border-line bg-white p-3 ${devices.length > 1 ? "flex-col text-center" : ""} md:flex-col md:p-4 md:text-center`}>
@@ -46,7 +49,7 @@ export function SkinTreatmentHeader({ kind, title, description, extra }: HeaderP
 }
 
 export function SkinSection({id,title,children}:{id:string;title:string;children:ReactNode}) {
-  return <section id={id} className="scroll-mt-28 border-b border-line py-10 sm:py-14"><h2 className="text-2xl font-bold leading-snug text-ink sm:text-3xl">{title}</h2><div className="mt-6 space-y-5 text-base leading-[1.9] text-muted">{children}</div></section>;
+  return <section id={id} className="scroll-mt-28 border-b border-line py-10 sm:py-14"><h2 className="font-serif text-2xl font-semibold leading-snug text-ink sm:text-3xl">{title}</h2><div className="mt-6 space-y-5 text-base leading-[1.9] text-muted">{children}</div></section>;
 }
 export function SkinFaq({items}:{items:readonly {q:string;a:string}[]}) {
   return <><FaqList items={items} openFirst /><a href={CLINIC.kakaoHref} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-base font-semibold text-primary underline underline-offset-4">내 피부 상태, 카카오톡으로 문의하기</a></>;

@@ -224,8 +224,9 @@ export default function AcutePainPage() {
       <PageHeader
         badge="통증 치료"
         icon={<Stethoscope size={15} />}
-        lead="갑자기 목에 담이 결리거나"
-        accent="허리를 삐끗했을 때"
+        lead="목에 담이 결렸어요."
+        accent="오늘 바로 침 맞을 수 있나요?"
+        description="네. 허리를 삐끗하거나 목에 담이 결렸을 때 예약 없이 오셔도 됩니다. 접수부터 침과 기본 물리치료까지 40분 이내입니다."
         stacked
       />
       <TreatmentPriceLink />

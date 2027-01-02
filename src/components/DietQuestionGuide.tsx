@@ -6,7 +6,7 @@ export default function DietQuestionGuide({ showCost = false }: { showCost?: boo
     <section aria-labelledby="diet-questions-title" className="section-padding !py-10">
       <div className="mx-auto max-w-3xl">
         <p className="text-sm font-medium text-primary">일산감비환 · 상담 전 안내</p>
-        <h2 id="diet-questions-title" className="mt-3 font-serif text-2xl font-semibold text-ink">일산감비환, 먼저 궁금한 것부터</h2>
+        <h2 id="diet-questions-title" className="mt-3 font-serif text-2xl font-semibold text-ink">감비환은 어떻게 먹나요?</h2>
         {showCost && <div className="mt-5 rounded-2xl border border-line bg-surface p-6">
           <h3 className="font-semibold text-ink">일산감비환 가격과 한 상자 분량</h3>
           <p className="mt-3 text-base leading-7 text-muted">{DIET_COST_ANSWER}</p>

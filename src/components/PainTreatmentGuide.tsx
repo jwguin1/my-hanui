@@ -39,7 +39,8 @@ export default function PainTreatmentGuide({ guide: g }: { guide: TreatmentGuide
         <div>
           <Link href="/pain" className="font-semibold text-primary hover:underline">← 통증·근골격 진료 질문</Link>
           <h1 className="mt-5 font-serif text-4xl font-bold leading-tight tracking-tight lg:text-5xl">{g.name}</h1>
-          <p className="mt-5 text-lg leading-8">{g.description}</p>
+          <h2 className="mt-5 break-keep text-xl font-semibold leading-snug">{g.photo==="chuna" ? "주차할 때 목이 잘 안 돌아가는데, 추나를 받아야 할까요?" : "약침을 놓을 때 초음파로 뭘 보나요?"}</h2>
+          <p className="mt-3 text-lg leading-8">{g.description}</p>
           <p className="mt-3 text-muted">{g.example}</p>
           <nav aria-label="진료 안내 바로가기" className="mt-5 flex flex-wrap gap-x-6">
             <a href="#prices" className={link}>비용 보기</a>
@@ -47,7 +48,7 @@ export default function PainTreatmentGuide({ guide: g }: { guide: TreatmentGuide
             <Link href="/doctor#weekly-schedule" className={link}>의료진 시간표</Link>
           </nav>
         </div>
-        <ClinicPhoto photo={g.photo} caption={false} />
+        {g.photo==="ultrasound" ? <ClinicClip name="ultrasound" /> : <ClinicPhoto photo={g.photo} caption={false} />}
       </header>
       <section id="prices" className="scroll-mt-28 bg-surface">
         <div className="mx-auto grid max-w-5xl gap-6 px-5 py-9 md:grid-cols-2 md:gap-14 md:px-8 md:py-12">
@@ -72,7 +73,7 @@ export default function PainTreatmentGuide({ guide: g }: { guide: TreatmentGuide
               <div><h3 className="text-lg font-bold">{title}</h3><p className="mt-1">{body}</p></div>
             </li>)}
           </ol>
-          {g.path === "/pain/pharmacopuncture" && <div className="mt-8"><ClinicClip name="ultrasound" /></div>}
+
           <div className="mt-7 border-l-4 border-primary/50 bg-surface p-5">
             <h3 className="font-bold">치료 전에 알려주세요</h3>
             <p className="mt-1">{g.precautions}</p>

@@ -1,3 +1,4 @@
+import ScheduleToday from "./ScheduleToday";
 import Link from "next/link";
 import { CLINIC } from "@/lib/clinic";
 import { DOCTOR_WORKDAYS, WEEKDAYS } from "@/lib/doctor-profile";
@@ -10,6 +11,7 @@ export default function DoctorSchedule({ embedded = false }: { embedded?: boolea
         <h2 id="schedule-title" className={embedded ? "text-xl font-semibold text-ink" : "text-2xl font-semibold text-ink md:text-3xl"}>의료진 {CLINIC_PHYSICIAN_COUNT}명 진료 시간표</h2>
         <span className="shrink-0 text-sm font-medium text-primary"><span aria-hidden="true">● </span>진료일</span>
       </div>
+      <ScheduleToday />
       <div className="mt-4 overflow-hidden rounded-xl border border-line bg-card">
         <table className="w-full table-fixed border-collapse text-center text-base text-ink">
           <caption className="sr-only">원장별 정규 진료 요일. 이름을 선택하면 원장 소개로 이동합니다.</caption>

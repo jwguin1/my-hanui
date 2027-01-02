@@ -62,7 +62,7 @@ export default function ExaminationPage() {
       <nav className="mx-auto grid max-w-5xl grid-cols-2 justify-items-center border-b border-line px-5 py-3 text-sm sm:flex sm:justify-center sm:gap-x-6" aria-label="검사 바로가기">
         <a href="#ultrasound" className={linkStyle}>초음파</a>
         <a href="#lab" className={linkStyle}>혈액·소변검사</a>
-        <a href="#preparation" className={linkStyle}>금식·검사 준비</a>
+        <a href="#preparation" className={linkStyle}>검사 전에 밥 먹어도 되나요?</a>
         <a href="#results" className={linkStyle}>비용·결과 문의</a>
       </nav>
       <div className="mx-auto max-w-5xl px-5 py-10 md:py-14">

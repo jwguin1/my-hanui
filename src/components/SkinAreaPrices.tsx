@@ -7,7 +7,7 @@ const areaGuide = `/images/skin/flat-wart-area-guide.webp?v=${posterRevision}`;
 const pricePoster = `/images/skin/flat-wart-prices-20261121.png?v=${posterRevision}`;
 const [face, torso] = FLAT_WART_PRICE_GROUPS;
 
-function AreaDiagram({ area }: { area: "face" | "body" }) {
+export function AreaDiagram({ area }: { area: "face" | "body" }) {
   const portrait = area === "face";
   return (
     <div className="relative overflow-hidden rounded-xl" style={{ aspectRatio: portrait ? "280 / 294" : "1110 / 925" }}>

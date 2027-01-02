@@ -36,14 +36,12 @@ export default async function MediaPage() {
       <PageHeader
         badge="영상·학술활동"
         icon={<PlayerPlay size={15} />}
-        lead="영상으로 만나는"
-        accent="일산한의원"
-        stacked
-        description="통증 진료 영상과 의료진이 직접 참여한 연구·강연"
+        lead="일산한의원 "
+        accent="진료 영상"
       />
 
       <section className="mx-auto max-w-5xl px-5 pt-8">
-        <h2 className="mb-6 font-serif text-2xl font-semibold">한의원에서 촬영한 짧은 영상</h2>
+        <h2 className="sr-only">원내 치료 영상</h2>
         <div className="grid grid-cols-1 items-start gap-7 md:grid-cols-2">
           <ClinicClip name="rooms" /><ClinicClip name="ultrasound" />
         </div>

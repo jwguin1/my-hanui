@@ -1,5 +1,5 @@
 const SIZE = {
-  h1: "text-[32px] md:text-[44px] lg:text-[60px]",
+  h1: "text-[29px] md:text-[38px] lg:text-[44px]",
   h2: "text-[26px] md:text-[40px]",
 };
 
@@ -19,7 +19,7 @@ export default function TwoTone({
 
   return (
     <Tag
-      className={`${SIZE[as]} font-bold leading-[1.3] tracking-[-0.02em] text-ink`}
+      className={`${SIZE[as]} font-serif font-semibold leading-[1.3] tracking-[-0.02em] text-ink`}
     >
       <span className="text-ink">{lead}</span>
       {stacked ? <br /> : null}

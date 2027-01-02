@@ -318,9 +318,9 @@ export default function DoctorPage() {
       <PageHeader
         badge="의료진"
         icon={<Users size={15} />}
-        lead="의료진 "
-        accent="소개"
-        description="아래 시간표에서 원장님 이름을 누르면 담당 진료와 약력을 볼 수 있습니다."
+        lead="원장님별 "
+        accent="진료 요일"
+        description="이름을 누르면 원장님이 주로 보는 질환과 약력이 나옵니다."
       />
 
       <DoctorSchedule />

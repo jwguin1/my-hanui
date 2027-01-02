@@ -86,7 +86,7 @@ export default function ContactPage() {
               <li>이마트 <strong className="text-ink">4·5·6·7층</strong>에 주차하세요.</li>
               <li>엘리베이터로 <strong className="text-ink">3층</strong>에 내려 왼쪽 끝으로 오세요.</li>
             </ol>
-            <Link href="#arrival-photos" className="mt-2 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">입구·접수 데스크 사진 보기 →</Link>
+            <Link href="#arrival-photos" className="mt-2 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">3층 입구와 접수대 사진 보기 →</Link>
           </div>
           <VisitDate initial={koreaToday(now)} />
         </div>
@@ -96,7 +96,7 @@ export default function ContactPage() {
           <Link href="/examination" className="inline-flex min-h-11 items-center">초음파·혈액검사 준비</Link>
           <Link href="#before-visit" className="inline-flex min-h-11 items-center">휴진일 확인</Link>
         </nav>
-        <ClinicPhotoGallery photos={["entrance", "reception"]} title="3층에서 이 간판을 찾으세요" id="arrival-photos" />
+        <ClinicPhotoGallery photos={["entrance", "reception"]} title="3층 엘리베이터에서 내리면 왼쪽 끝입니다" id="arrival-photos" />
         <VisitBooking />
         <div id="from-unjeong" className="mt-6 scroll-mt-24">
           <h2 className="text-xl font-semibold text-ink">파주 운정에서 오시는 길</h2>

@@ -57,22 +57,22 @@ export default function SkinPage() {
     <JsonLd graph={buildGraph({ path: "/skin", name: "피부·레이저 | 일산한의원", description: CATEGORY_META.skin.description, image: "/images/clinic/laser-room.webp", faq: faqEntities(questions), nodes: [list, ...physicianStubs(posts.map(post => post.author)), itemListNode("/skin", "treatments", "피부·레이저 진료", treatments.map(item => ({ url: `${SITE_URL}/skin/${item.slug}`, name: item.title, image: SITE_URL + (item.slug === "hair-removal" ? "/skin/hair-removal/opengraph-image" : item.image) })))] })} />
     <header className="mx-auto max-w-6xl px-5 pb-6 pt-10 sm:px-8 sm:pt-16">
         <Link href="/" className="text-sm text-primary">일산한의원　/　피부미용</Link>
-        <h1 className="mt-3 font-serif text-3xl font-semibold text-ink sm:text-4xl">피부·레이저 진료</h1>
-        <p className="mt-3 leading-7 text-muted">어떤 시술을 받을지 정하지 않고 오셔도 됩니다. 신경 쓰이는 곳만 짚어 주세요.</p>
+        <h1 className="mt-3 font-serif text-3xl font-semibold text-ink sm:text-4xl">어떤 게 신경 쓰이세요?</h1>
+        <p className="mt-3 leading-7 text-muted">점인지 잡티인지 몰라도 괜찮습니다. 아래에서 비슷한 고민을 골라 보세요.</p>
       </header>
       <div className="mx-auto max-w-6xl px-5 pb-12 sm:px-8">
-        <div className="grid gap-7 pb-10 md:grid-cols-2">
+        <div className="grid grid-cols-2 gap-3 pb-10 sm:gap-7">
           {treatments.slice(0,2).map((item, i) => (
-            <div key={item.slug} className="border-b border-line pb-5">
+            <div key={item.slug} className="flex min-w-0 flex-col break-keep border-b border-line pb-5">
               <Link href={`/skin/${item.slug}`} className="group block">
                 <Image src={!i ? "/images/clinic/laser-room.webp" : "/images/skin/analysis-hand.webp"}
                   alt={!i ? "피부 레이저 진료실" : "피부 사진을 가리키는 손과 화면 예시"} width={1280} height={i ? 853 : 960} loading="eager" unoptimized
-                  className="aspect-[2.05] w-full rounded-xl object-cover object-center md:aspect-[1.72]" />
+                  className="aspect-square w-full rounded-lg object-cover object-center md:aspect-[1.62]" />
                 <p className="mt-4 text-sm font-semibold text-primary">{i ? "흑자 · 주근깨 · 홍조" : "점 · 편평사마귀 · 쥐젖"}</p>
-                <h2 className="mt-1 font-serif text-xl font-semibold leading-relaxed text-ink group-hover:underline sm:text-2xl">{i ? "볼에 갈색 반점이 생겼어요" : "눈가에 오돌토돌한 게 만져져요"}</h2>
-                <p className="mt-2 text-base leading-7 text-muted">{i ? item.detail : <>점·편평사마귀·검버섯 기본 제거비는 한 개에 {painWon(FLAT_WART_FACE_PRICES[0].price)}입니다. 돌출점·쥐젖·비립종은 추가 비용 기준을 확인해 주세요.</>}</p>
+                <h2 className="mt-1 font-serif text-lg font-semibold leading-relaxed text-ink group-hover:underline sm:text-2xl">{i ? "볼에 갈색 반점이 생겼어요" : "눈가에 오돌토돌한 게 만져져요"}</h2>
+                <p className="mt-2 text-base leading-7 text-muted">{i ? item.detail : <>점·편평사마귀·검버섯은 한 개에 {painWon(FLAT_WART_FACE_PRICES[0].price)}입니다. 돌출점·쥐젖·비립종은 추가 비용이 들 수 있습니다.</>}</p>
               </Link>
-              <div className="mt-2 flex flex-wrap gap-x-6 text-sm font-semibold text-primary sm:text-base">
+              <div className="mt-auto flex flex-wrap gap-x-6 pt-2 text-sm font-semibold text-primary sm:text-base">
                 <Link className="py-3" href={`/skin/${item.slug}`}>{i ? "색소·홍조 진료" : "잡티 제거"} →</Link>
                 <Link className="py-3 underline underline-offset-4" href={`/skin/${item.slug}#prices`}>{i ? "부위별 비용" : "제거 범위와 추가 비용"}</Link>
               </div>

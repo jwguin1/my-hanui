@@ -21,12 +21,12 @@ export const metadata = pageMetadata({ path: "/herbal", title, description });
 export default function HerbalPage() {
   return <>
     <JsonLd graph={buildGraph({ path: "/herbal", name: title, description, faq: faqEntities([...HERBAL_OVERVIEW_FAQS, ...HERBAL_CARE_FAQS]) })} />
-    <PageHeader badge="일산한의원 · 맞춤 한약" lead="한약을 얼마나" accent="먹어야 할까요?" stacked description="피로·소화·수면 중 가장 불편한 점부터 말씀해 주세요. 무슨 약을 얼마나 드실지, 비용은 얼마인지 처방 전에 설명드립니다." />
+    <PageHeader badge="일산한의원 · 맞춤 한약" lead="한약은 며칠씩 " accent="지어주시나요?" description={`보험한약은 10일분에 본인부담금 ${HERBAL_PRICES.insuredTenDays}, 체질보약은 한 달분 60팩에 ${won(HERBAL_PRICES.oneMonth)}입니다. 얼마나 드실지는 원장님이 진찰한 뒤 말씀드립니다.`} />
     <SectionJumpNav label="한약 안내 목차" items={[["herbal-options", "종류·비용"], ["herbal-visit", "진료 과정"], ["herbal-guide", "조제·복용 관리"], ["questions", "궁금한 질문"], ["related-guides", "함께 읽을 글"]]} />
     <section id="herbal-options" className="scroll-mt-28 px-6 py-12 md:py-16">
       <div className="mx-auto max-w-5xl">
-        <h2 className="font-serif text-2xl font-semibold text-ink md:text-3xl">어떤 한약이 필요한지는 진찰 후 함께 정합니다</h2>
-        <p className="mt-4 text-base leading-8 text-muted">보험한약과 체질보약의 대상과 비용을 먼저 살펴보세요. 진료에서는 현재 증상과 병력, 복용 중인 약을 확인해 처방을 안내합니다.</p>
+        <h2 className="font-serif text-2xl font-semibold text-ink md:text-3xl">보험한약과 보약은 어떻게 다른가요?</h2>
+        <p className="mt-4 text-base leading-8 text-muted">보험한약은 건강보험이 적용되는 질환이 정해져 있습니다. 보약은 비급여입니다.</p>
         <div className="mt-7 grid gap-5 md:grid-cols-2">
           <Link href="/herbal/insurance" className="rounded-2xl border border-line bg-card p-6 hover:border-primary focus-visible:outline-2 focus-visible:outline-primary">
             <h3 className="text-xl font-semibold text-ink">건강보험 한약</h3>
@@ -37,7 +37,7 @@ export default function HerbalPage() {
           <Link href="/herbal/tonic" className="rounded-2xl border border-line bg-card p-6 hover:border-primary focus-visible:outline-2 focus-visible:outline-primary">
             <h3 className="text-xl font-semibold text-ink">체질보약 · 비급여 한약</h3>
             <p className="mt-3 font-semibold text-primary">1개월 · 60팩 · {won(HERBAL_PRICES.oneMonth)}</p>
-            <p className="mt-4 text-base leading-8 text-muted">피로·소화·수면과 몸의 변화를 함께 살핍니다. 체질맞춤보약, 두통·어지럼, 갱년기 등 증상에 맞춰 처방 목적과 복용 기간을 상의합니다.</p>
+            <p className="mt-4 text-base leading-8 text-muted">자고 일어나도 피곤하거나 식사 후에 속이 불편하신가요? 두통이나 어지럼, 갱년기 증상이 있다면 언제부터 불편했는지 말씀해 주세요.</p>
             <span className="mt-5 inline-block font-medium text-primary">증상별 상담과 기간별 비용 →</span>
           </Link>
         </div>

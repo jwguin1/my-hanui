@@ -1,3 +1,4 @@
+import { HAIR_REMOVAL_PRICES, SKIN_CARE_INCLUDED, painWon } from "@/lib/pricing";
 import JsonLd from "@/components/JsonLd";
 import SkinTreatmentLayout, { SkinSection, SkinFaq } from "@/components/SkinTreatmentLayout";
 import { HairRemovalPrices } from "@/components/SkinPrices";
@@ -12,9 +13,23 @@ const description = "일산한의원 엘리멘트 TL 남녀 공통 얼굴 레이
 export const metadata = pageMetadata({path:"/skin/hair-removal",title:"일산 얼굴·수염 제모 | 엘리멘트 TL 가격·횟수·관리",description,routeOgImage:true});
 export default function HairRemovalPage(){return <><JsonLd graph={buildGraph({path:"/skin/hair-removal",name:"얼굴·수염 레이저 제모 – 일산한의원",description,faq:faqEntities([...HAIR_REMOVAL_FAQS])})}/><SkinTreatmentLayout kind="hair-removal" title="얼굴·수염 레이저 제모" description="인중과 앞턱만 제모할까요, 얼굴 전체를 할까요? 남녀 모두 같은 가격으로 엘리멘트 TL 레이저를 사용합니다.">
   <SkinSection id="overview" title="인중·앞턱과 얼굴 전체의 차이">
-    <p className="text-xl font-bold text-ink">얼굴전체 1회 <strong className="text-3xl">4.4만원</strong></p><p>케어 포함 구성 · 마취·비타민 쿨링팩·LED 포함</p>
-    <p>레이저 제모는 털의 멜라닌에 흡수된 빛을 열로 바꾸어 모낭에 작용하는 시술입니다. 일산한의원에서는 엘리멘트 TL을 사용하고, 털의 굵기와 밀도·피부색을 확인해 시술 설정을 정합니다.</p>
-    <div className="grid gap-4 sm:grid-cols-2"><div className="rounded-2xl border border-line bg-white p-6"><h3 className="text-xl font-bold text-ink">인중＋앞턱</h3><p className="mt-3">입 주변과 턱 앞쪽처럼 눈에 잘 띄는 털을 집중해서 관리하고 싶을 때 선택합니다.</p></div><div className="rounded-2xl border border-line bg-white p-6"><h3 className="text-xl font-bold text-ink">얼굴전체</h3><p className="mt-3">여러 부위에 걸쳐 수염이나 잔털이 신경 쓰일 때 선택합니다. 이마를 제외한 얼굴 범위를 상담에서 확인합니다.</p></div></div>
+    <div className="grid grid-cols-2 gap-3">
+      {[false,true].map(full => {
+        const rows = HAIR_REMOVAL_PRICES.filter(row => row.area === (full ? "얼굴전체" : "인중＋앞턱"));
+        return <div key={rows[0].area} className="rounded-xl bg-surface p-3 sm:p-6">
+          <svg aria-hidden="true" viewBox="0 0 120 130" className="mx-auto mb-2 w-24">
+            <path d="M20 46C18 6 102 6 100 46L97 81Q91 105 60 117Q29 105 23 81Z" fill="#fbefe4" stroke="#87614b" strokeWidth="1.5"/>
+            <path d={full?"M21 47H99L96 81Q90 104 60 116Q30 104 24 81Z":"M41 78Q60 74 79 78L79 86H41ZM39 99H81Q73 112 60 114Q47 112 39 99Z"} fill="#e6ac80"/>
+            <path d="M31 57Q39 52 47 57M73 57Q81 52 89 57M60 60L57 71L62 72M50 90Q60 94 70 90" fill="none" stroke="#80543c" strokeWidth="2" strokeLinecap="round"/>
+          </svg>
+          <h3 className="text-center text-lg font-bold text-ink">{full?"얼굴 전체":"인중과 앞턱"}</h3>
+          <p className="my-3 text-center text-sm">{full?"이마를 제외한 얼굴":"인중과 턱 앞부분"}</p>
+          {rows.map(row => <p key={row.option} className="flex flex-wrap justify-between gap-x-2 border-t border-line py-2 text-sm">{row.option} 1회 <strong>{painWon(row.single)}</strong></p>)}
+        </div>;
+      })}
+    </div>
+    <p>케어를 선택하시면 {SKIN_CARE_INCLUDED}입니다. 실제 제모 부위는 진료 때 확인합니다.</p>
+    <p>일산한의원에서는 엘리멘트 TL을 사용합니다. 원장님이 털의 굵기와 밀도, 피부색을 보고 레이저 강도를 정합니다.</p>
   </SkinSection>
   <SkinSection id="prices" title="부위와 케어를 선택하세요"><HairRemovalPrices/></SkinSection>
   <SkinSection id="visit" title="예약 전, 이 세 가지만 준비하세요">

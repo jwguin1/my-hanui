@@ -43,8 +43,30 @@ const visits = [
     body: "신분증을 챙겨 오세요. 데스크에 보험사 이름과 대인 사고 접수번호를 알려주시면 보험사에서 부담하는 치료비 범위를 확인해 드립니다." },
   { name: "통증진료", image: "/images/clinic/ultrasound-room.webp", href: "/pain", cost: "/pricing#pain", price: "치료별 비용",
     title: "침이랑 물리치료만 받아도 되나요?",
-    body: "네. 침과 물리치료로 편해지면 다른 치료를 더하지 않아도 됩니다. 여전히 아픈 동작이 있다면 원장님이 다시 진찰하고 추나나 약침이 필요한지 설명해 드립니다." },
+    body: "네. 침과 물리치료로 편해지면 다른 치료를 더하지 않아도 됩니다. 움직일 때 계속 아프면 원장님이 다시 진찰하고 추나나 약침이 필요한지 설명해 드립니다." },
 ];
+
+export function CareShortcuts() {
+  return <nav aria-label="진료별 질문과 비용" className={styles.shortcuts}>
+    {visits.map(({ name, href }, i) => <a key={href} href={href} onClick={event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const field = document.getElementById("field-" + i);
+      if (!field) return;
+      event.preventDefault();
+      field.click();
+      field.focus({preventScroll: true});
+      requestAnimationFrame(() => {
+        const answer = document.getElementById("answer-" + i);
+        const top = document.getElementById("treatment-guide");
+        if (!answer || !top) return;
+        const space = document.querySelector("[data-mobile-consultation]")?.getBoundingClientRect().height || 0;
+        const y = Math.max(top.getBoundingClientRect().top - 84, Math.min(
+          field.getBoundingClientRect().top - 102, answer.getBoundingClientRect().bottom - innerHeight + space + 18));
+        window.scrollBy({top:y,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
+      });
+    }}>{name}<span aria-hidden="true">↓</span></a>)}
+  </nav>;
+}
 
 export function CareSelector({ children }: { children: React.ReactNode }) {
   const [choice, setChoice] = useState(0);
