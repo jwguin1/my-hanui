@@ -45,7 +45,7 @@ import { LOCAL_BLOCKS, localFaqEntities } from "@/lib/local-blocks";
 
 export const metadata: Metadata = pageMetadata({
   path: "/pain/chronic",
-  title: "일산 추나·초음파약침 | 오십견·디스크·협착증",
+  title: "일산 만성 통증 진료 | 오십견·디스크·협착증",
   description:
     "고양시 일산한의원. 석회성건염·오십견·무릎관절염·디스크로 계속 아플 때 움직임과 기존 영상을 살피고, 근골격계 초음파와 침·추나·약침을 증상에 맞춰 선택합니다. 비용 전 항목 공개. 이마트 풍산점 3층.",
   routeOgImage: true,
@@ -86,7 +86,7 @@ const QUESTIONS = [
   },
   {
     quote: "비용이 얼마나 나올지 몰라 걱정돼요",
-    answer: "침·물리치료, 추나, 비급여 약침의 비용을 아래 표에서 나눠 보실 수 있습니다. 첫날에는 권하는 치료와 그날 내실 금액을 먼저 말씀드립니다.",
+    answer: "침·물리치료, 추나, 비급여 약침의 비용을 아래 표에서 나눠 보실 수 있습니다. 첫날에는 필요한 치료와 그날 내실 금액을 먼저 설명해 드립니다.",
   },
   {
     quote: "나이 때문이라던데요",

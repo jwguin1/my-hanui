@@ -19,6 +19,15 @@ export default function PainVisitSteps() {
     <ol className="mt-6 grid gap-3 sm:grid-cols-2">
       {steps.map((s, i) => <li key={s.title} className="rounded-xl border border-line bg-white p-5"><p className="text-sm font-semibold text-primary">0{i + 1}</p><h3 className="mt-2 text-lg font-semibold leading-relaxed text-ink">{s.title}</h3><p className="mt-3 text-base leading-relaxed text-muted">{s.text}</p></li>)}
     </ol>
+    <section className="my-7 border-y border-line py-6 text-base leading-7 text-ink">
+      <h3 className="text-xl font-semibold">침과 물리치료를 받은 뒤에는요?</h3>
+      <p className="mt-3">고개를 돌리거나 의자에서 일어날 때 얼마나 편해졌는지 살펴보세요. 움직임이 편해지면 원장님과 치료 간격을 늘리거나 마무리할 시점을 상의합니다.</p>
+      <p className="mt-3">불편이 남아 있으면 원장님이 다시 진찰합니다. 관절이 잘 움직이지 않으면 추나치료를, 특정 힘줄을 쓸 때 통증이 남으면 초음파로 살펴 약침치료가 도움이 될지 설명해 드립니다.</p>
+      <div className="mt-2 flex flex-wrap gap-x-5 font-semibold text-primary">
+        <Link className="py-3 hover:underline" href="/pain/chuna">추나치료 알아보기 →</Link>
+        <Link className="py-3 hover:underline" href="/pain/pharmacopuncture">초음파 유도하 약침치료 알아보기 →</Link>
+      </div>
+    </section>
     <div id="physical-therapy" className="mt-8 scroll-mt-24 rounded-2xl border border-line bg-white p-5 md:p-6">
       <h3 className="text-xl font-semibold text-ink">추가 물리치료실, 이렇게 이용하세요</h3>
       <p className="mt-3 text-base font-semibold leading-relaxed text-primary">기본 보험진료를 받으신 분은 이용하실 수 있습니다.</p>

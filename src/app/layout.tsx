@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { HOME_DESCRIPTION } from "@/lib/clinic";
+import { HOME_TITLE, HOME_DESCRIPTION } from "@/lib/clinic";
 import { SITE_VERIFICATION } from "@/lib/site-verification";
 import "./globals.css";
 import SiteHeader from "@/components/SiteHeader";
@@ -12,7 +12,7 @@ const SITE_URL = "https://www.ilsanhan.com";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "일산한의원 | 이마트풍산점 – 고양시 일산 한의원",
+    default: HOME_TITLE,
     template: "%s | 일산한의원",
   },
   description: HOME_DESCRIPTION,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     locale: "ko_KR",
     url: SITE_URL,
     siteName: "일산한의원",
-    title: "일산한의원 | 이마트풍산점 – 고양시 일산 한의원",
+    title: HOME_TITLE,
     description: HOME_DESCRIPTION,
     // 실제 파일 치수와 일치시킬 것 (public/og-image.jpg = 1200x630).
     // 하위 페이지는 openGraph 를 선언하는 순간 이 images 를 상속받지 못하므로

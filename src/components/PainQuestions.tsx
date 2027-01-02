@@ -3,8 +3,8 @@ import ConsultationActions from "@/components/ConsultationActions";
 import { type LocalBlogPost, getAllPosts } from "@/lib/blog-local";
 import suggestions from "@/lib/pain-related.json";
 import { PAIN_GROUP_IDS, PAIN_GROUP_ORDER } from "@/lib/pain-groups";
-import { PAIN_PRICES, PAIN_INSURANCE_NOTE, PHARMACOPUNCTURE_NOTE } from "@/lib/pricing";
 import { postPath } from "@/lib/slug";
+import { DOCTOR_SLUGS } from "@/lib/schema";
 import PostContent from "./PostContent";
 
 const groups = PAIN_GROUP_ORDER.filter(name => !["accident", "care", "daily", "jaw", "sleepcare", "treatment"].includes(PAIN_GROUP_IDS[name]));
@@ -30,6 +30,8 @@ export function PainTopics() {
       <a href="#sleepcare" className={green+" py-2"}>수면과 통증</a>
       <a href="#treatment" className={green+" py-2"}>검사와 치료</a>
       <a href="#accident" className={green+" py-2"}>교통사고</a>
+      <Link href="/pain/chuna" className={green+" py-2"}>추나치료</Link>
+      <Link href="/pain/pharmacopuncture" className={green+" py-2"}>초음파 유도하 약침치료</Link>
       <a href="#pain-visit" className={green+" py-2"}>검사와 진료비</a>
     </div>
   </section>;
@@ -37,45 +39,57 @@ export function PainTopics() {
 
 export const painConsultation = "문자로 안내받은 다음 진료일에 달라진 점이나 여전히 불편한 점을 말씀해 주세요. 그전에 궁금한 점은 카카오톡으로 남겨 주세요. 진료시간에 담당 원장님과 상담하실 수 있도록 연결해 드릴게요.";
 
-export function PainCare() {
-  const p = PAIN_PRICES;
-  const won = (n:number) => n.toLocaleString("ko-KR")+"원";
-  return <div id="pain-visit" className="mx-auto my-7 max-w-3xl scroll-mt-28 rounded-2xl bg-[#eff6f2] p-5 text-base leading-7 text-ink sm:p-7">
-    <h2 className="text-xl font-bold">진료받은 원장님께 편하게 물어봐 주세요</h2>
-    <p className="mt-2">원장님이 직접 진찰하고 진단합니다. 필요하면 원내에서 초음파나 혈액검사를 하고, 추가 검사가 필요한지도 설명해 드립니다.</p>
-    <p className="mt-2">{painConsultation}</p>
-    <ConsultationActions kakaoLabel="카카오톡으로 원장님 상담 요청" className="my-3" />
-    <details className="mt-3 border-t border-[#ceded7]">
-      <summary className="cursor-pointer py-3 font-semibold">어떤 검사를 받을 수 있나요?</summary>
-      <p>힘줄이나 관절이 아프면 움직임과 힘, 감각을 확인하고 필요한 경우 초음파 화면을 함께 보며 설명합니다.</p>
-      <p className="mt-2">여러 관절이 붓고 아침마다 뻣뻣할 때는 혈액검사가, 두근거림이나 어지럼이 반복될 때는 자율신경계 검사가 필요할 수 있습니다. MRI 등 추가 검사가 필요하면 원장님이 이유와 검사 방법을 안내해 드립니다.</p>
-      <Link href="/pain/초음파-정상인데-통증" className={green+" mt-2 inline-block"}>초음파는 정상인데 왜 아플까요?</Link>
-    </details>
-    <details className="border-t border-[#ceded7]">
-      <summary className="cursor-pointer py-3 font-semibold">잘 낫지 않으면 다음에는 뭘 하나요?</summary>
-      <p>지난번에 불편했던 동작이 얼마나 편해졌는지 확인합니다. 통증이 그대로라면 처음 진찰했을 때와 달라진 점이 있는지 다시 짚어 봐요. 약침이 필요하다면 초음파로 바늘 끝을 보며 소염약침이나 재생약침(PDRN)을 놓기도 합니다.</p>
-      <p className="mt-2">관절 움직임이 불편해 추나치료를 할 때는 체외충격파도 함께 진행해요. 근육 통증이 오래가면 가느다란 흡수성 실을 넣는 매선치료가 적합한지도 살펴봅니다. 일상생활이 편해졌다면 치료 간격을 늘리거나 마무리할 수 있어요.</p>
-      <div className="mt-2 flex flex-wrap gap-x-5">
-        <Link href="/pain/일반-침치료만-받아도" className={green+" py-2"}>일반 침치료만 받아도 될까요?</Link>
-        <Link href="/pain/소염약침-재생약침-차이" className={green+" py-2"}>소염약침과 재생약침의 차이</Link>
-      </div>
-      <p className="mt-2">침·약침·매선 후에는 멍이나 통증이 생길 수 있고 감염이나 알레르기 반응이 나타날 수 있습니다. 복용 중인 약이나 알레르기가 있다면 치료 전에 알려 주세요.</p>
-    </details>
-    <details className="border-y border-[#ceded7]">
-      <summary className="cursor-pointer py-3 font-semibold">추나와 약침은 얼마인가요?</summary>
-      <p>건강보험 진료를 중심으로 치료합니다. 추나치료와 함께 받는 체외충격파는 비용을 따로 받지 않습니다.</p>
-      <dl className="my-3">
-        {[["단순추나",p.simpleChuna],["복잡추나",p.complexChuna],["소염약침·봉침 각",p.dextrose],["재생약침(PDRN)·태반약침 각",p.pdrn]].map(([s,n])=>
-          <div key={s} className="flex justify-between gap-3 border-t border-[#ceded7] py-2"><dt>{s}</dt><dd className="shrink-0 font-semibold">{won(Number(n))}</dd></div>)}
-      </dl>
-      <p className="text-sm leading-6">추나는 {PAIN_INSURANCE_NOTE} 약침은 {PHARMACOPUNCTURE_NOTE}</p>
-    </details>
-    <div className="flex flex-wrap gap-x-5">
-      <Link href="/pricing#pain" className={green+" py-3"}>진료비 안내</Link>
-      <Link href="/pain/acute#visit-guide" className={green+" py-3"}>처음 오시는 분</Link>
-      <Link href="/pain/chronic" className={green+" py-3"}>오래된 통증 진료</Link>
+// 글별로 확인할 생활 동작이 다르면 부위별 안내보다 우선한다.
+const questionProgress: Record<string, string> = {
+  "허리디스크-수술안하고": "쉬지 않고 걷는 거리와 다리에 힘이 들어가는 정도가 어떻게 달라졌는지",
+  "다리만-저릴때-허리디스크": "저림이 종아리까지인지 발끝까지인지, 앉을 때와 걸을 때 언제 심해지는지",
+  "허리디스크-침치료-원리": "치료 뒤 다리가 다시 저리기까지 얼마나 걸렸고 어떤 자세에서 시작됐는지",
+  "목통증-추나-약침": "뒤를 돌아볼 때 어느 쪽이 덜 돌아가는지, 팔이나 손까지 저린지",
+  "어깨-약침-추나": "머리를 감을 때와 등 뒤로 손을 뻗을 때 어느 동작이 더 편해졌는지",
+  "소염약침-재생약침-차이": "치료 전 가장 아팠던 동작이 얼마나 편해졌고 그 변화가 며칠 이어졌는지",
+  "추나-체외충격파-같이": "치료 뒤 관절을 움직일 수 있는 범위와 힘을 쓸 때의 통증이 각각 어떻게 변했는지",
+  "추나후-뻐근함": "뻐근함이 시작된 시간과 가볍게 걸은 뒤 불편이 줄었는지",
+  "무릎-약침-추나": "계단을 내려갈 때와 의자에서 일어날 때 어느 쪽 무릎이 더 불편한지",
+  "약침-맞은자리-붓기": "약침을 맞은 뒤 언제부터 부었고 붓는 범위가 어떻게 달라졌는지",
+};
+
+const progress: Record<string, string> = {
+  neck: "고개를 돌릴 때의 불편과 손이 저린 시간이 달라졌는지",
+  shoulder: "옷을 입을 때 팔이 어디까지 올라가는지, 자다가 어깨 때문에 깨는지",
+  elbow: "컵을 들거나 수건을 짤 때 통증이 줄었는지",
+  hand: "물건을 쥐는 힘이나 손가락이 저린 시간이 달라졌는지",
+  back: "의자에서 일어날 때나 걸을 때 허리와 다리가 얼마나 편해졌는지",
+  hip: "신발을 신거나 첫발을 내디딜 때 어떤 느낌인지",
+  knee: "계단을 내려갈 때나 앉았다 일어설 때 무릎이 덜 아픈지",
+  ankle: "평지를 걷거나 방향을 바꿀 때 발목이 얼마나 편한지",
+  care: "치료한 부위의 통증이나 붓기가 어떻게 달라졌는지",
+  daily: "일하거나 운동할 때 어떤 동작이 아직 불편한지",
+  jaw: "입을 벌리거나 씹을 때의 불편, 두통이 생기는 시간이 달라졌는지",
+  sleepcare: "밤에 통증 때문에 깨는 횟수와 아침 뻣뻣함이 줄었는지",
+  treatment: "치료 전후에 같은 동작을 할 때 얼마나 편해졌는지",
+};
+
+export function PainCare({ group, slug = "" }: { group?: string; slug?: string }) {
+  const id = group && PAIN_GROUP_IDS[group];
+  const change = questionProgress[slug] ?? (id && progress[id]);
+  const chuna = /추나|디스크|협착|척추|거북목|체외충격파|일반-침치료|물리치료/.test(slug);
+  const injection = /약침|봉침|힘줄|초음파|염좌|일반-침치료|물리치료/.test(slug);
+  return <aside id="pain-visit" className="mx-auto my-7 max-w-3xl scroll-mt-28 rounded-2xl bg-[#eff6f2] p-5 text-base leading-7 text-ink sm:p-7">
+    <h2 className="text-xl font-bold">{group ? "다음 진료 때 알려주세요" : "처음 진료를 받으시나요?"}</h2>
+    <p className="mt-2">{change
+      ? change + " 진료받은 원장님께 말씀해 주세요. 다음 진료일은 안내받은 문자에서 확인하세요."
+      : "원장님이 직접 진찰하고 진단합니다. 필요한 경우 원내 초음파나 혈액검사를 하고, 추가 검사가 필요한지도 설명해 드립니다."}</p>
+    <div className="my-2 flex flex-wrap gap-x-5">
+      {(!group || chuna) && <Link href="/pain/chuna" className={green+" py-2"}>추나치료와 비용</Link>}
+      {(!group || injection) && <Link href="/pain/pharmacopuncture" className={green+" py-2"}>초음파 유도하 약침치료와 비용</Link>}
+      <Link href="/pain/acute#visit-guide" className={green+" py-2"}>침·물리치료 과정</Link>
+      <Link href="/pricing#pain" className={green+" py-2"}>진료비 안내</Link>
+      {!group && <Link href="/pain/chronic" className={green+" py-2"}>오래된 통증 진료</Link>}
+      {id === "treatment" && <Link href="/examination" className={green+" py-2"}>원내 검사 안내</Link>}
     </div>
-  </div>;
+    <p className="text-[15px]">카카오톡으로 문의하시면 진료시간에 담당 원장님과 상담을 연결해 드립니다.</p>
+    <ConsultationActions kakaoLabel="카카오톡으로 원장님 상담 요청" className="mt-3" />
+  </aside>;
 }
 
 export function PainQuestion({post, group}: {post: LocalBlogPost; group: string}) {
@@ -89,7 +103,10 @@ export function PainQuestion({post, group}: {post: LocalBlogPost; group: string}
     <article className="mt-5 text-[17px] leading-[1.85] [&_h2]:mt-8 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-[#155449] [&_p]:mt-3 [&>p:first-child]:text-[19px] [&>p:first-child]:font-semibold [&>p:first-child]:text-[#155449] [&_a]:font-semibold [&_a]:text-[#155449] [&_a]:underline [&_a]:underline-offset-4 [&_ol]:ml-6 [&_ol]:list-decimal [&_blockquote]:mt-6 [&_blockquote]:rounded-xl [&_blockquote]:bg-orange-50 [&_blockquote]:px-4 [&_blockquote]:py-3 [&_blockquote]:text-base [&_blockquote]:text-orange-950 [&_blockquote_p]:!mt-0">
       <PostContent markdown={post.content} headingAnchors />
     </article>
-    {!urgent && <PainCare/>}
+    {post.author && <p className="mt-5 text-sm text-muted">
+      <Link href={DOCTOR_SLUGS[post.author] ? `/doctor#${DOCTOR_SLUGS[post.author]}` : "/doctor"} className={green}>작성 {post.author} 한의사</Link> · 작성일 <time dateTime={post.date}>{post.date}</time>
+    </p>}
+    {!urgent && <PainCare group={group} slug={post.slug} />}
     <h2 className="mt-10 text-xl font-bold">함께 보면 좋은 질문</h2>
     {related.map(p => <Link key={p.slug} href={postPath("pain",p.slug)} className="block border-b border-line py-4 text-[17px] font-medium hover:underline">{p.title} ›</Link>)}
     <Link className={green+" mt-5 inline-block py-2"} href="/pain">다른 부위 질문 보기</Link>

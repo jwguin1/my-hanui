@@ -22,7 +22,7 @@ import { CATEGORY_META } from "@/lib/categories";
 import { postImagePath } from "@/lib/og-image";
 import { postPath } from "@/lib/slug";
 import JsonLd from "@/components/JsonLd";
-import { articleNode, buildGraph, faqEntities, physicianStub } from "@/lib/schema";
+import { DOCTOR_SLUGS, articleNode, buildGraph, faqEntities, physicianStub } from "@/lib/schema";
 import { parsePostFaq } from "@/lib/post-faq";
 
 const SITE_URL = "https://www.ilsanhan.com";
@@ -128,7 +128,7 @@ export default function CategoryPostPage({
           </h1>
           <div className="mt-4 flex flex-wrap items-center gap-4 text-[0.8rem] text-muted">
             <time dateTime={toISO8601KST(post.updated ?? post.date)}>{post.updated ? "최종 업데이트 " : ""}{formatDate(post.updated ?? post.date)}</time>
-            <Link href={post.author ? "/doctor" : "/about"} className="underline underline-offset-4">{post.author ? `작성 ${post.author} 한의사` : "일산한의원 건강정보"}</Link>
+            <Link href={post.author ? (DOCTOR_SLUGS[post.author] ? `/doctor#${DOCTOR_SLUGS[post.author]}` : "/doctor") : "/about"} className="underline underline-offset-4">{post.author ? `작성 ${post.author} 한의사` : "일산한의원 건강정보"}</Link>
             {post.tags.length > 0 && (
               <div className="flex flex-wrap gap-2">
                 {post.tags.map((tag) => (

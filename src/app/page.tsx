@@ -28,7 +28,7 @@ import {
   CLINIC_HOURS_WEEKDAY,
   CLINIC_HOURS_WEEKEND,
   CLINIC_WEEKEND_HOLIDAY_LABEL,
-  HOME_DESCRIPTION,
+  HOME_TITLE, HOME_DESCRIPTION,
 } from "@/lib/clinic";
 import JsonLd from "@/components/JsonLd";
 import {
@@ -119,7 +119,7 @@ export default async function Home() {
 
   const graph = buildGraph({
     path: "/",
-    name: "일산한의원 | 이마트풍산점 – 고양시 일산 한의원",
+    name: HOME_TITLE,
     description: HOME_DESCRIPTION,
     image: CAROUSEL_TARGETS.doctor.hero.src,
     faq: faqEntities(FAQS),

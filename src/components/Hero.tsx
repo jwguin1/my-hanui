@@ -16,12 +16,12 @@ const VISIT_LINKS = [
 ];
 
 const QUICK_LINKS = [
-  { label: "통증치료", href: "/pain", Icon: Spine },
+  { label: "피부·레이저", href: "/skin", Icon: Scan },
+  { label: "다이어트", href: "/diet/program", Icon: Activity },
   { label: "교통사고", href: "/accident", Icon: BodyScan },
+  { label: "통증 질문 모음", href: "/pain", Icon: Spine },
   { label: "보험한약", href: "/herbal/insurance", Icon: ListCheck },
   { label: "체질보약", href: "/herbal/tonic", Icon: Soup },
-  { label: "일산감비환", href: "/diet/program", Icon: Activity },
-  { label: "피부·레이저", href: "/skin", Icon: Scan },
   { label: "방문진료", href: "/home-visit", Icon: MapPin },
   { label: "오늘의 한약", href: "/herbs", Icon: Herb },
 ];
@@ -43,9 +43,14 @@ export default function Hero() {
             </h1>
             <p className="mt-5 text-base leading-[1.65] text-muted md:mt-6 md:text-lg">
               저희가 자주 드리는 말씀입니다.<br />
-              <strong className="font-semibold text-ink">필요한 치료만, 충분히 설명하고 권합니다.</strong>
+              <strong className="font-semibold text-ink">필요한 치료만, 충분히 설명하고 안내해드립니다.</strong>
             </p>
-            <p className="mt-2 text-base leading-relaxed text-muted">통증·다이어트·피부 미용·기능성 소화불량을 진료합니다.</p>
+            <p className="mt-3 break-keep text-base leading-7 text-muted">
+              <Link className="font-semibold text-primary hover:underline" href="/skin">피부·미용</Link>과{" "}
+              <Link className="font-semibold text-primary hover:underline" href="/diet/program">다이어트</Link> 진료,{" "}
+              <Link className="font-semibold text-primary hover:underline" href="/accident">교통사고 접수</Link>와{" "}
+              <Link className="font-semibold text-primary hover:underline" href="/pain/acute#visit-guide">침·물리치료</Link> 과정을 확인하세요.
+            </p>
             <nav aria-label="진료시간과 방문 안내" className="mt-5 border-y border-line py-3">
               <ul className="grid grid-cols-2 gap-y-2 min-[365px]:grid-cols-4 md:grid-cols-2 lg:grid-cols-4">
                 {VISIT_LINKS.map(({ label, value, href }) => (
@@ -62,7 +67,8 @@ export default function Hero() {
               <Link href="/examination" className="inline-flex min-h-11 items-center gap-1.5 hover:underline">
                 <HeartMonitor size={17} />초음파·혈액·소변검사 →
               </Link>
-              <Link href="/skin" className="inline-flex min-h-11 items-center hover:underline">피부 정밀분석 →</Link>
+              <Link href="/pain/chuna" className="inline-flex min-h-11 items-center hover:underline">추나치료 →</Link>
+              <Link href="/pain/pharmacopuncture" className="inline-flex min-h-11 items-center hover:underline">초음파 유도하 약침 →</Link>
             </div>
             <div className="mt-2 flex flex-wrap items-center gap-2">
               <PillButton href={CLINIC.kakaoHref} variant="kakao" icon={<MessageCircle size={17} />} className="!px-4 max-lg:!hidden">카카오톡 상담</PillButton>

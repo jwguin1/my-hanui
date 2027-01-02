@@ -276,6 +276,8 @@ function listPaths() {
     "/pain",
     "/pain/acute",
     "/pain/chronic",
+    "/pain/chuna",
+    "/pain/pharmacopuncture",
     "/accident",
     "/internal/dyspepsia",
     "/herbal/insurance", "/herbal/tonic",

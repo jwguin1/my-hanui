@@ -9,6 +9,7 @@ import {
   getPostBySlug,
   toISO8601KST,
 } from "@/lib/blog-local";
+import { PAIN_PRICES, painWon } from "@/lib/pricing";
 import PostContent from "@/components/PostContent";
 import { FocusReadings } from "@/components/FocusGuides";
 import { postFocus } from "@/lib/focus-guides";
@@ -162,6 +163,12 @@ export default async function BlogPostPage({
       <section className="section-padding">
         <ArticleContents headings={headings} />
         <article className="prose-custom mx-auto max-w-3xl">
+          {post.id === "disease-chuna" && (
+            <p className="mb-5 rounded-xl bg-surface p-4 text-ink">
+              건강보험 적용 후 단순추나 {painWon(PAIN_PRICES.simpleChuna)}, 복잡추나 {painWon(PAIN_PRICES.complexChuna)}입니다. 기본 진료비가 포함됩니다.{" "}
+              <Link href="/pain/chuna#prices" className="font-semibold text-primary underline">추나치료 과정과 비용 보기</Link>
+            </p>
+          )}
           <PostContent markdown={linkedContent} headingAnchors />
         </article>
       </section>

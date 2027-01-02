@@ -3,6 +3,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import assert from "node:assert/strict";
 import matter from "gray-matter";
 import { PAIN_GROUP_ORDER, PAIN_GROUP_POSTS, PAIN_GROUP_IDS } from "../src/lib/pain-groups.ts";
+import { PAIN_PRICES, painWon } from "../src/lib/pricing.ts";
 import { postPath } from "../src/lib/slug.ts";
 
 const json = path => JSON.parse(readFileSync(path, "utf8"));
@@ -86,7 +87,7 @@ if(process.env.BASE){
     assert(!screen.includes("tel:119") && !screen.includes("개별 진단을 대신"), key);
     for(const n of related[key])assert(screen.includes("/pain/"+n),n);
     if(!["손에-힘이-빠질때","다리힘-발끝이-끌릴때"].includes(key)){
-      for(const match of ["tel:031-976-7706","pf.kakao.com/_eXXun/chat","/pricing#pain","28,400원","50,800원","30,000원","60,000원"])assert(screen.includes(match),key+" "+match);
+      for(const match of ["tel:031-976-7706","pf.kakao.com/_eXXun/chat","/pricing#pain","/pain/acute#visit-guide","문자에서 확인하세요"])assert(screen.includes(match),key+" "+match);
     }
     for(const [,path] of items.get(key).content.matchAll(/!\[.*?\]\((.*?)\)/g)) assert(screen.includes(path),path);
   };
@@ -99,6 +100,28 @@ if(process.env.BASE){
     const html=readable(await (await get(postPath("pain",slug))).text());
     assert(html.includes("/images/pain-guide/daily-"),slug);
   }
+  // 상세 가격은 치료별 대표 페이지와 진료비에서 같은 정본으로 검증한다.
+  const fees = [
+    ["/pain/chuna", [PAIN_PRICES.simpleChuna, PAIN_PRICES.complexChuna]],
+    ["/pain/pharmacopuncture", [PAIN_PRICES.dextrose, PAIN_PRICES.pdrn]],
+  ];
+  const main = async path => readable(await (await get(path)).text()).split("<main")[1];
+  const pricing = await main("/pricing");
+  for(const [path, amounts] of fees){
+    const body = await main(path);
+    for(const n of amounts){
+      assert(body.includes(painWon(n)) && pricing.includes(painWon(n)), path+" "+n);
+    }
+    for(const target of ['id="prices"', '/doctor#weekly-schedule', '/contact#visit-date', '/pricing#pain']){
+      assert(body.includes(target), path+" "+target);
+    }
+    for(const source of ["/", "/pain", ...linked, "/treatment", "/accident", "/pricing", "/pain/일반-침치료만-받아도", "/pain/목통증-추나-약침"]){
+      assert((await main(source)).includes('href="'+path+'"'), source+" → "+path);
+    }
+  }
+  const crash = await main("/accident");
+  for(const term of ["대인 사고 접수번호","신분증","지급보증","19:30","15:30","바로 119에 연락하세요"])assert(crash.includes(term),term);
+  assert(!crash.includes("치료와 네.") && !crash.includes(">0원<"));
   for(const [code,slug] of Object.entries(shortcuts)) {
     const response=await get("/go/"+code);
     assert.equal(decodeURI(new URL(response.url).pathname),"/pain/"+slug);

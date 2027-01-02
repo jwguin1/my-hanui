@@ -11,12 +11,12 @@ export const PAIN_PRICE_FAQS = [
   {
     q: "단순추나와 복잡추나 비용은 각각 얼마인가요?",
     a: `단순추나는 ${painWon(PAIN_PRICES.simpleChuna)}, 복잡추나는 ${painWon(PAIN_PRICES.complexChuna)}입니다. 건강보험 적용 후 본인부담금이며, 기본 진료비가 포함된 금액입니다.`,
-    href: "/pain/chronic#prices", linkLabel: "추나 치료와 비용 보기",
+    href: "/pain/chuna#prices", linkLabel: "추나 치료와 비용 보기",
   },
   {
     q: "초음파 유도 약침은 종류별로 얼마인가요?",
     a: `초음파 유도 약침은 기본 통원약침(포도당 5%) ${painWon(PAIN_PRICES.dextrose)}, PDRN 약침 ${painWon(PAIN_PRICES.pdrn)}입니다. ${PHARMACOPUNCTURE_NOTE}`,
-    href: "/pain/chronic#prices", linkLabel: "초음파 유도 약침 안내",
+    href: "/pain/pharmacopuncture#prices", linkLabel: "초음파 유도 약침 안내",
   },
 ];
 

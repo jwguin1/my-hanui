@@ -153,7 +153,7 @@ test("예약어를 거부한다 — 전역과 카테고리별 둘 다", () => {
   );
   // 다른 카테고리에서는 예약어가 아니다
   assert.deepEqual(validateSlug("acute", { category: "diet" }), []);
-  assert.deepEqual(RESERVED_BY_CATEGORY.pain, ["acute", "chronic"]);
+  assert.deepEqual(RESERVED_BY_CATEGORY.pain, ["acute", "chronic", "chuna", "pharmacopuncture"]);
 });
 
 test("중복이면 실패시킨다 — 자동으로 번호를 붙이지 않는다", () => {

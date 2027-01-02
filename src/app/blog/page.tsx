@@ -33,6 +33,16 @@ export default function BlogArchivePage() {
     { path: "/pricing", label: "가격 비용 건강보험 추나 약침", group: "비용·방문 안내", faqs: PRICING_VISIT_FAQS },
   ];
   const directory: QuestionEntry[] = [
+    {
+      title: "추나치료는 언제 받고 비용은 얼마인가요?", group: "통증",
+      description: "움직임을 살피는 과정과 건강보험 적용 후 단순추나·복잡추나 비용을 확인하세요.",
+      href: "/pain/chuna", keywords: "추나요법 체외충격파 허리디스크 목 통증 건강보험",
+    },
+    {
+      title: "초음파 유도하 약침치료는 어떻게 하나요?", group: "통증",
+      description: "초음파로 치료 부위를 확인하는 과정과 약침 종류별 비용, 주의사항을 안내합니다.",
+      href: "/pain/pharmacopuncture", keywords: "초음파 약침 소염약침 재생약침 PDRN 봉침 태반약침",
+    },
     ...serviceQuestions.map(({ path, label, faqs, group }) => ({
       title: faqs[0].q, description: faqs[0].a, href: path + "#questions", group,
       keywords: [label, ...faqs.map(faq => faq.q)].join(" "),

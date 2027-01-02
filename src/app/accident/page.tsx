@@ -44,11 +44,7 @@ export const metadata: Metadata = pageMetadata({
   routeOgImage: true,
 });
 
-/**
- * 자동차보험 서술의 기준 시점. 심사기준이 바뀌면 내용과 **함께** 갱신한다.
- * 날짜만 미루면 오래된 내용에 새 날짜를 붙이는 셈이라 더 나쁘다.
- */
-const INSURANCE_AS_OF = "2026년 8월";
+const insuranceNote = "일산한의원이 보험사에 지급보증 범위를 확인하고 해당 사고 진료비를 청구합니다. 별도 부담이 필요한 항목은 치료 전에 설명해 드립니다.";
 
 /**
  * 교통사고 질문형 글 — `/pain` 아래 「교통사고」 그룹.
@@ -93,11 +89,11 @@ const QUESTIONS = [
   },
   {
     quote: "지금은 안 아픈데 가도 되나요?",
-    answer: "사고 당시에는 괜찮다가 몇 시간 뒤 목이 뻣뻣해지기도 합니다. 불편이 시작된 시각과 아픈 동작을 알려주세요. 사고 뒤 갑자기 팔다리에 힘이 빠지거나 걷기 힘들면 바로 119에 연락하세요.",
+    answer: "사고 당시에는 괜찮다가 몇 시간 뒤 목이 뻣뻣해지기도 합니다. 불편이 시작된 시각과 아픈 동작을 알려주세요.",
   },
   {
-    quote: "정형외과 다니는데 같이 되나요?",
-    answer: "네. 정형외과에서 받은 검사 결과와 약 이름을 가져오세요. 이미 받은 치료와 앞으로 필요한 치료를 나눠 설명하고 자동차보험 적용 범위를 안내합니다.",
+    quote: "사고 후 이미 치료를 받았다면 무엇을 알려드릴까요?",
+    answer: "지금까지 받은 치료와 복용 중인 약을 알려주세요. 검사 결과가 있으면 함께 봅니다. 이미 받은 치료와 앞으로 필요한 치료를 나눠 설명하고 자동차보험 적용 범위를 안내합니다.",
   },
   {
     quote: "회사 때문에 시간이 안 돼요",
@@ -136,8 +132,8 @@ const SYMPTOMS = [
 const REASONS = [
   {
     no: "01",
-    title: "추나를 충분히 합니다",
-    body: "틀어진 정렬을 회당 시간을 들여 교정합니다.",
+    title: "움직임부터 확인합니다",
+    body: "원장님이 고개를 돌리거나 허리를 숙일 때 아픈 지점을 확인하고 추나가 필요한지 설명합니다.",
   },
   {
     no: "02",
@@ -147,12 +143,12 @@ const REASONS = [
   {
     no: "03",
     title: "초음파로 확인합니다",
-    body: "영상에 나타나지 않는 근육·인대 손상을 직접 봅니다.",
+    body: "필요한 경우 원내 초음파로 힘줄과 근육을 살피고 환자분과 화면을 함께 봅니다.",
   },
   {
     no: "04",
-    title: "한약도 보험 적용됩니다",
-    body: "자동차보험에서 한약 처방도 적용받으실 수 있습니다.",
+    title: "한약 비용을 먼저 확인합니다",
+    body: "한약이 필요한 경우 처방 전에 보험 적용 범위를 확인합니다.",
   },
   {
     no: "05",
@@ -162,7 +158,7 @@ const REASONS = [
   {
     no: "06",
     title: "7인이 나눠 봅니다",
-    body: "한 분께 진료가 몰리지 않도록 7인이 분과를 나눠 진료합니다.",
+    body: "진료를 원하는 원장님이 있다면 요일별 진료 시간표를 확인해 주세요.",
   },
 ];
 
@@ -170,7 +166,7 @@ const TREATMENTS = [
   {
     icon: <Hands />,
     title: "추나요법",
-    body: "사고로 틀어진 목·허리 정렬을 손으로 교정합니다.",
+    body: "진찰 후 목과 허리를 움직일 수 있는 범위에 맞춰 치료 강도를 정합니다.",
   },
   {
     icon: <Zap />,
@@ -180,12 +176,12 @@ const TREATMENTS = [
   {
     icon: <Needle />,
     title: "침·약침",
-    body: "손상 부위의 통증과 염증을 줄입니다. 필요 시 초음파로 확인 후 진행합니다.",
+    body: "불편한 부위를 진찰한 뒤 침치료로 시작할지, 초음파 유도하 약침이 필요한지 안내합니다.",
   },
   {
     icon: <Herb />,
     title: "한약 처방",
-    body: "사고 후 어혈과 긴장을 다스리는 처방을 자동차보험으로 진행합니다.",
+    body: "수면과 통증의 변화, 복용 중인 약을 확인하고 처방 여부를 정합니다.",
   },
 ];
 
@@ -204,7 +200,7 @@ const PROCESS = [
   },
   {
     title: "치료 시작",
-    body: "서류 처리는 저희가 진행합니다. 환자분은 치료에만 집중하시면 됩니다.",
+    body: "통증과 일상 동작의 변화를 확인하고 다음 진료 시점을 함께 정합니다.",
   },
 ];
 
@@ -212,7 +208,7 @@ const graph = buildGraph({
   path: "/accident",
   name: "교통사고 후유증 치료 – 일산한의원",
   description:
-    "자동차보험 적용으로 추나·물리치료·초음파 진단·한약 처방을 진행합니다.",
+    "대인 사고 접수번호와 신분증을 준비해 주세요. 원장님이 직접 진찰하고 지급보증 범위와 별도 비용을 치료 전에 안내합니다.",
   about: {
     "@type": "MedicalCondition",
     name: "교통사고 후유증",
@@ -232,42 +228,30 @@ export default function AccidentPage() {
       <PageHeader
         badge="교통사고"
         icon={<Stethoscope size={15} />}
-        lead="사고 직후엔 괜찮다가,"
-        accent="며칠 뒤에 옵니다"
+        lead="교통사고 진료,"
+        accent="방문 전 확인하세요"
         stacked
       />
 
-      {/* ── 정의 + 지표 ── */}
-      <section className="bg-[var(--bg)]">
-        <div className="section-padding">
-          <SectionReveal>
-            <div className="mx-auto max-w-3xl">
-              <DefinitionCard
-                title="교통사고 후유증이란?"
-                body="충돌 순간 목과 허리는 순간적으로 크게 흔들립니다. 뼈에 이상이 없어도 근육·인대·근막이 늘어나거나 미세하게 손상되는데, 이런 손상은 X-ray에 잘 나타나지 않습니다. 통증이나 뻣뻣함이 사고 몇 시간 뒤나 다음 날 눈에 띄기도 합니다."
-              />
-
-              <div className="mt-8 text-center text-[15px] leading-relaxed text-muted">
-                <p>지나가겠지 하고 두면 오래갑니다.</p>
-                <p>자동차보험 지급보증 범위의 사고 진료비는 보험사에 청구합니다.</p>
-              </div>
-            </div>
-
-            <div className="mx-auto mt-10 grid max-w-3xl grid-cols-1 gap-4 md:grid-cols-3">
-              <StatCard value="0원" label="자동차보험 적용 시 본인부담금" />
-              <StatCard value="20:00" label="평일 야간진료" />
-              <StatCard value="도보 1" unit="분" label="풍산역" />
-            </div>
-
-            {/* 기준일 표시 — 자동차보험 심사기준은 바뀐다.
-                이 페이지의 보험 관련 서술이 언제 기준인지 밝혀 두면
-                AI 가 현재성을 판단할 근거가 되고, 오래된 내용을 최신인 양
-                인용하는 일을 막는다. 내용을 고칠 때 이 날짜도 함께 고칠 것. */}
-            <p className="mx-auto mt-6 max-w-3xl text-center text-[12px] text-muted">
-              자동차보험 적용 범위와 심사기준은 {INSURANCE_AS_OF} 기준입니다.
-            </p>
-          </SectionReveal>
+      <section aria-labelledby="arrival" className="mx-auto max-w-4xl px-5 pb-12 text-base leading-7 text-ink">
+        <p className="mb-6 border-l-4 border-amber-600 bg-amber-50 px-4 py-3 text-amber-950">
+          사고 후 의식을 잃었거나 심한 두통, 구토, 시야 이상, 갑작스러운 팔다리 힘 빠짐, 걷기 어려움 중 하나라도 있으면 <strong>바로 119에 연락하세요.</strong>
+        </p>
+        <h2 id="arrival" className="font-serif text-2xl font-bold">자동차보험 접수 준비물</h2>
+        <p className="mt-3 text-lg font-semibold text-primary">보험사 이름 · 대인 사고 접수번호 · 신분증</p>
+        <p className="mt-2">아직 접수번호를 받지 못하셨다면 전화로 접수 방법을 문의해 주세요.</p>
+        <p className="mt-3">{insuranceNote}</p>
+        <p className="mt-3">사고 직후에는 괜찮다가 다음 날부터 목이나 허리가 아프기도 합니다. 원장님이 사고 당시 상황을 듣고 움직임과 감각, 근력을 직접 진찰한 뒤 필요한 검사와 치료를 설명합니다.</p>
+        <div className="my-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
+          <StatCard value={CLINIC.receptionClose.weekday} label="평일 접수 마감" />
+          <StatCard value={CLINIC.receptionClose.weekendAndHoliday} label="토·일·공휴일 접수 마감" />
+          <div className="col-span-2 sm:col-span-1"><StatCard value="도보 1" unit="분" label="풍산역 2번 출구" /></div>
         </div>
+        <div className="mb-4 flex flex-wrap justify-center gap-x-6 font-semibold text-primary">
+          <Link className="py-2 underline underline-offset-4" href="/contact#visit-date">오늘 진료·휴진일 확인</Link>
+          <Link className="py-2 underline underline-offset-4" href="/doctor#weekly-schedule">의료진 시간표</Link>
+        </div>
+        <ConsultationActions directions />
       </section>
 
       {/* ── 환자분들의 질문 ── */}
@@ -381,6 +365,11 @@ export default function AccidentPage() {
         </div>
       </section>
 
+      <nav aria-label="교통사고 관련 치료" className="flex flex-wrap justify-center gap-x-6 px-5 pb-8 font-semibold text-primary">
+        <Link className="py-3 hover:underline" href="/pain/chuna">추나치료 과정 →</Link>
+        <Link className="py-3 hover:underline" href="/pain/pharmacopuncture">초음파 유도하 약침치료 과정 →</Link>
+      </nav>
+
       {/* ── 접수 안내 ── */}
       <section className="bg-[var(--surface)]">
         <div className="section-padding">
@@ -424,7 +413,7 @@ export default function AccidentPage() {
             <div className="mx-auto mt-10 max-w-3xl">
               <DefinitionCard
                 title="내원 전 확인해주세요"
-                body="사고 후 의식을 잃었거나, 심한 두통·구토·시야 이상이 있으시면 바로 119에 연락하세요. 임신 중이시거나 복용 중인 약이 있으면 진료 시 미리 알려주세요. 정형외과나 병원 치료와 네. 정형외과에서 받은 검사 결과와 약 이름을 가져오세요. 이미 받은 치료와 앞으로 필요한 치료를 나눠 설명하고 자동차보험 적용 범위를 안내합니다.."
+                body="임신 중이거나 복용 중인 약이 있다면 진찰 전에 알려주세요. 이전 검사 결과가 있다면 함께 살펴봅니다. 원장님이 통증의 위치와 움직임을 직접 확인하고 추가 검사가 필요하면 이유를 설명해 드립니다."
               />
             </div>
           </SectionReveal>

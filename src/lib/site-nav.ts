@@ -39,6 +39,8 @@ export const SITE_NAV: NavGroup[] = [
         items: [
           { href: "/pain/acute", label: "급성 통증" },
           { href: "/pain/chronic", label: "만성 통증" },
+          { href: "/pain/chuna", label: "추나치료" },
+          { href: "/pain/pharmacopuncture", label: "초음파 유도하 약침치료" },
           { href: "/accident", label: "교통사고" },
           { href: "/home-visit", label: "방문진료 · 집으로 찾아가는 한의사" },
         ],

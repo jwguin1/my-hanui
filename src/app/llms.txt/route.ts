@@ -151,6 +151,8 @@ ${searchGuideLinks}
 
 ## 진료 안내 페이지
 
+- 추나치료와 건강보험 본인부담금: ${BASE}/pain/chuna
+- 초음파 유도하 약침치료와 1회 비급여 비용: ${BASE}/pain/pharmacopuncture
 - 급성 통증 (담 결림·허리 삐끗·발목 염좌): ${BASE}/pain/acute
 - 만성 통증 (오십견·디스크·척추관협착증): ${BASE}/pain/chronic
 - 교통사고 후유증 (자동차보험): ${BASE}/accident

@@ -59,7 +59,7 @@ export const RESERVED_SLUGS: readonly string[] = [
  * 진료 페이지를 추가하면 여기에도 반드시 추가할 것.
  */
 export const RESERVED_BY_CATEGORY: Record<string, readonly string[]> = {
-  pain: ["acute", "chronic"],
+  pain: ["acute", "chronic", "chuna", "pharmacopuncture"],
   diet: ["program"],
   skin: ["spot", "pigmentation", "toning", "lifting", "hair-removal", "questions"],
   autonomic: ["care"],
