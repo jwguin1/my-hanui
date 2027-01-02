@@ -1,3 +1,4 @@
+import ClinicClip from "./ClinicClip";
 import Link from "next/link";
 import ClinicPhoto from "@/components/ClinicPhoto";
 import ConsultationActions from "@/components/ConsultationActions";
@@ -71,6 +72,7 @@ export default function PainTreatmentGuide({ guide: g }: { guide: TreatmentGuide
               <div><h3 className="text-lg font-bold">{title}</h3><p className="mt-1">{body}</p></div>
             </li>)}
           </ol>
+          {g.path === "/pain/pharmacopuncture" && <div className="mt-8"><ClinicClip name="ultrasound" /></div>}
           <div className="mt-7 border-l-4 border-primary/50 bg-surface p-5">
             <h3 className="font-bold">치료 전에 알려주세요</h3>
             <p className="mt-1">{g.precautions}</p>

@@ -96,6 +96,7 @@ export default function ContactPage() {
           <Link href="/examination" className="inline-flex min-h-11 items-center">초음파·혈액검사 준비</Link>
           <Link href="#before-visit" className="inline-flex min-h-11 items-center">휴진일 확인</Link>
         </nav>
+        <ClinicPhotoGallery photos={["entrance", "reception"]} title="3층에서 이 간판을 찾으세요" id="arrival-photos" />
         <VisitBooking />
         <div id="from-unjeong" className="mt-6 scroll-mt-24">
           <h2 className="text-xl font-semibold text-ink">파주 운정에서 오시는 길</h2>
@@ -202,7 +203,7 @@ export default function ContactPage() {
         </div>
         <p className="mt-5 leading-relaxed text-muted">카카오톡에는 {CLINIC.consultationPrompt}</p>
       </section>
-      <ClinicPhotoGallery photos={["entrance", "reception"]} title="이마트 풍산점 3층 입구와 접수 데스크" id="arrival-photos" />
+
 
 
     </>

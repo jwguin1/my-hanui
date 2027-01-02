@@ -1,4 +1,3 @@
-import VisitOpening from "@/components/VisitOpening";
 
 import { deviceImage, treatmentDevices } from "@/lib/skin-devices";
 import Link from "next/link";
@@ -9,7 +8,7 @@ import SkinDeviceGallery from "@/components/SkinDeviceGallery";
 import ConsultationActions from "@/components/ConsultationActions";
 import { categoryMetadata, CATEGORY_META, SITE_URL } from "@/lib/categories";
 import { getAllPosts, toISO8601KST } from "@/lib/blog-local";
-import { GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, TONING_SESSION, painWon } from "@/lib/pricing";
+import { FLAT_WART_FACE_PRICES, GENESIS_TONING, PIGMENTATION_PRICES, SKIN_LASER_AFTERCARE, TONING_SESSION, painWon } from "@/lib/pricing";
 import { postPath } from "@/lib/slug";
 import { postImagePath } from "@/lib/og-image";
 import { articleStub, buildGraph, faqEntities, itemListNode, physicianStubs } from "@/lib/schema";
@@ -56,12 +55,32 @@ export default function SkinPage() {
   }));
   return <div className="skin-treatment bg-[var(--bg)]">
     <JsonLd graph={buildGraph({ path: "/skin", name: "피부·레이저 | 일산한의원", description: CATEGORY_META.skin.description, image: "/images/clinic/laser-room.webp", faq: faqEntities(questions), nodes: [list, ...physicianStubs(posts.map(post => post.author)), itemListNode("/skin", "treatments", "피부·레이저 진료", treatments.map(item => ({ url: `${SITE_URL}/skin/${item.slug}`, name: item.title, image: SITE_URL + (item.slug === "hair-removal" ? "/skin/hair-removal/opengraph-image" : item.image) })))] })} />
-    <VisitOpening type="skin">
-      <p>점을 빼러 오셨나요? 기미나 홍조가 고민이신가요? 어떤 시술을 받을지 정하지 않고 오셔도 됩니다. 신경 쓰이는 부위부터 보여주세요.</p>
-    </VisitOpening>
-    <div className="mx-auto max-w-6xl px-5 pb-12 sm:px-8">
-      <nav aria-label="피부·레이저 진료 선택" className="grid gap-2.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
-        {treatments.map((item) => (
+    <header className="mx-auto max-w-6xl px-5 pb-6 pt-10 sm:px-8 sm:pt-16">
+        <Link href="/" className="text-sm text-primary">일산한의원　/　피부미용</Link>
+        <h1 className="mt-3 font-serif text-3xl font-semibold text-ink sm:text-4xl">피부·레이저 진료</h1>
+        <p className="mt-3 leading-7 text-muted">어떤 시술을 받을지 정하지 않고 오셔도 됩니다. 신경 쓰이는 곳만 짚어 주세요.</p>
+      </header>
+      <div className="mx-auto max-w-6xl px-5 pb-12 sm:px-8">
+        <div className="grid gap-7 pb-10 md:grid-cols-2">
+          {treatments.slice(0,2).map((item, i) => (
+            <div key={item.slug} className="border-b border-line pb-5">
+              <Link href={`/skin/${item.slug}`} className="group block">
+                <Image src={!i ? "/images/clinic/laser-room.webp" : "/images/skin/analysis-hand.webp"}
+                  alt={!i ? "피부 레이저 진료실" : "피부 사진을 가리키는 손과 화면 예시"} width={1280} height={i ? 853 : 960} loading="eager" unoptimized
+                  className="aspect-[2.05] w-full rounded-xl object-cover object-center md:aspect-[1.72]" />
+                <p className="mt-4 text-sm font-semibold text-primary">{i ? "흑자 · 주근깨 · 홍조" : "점 · 편평사마귀 · 쥐젖"}</p>
+                <h2 className="mt-1 font-serif text-xl font-semibold leading-relaxed text-ink group-hover:underline sm:text-2xl">{i ? "볼에 갈색 반점이 생겼어요" : "눈가에 오돌토돌한 게 만져져요"}</h2>
+                <p className="mt-2 text-base leading-7 text-muted">{i ? item.detail : <>점·편평사마귀·검버섯 기본 제거비는 한 개에 {painWon(FLAT_WART_FACE_PRICES[0].price)}입니다. 돌출점·쥐젖·비립종은 추가 비용 기준을 확인해 주세요.</>}</p>
+              </Link>
+              <div className="mt-2 flex flex-wrap gap-x-6 text-sm font-semibold text-primary sm:text-base">
+                <Link className="py-3" href={`/skin/${item.slug}`}>{i ? "색소·홍조 진료" : "잡티 제거"} →</Link>
+                <Link className="py-3 underline underline-offset-4" href={`/skin/${item.slug}#prices`}>{i ? "부위별 비용" : "제거 범위와 추가 비용"}</Link>
+              </div>
+            </div>
+          ))}
+        </div>
+        <nav aria-label="피부·레이저 진료 선택" className="grid gap-2.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
+        {treatments.slice(2).map((item) => (
           <Link key={item.slug} href={`/skin/${item.slug}`} className="group flex min-h-20 items-center gap-4 rounded-2xl border border-line bg-white px-3 py-2.5 transition-colors hover:border-primary/60 focus-visible:outline-primary sm:min-h-36 sm:px-5 sm:py-4">
             <Image src={item.image} alt={item.alt} width={96} height={96} sizes="(min-width: 640px) 84px, 60px"
               className="h-[60px] w-[60px] shrink-0 rounded-lg object-contain sm:h-[84px] sm:w-[84px]" />
@@ -74,7 +93,7 @@ export default function SkinPage() {
         ))}
       </nav>
       <section className="mt-12 border-t border-line pt-10 sm:mt-16">
-        <h2 className="text-2xl font-bold sm:text-3xl">피부 진료에 쓰는 장비</h2>
+        <Link href="/pricing#skin" className="mb-8 inline-block font-semibold text-primary">시술별 비용 전체 보기 →</Link><h2 className="text-2xl font-bold sm:text-3xl">피부 진료에 쓰는 장비</h2>
         <p className="mb-6 mt-3 text-base leading-relaxed text-muted">점을 뺄 때와 홍조를 치료할 때 쓰는 장비가 달라요. 장비별로 어떤 시술에 쓰는지 확인해 보세요.</p>
         <SkinDeviceGallery />
       </section>

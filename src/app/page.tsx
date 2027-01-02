@@ -1,3 +1,4 @@
+import { videoCover } from "@/lib/video-cover";
 import MobileConsultationBar from "@/components/MobileConsultationBar";
 import Image from "next/image";
 import styles from "@/components/Visit.module.css";
@@ -138,7 +139,7 @@ export default async function Home() {
         <div className={styles.story}>
           <div>
             <h2>손으로 움직임을 개선합니다</h2>
-            <p>주차할 때 고개가 잘 돌아가지 않나요? 침과 물리치료를 받고 통증은 줄었는데도 고개를 돌리기 어렵다면, 원장님이 목을 어느 쪽으로 얼마나 돌릴 수 있는지 직접 확인합니다.</p>
+            <p>허리 통증은 줄었는데 아직 양말 신기가 힘드세요? 침과 물리치료를 받은 뒤에도 허리를 숙이기 어렵다면 원장님이 어느 동작에서 불편한지 다시 진찰합니다.</p>
             <p>추나치료가 필요하면 관절을 손으로 부드럽게 움직여 드립니다. 치료가 끝나면 처음 불편했던 동작을 다시 해 봅니다.</p>
             <Link href="/pain/chuna">추나치료 →</Link>
             <Link href="/pain/pharmacopuncture">초음파 유도하 약침 →</Link>
@@ -148,21 +149,11 @@ export default async function Home() {
         <div className="section-padding !pt-0 !pb-14">
           <SectionReveal>
             <div className="flex flex-wrap justify-center gap-6 text-primary font-semibold"><Link href="/doctor">의료진 소개 →</Link><Link href="/about">일산한의원 소개 →</Link></div>
-            <div className="mx-auto mt-10 max-w-5xl border-t border-line pt-8">
-              <h3 className="text-center text-lg font-semibold text-ink">개원 이후 진료 현황</h3>
-              <dl className="mt-5 grid grid-cols-3 gap-3 text-center">
-                {TRUST_STATS.map(stat => <div key={stat.label}>
-                  <dt className="text-xs leading-relaxed text-muted sm:text-sm">{stat.label}</dt>
-                  <dd className="mt-2 text-lg font-semibold text-ink sm:text-2xl">{stat.value}<span className="ml-0.5 text-xs font-medium sm:ml-1 sm:text-base">{stat.unit}</span></dd>
-                </div>)}
-              </dl>
-              <p className="mt-5 text-center text-[12px] text-muted">{TRUST_STATS_SOURCE}</p>
-            </div>
           </SectionReveal>
         </div>
       </section>
 
-      <VerifyClinicSection />
+
 
       {/* ── FAQ ── */}
       <section id="first-visit" className="scroll-mt-24 bg-[var(--surface)]">
@@ -202,64 +193,6 @@ export default async function Home() {
       </section>
 
       {/* ── 진료별 추천 질문 ── */}
-      <section id="patient-readings" className="scroll-mt-24 bg-[var(--bg)]">
-        <div className="section-padding !py-10 md:!py-16">
-          <SectionReveal>
-            <div className="mx-auto max-w-3xl text-center">
-              <SectionBadge icon={<HelpCircle size={15} />} label="증상별 질문과 답" />
-              <div className="mt-4"><TwoTone as="h2" lead="진료실에서 " accent="자주 듣는 질문" /></div>
-            </div>
-            <div className="mt-7 rounded-2xl bg-surface p-5"><h3 className="mb-3 text-lg font-semibold text-ink">아픈 부위로 찾기</h3><PainBodyLinks /></div>
-            <div className="mt-5 grid gap-3 md:grid-cols-2">
-              {RECOMMENDED_READINGS.map(item => <Link key={item.href} href={item.href} className="card group relative flex flex-col py-4 pl-5 pr-11 md:p-6">
-                <p className="text-sm font-semibold text-primary">{item.category}</p>
-                <h3 className="mt-1 text-base font-semibold leading-relaxed text-ink group-hover:text-primary">{item.title}</h3>
-                <span aria-hidden="true" className="absolute right-4 top-1/2 -translate-y-1/2 text-primary md:static md:mt-3 md:translate-y-0">→</span>
-              </Link>)}
-            </div>
-            <div className="mt-8 text-center"><Link href="/blog" className="btn-ghost">질문과 글 전체 보기 →</Link></div>
-          </SectionReveal>
-        </div>
-      </section>
-
-      {/* ── YouTube ── */}
-      <section id="clinic-videos" className="border-t border-line bg-[var(--bg)]">
-        <div className="section-padding !pt-10">
-        <SectionReveal>
-          <div className="text-center">
-            <SectionBadge icon={<PlayerPlay size={15} />} label="영상" />
-            <div className="mt-4">
-              <TwoTone as="h2" lead="진료실 " accent="이야기" />
-            </div>
-          </div>
-
-          <div className="mx-auto mt-7 grid max-w-4xl gap-4 sm:grid-cols-2">
-            {videos.map((v) => (
-              <a
-                key={v.id}
-                href={`https://www.youtube.com/watch?v=${v.id}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center gap-4 border-y border-line py-4"
-              >
-                <div className="rounded-full bg-primary p-3 text-white">
-                  <PlayerPlay size={20} />
-                </div>
-                <div className="p-5">
-                  <h3 className="text-base font-semibold leading-relaxed text-ink group-hover:text-primary">
-                    {v.title}
-                  </h3>
-                </div>
-              </a>
-            ))}
-          </div>
-
-          <div className="mt-8 text-center"><Link href="/media" className="btn-ghost">의료진 영상 더보기 →</Link></div>
-        </SectionReveal>
-        </div>
-      </section>
-
-      {/* ── Hours & Contact Summary ── */}
       <section id="visit-info" className="scroll-mt-24 bg-[var(--surface)]">
         <div className="section-padding !py-10 md:!py-16">
           <SectionReveal>
@@ -338,6 +271,78 @@ export default async function Home() {
           </SectionReveal>
         </div>
       </section>
+      <section id="patient-readings" className="scroll-mt-24 bg-[var(--bg)]">
+        <div className="section-padding !py-10 md:!py-16">
+          <SectionReveal>
+            <div className="mx-auto max-w-3xl text-center">
+              <SectionBadge icon={<HelpCircle size={15} />} label="증상별 질문과 답" />
+              <div className="mt-4"><TwoTone as="h2" lead="진료실에서 " accent="자주 듣는 질문" /></div>
+            </div>
+            <div className="mt-7 rounded-2xl bg-surface p-5"><h3 className="mb-3 text-lg font-semibold text-ink">아픈 부위로 찾기</h3><PainBodyLinks /></div>
+            <div className="mt-5 grid gap-3 md:grid-cols-2">
+              {RECOMMENDED_READINGS.map(item => <Link key={item.href} href={item.href} className="card group relative flex flex-col py-4 pl-5 pr-11 md:p-6">
+                <p className="text-sm font-semibold text-primary">{item.category}</p>
+                <h3 className="mt-1 text-base font-semibold leading-relaxed text-ink group-hover:text-primary">{item.title}</h3>
+                <span aria-hidden="true" className="absolute right-4 top-1/2 -translate-y-1/2 text-primary md:static md:mt-3 md:translate-y-0">→</span>
+              </Link>)}
+            </div>
+            <div className="mt-8 text-center"><Link href="/blog" className="btn-ghost">질문과 글 전체 보기 →</Link></div>
+          </SectionReveal>
+        </div>
+      </section>
+
+      {/* ── YouTube ── */}
+      <section id="clinic-videos" className="border-t border-line bg-[var(--bg)]">
+        <div className="section-padding !pt-10">
+        <SectionReveal>
+          <div className="text-center">
+            <SectionBadge icon={<PlayerPlay size={15} />} label="영상" />
+            <div className="mt-4">
+              <TwoTone as="h2" lead="진료실 " accent="이야기" />
+            </div>
+          </div>
+
+          <div className="mx-auto mt-7 grid max-w-4xl gap-4 sm:grid-cols-2">
+            {videos.map((v) => (
+              <a
+                key={v.id}
+                href={`https://www.youtube.com/watch?v=${v.id}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center gap-4 border-y border-line py-4"
+              >
+                <div className="relative flex h-24 w-28 shrink-0 items-center justify-center overflow-hidden rounded-lg">
+                  <Image src={videoCover(v.title)} width={200} height={160} alt="" unoptimized className="absolute inset-0 h-full w-full object-cover" />
+                  <span className="relative rounded-full bg-black/55 p-2 text-white"><PlayerPlay size={20} /></span>
+                </div>
+                <div>
+                  <h3 className="text-base font-semibold leading-relaxed text-ink group-hover:text-primary">
+                    {v.title}
+                  </h3>
+                </div>
+              </a>
+            ))}
+          </div>
+
+          <div className="mt-8 text-center"><Link href="/media" className="btn-ghost">의료진 영상 더보기 →</Link></div>
+        </SectionReveal>
+        </div>
+      </section>
+
+
+      <section className="px-5 pb-10" aria-label="개원 이후 진료 현황">
+            <div className="mx-auto mt-10 max-w-5xl border-t border-line pt-8">
+              <h3 className="text-center text-lg font-semibold text-ink">개원 이후 진료 현황</h3>
+              <dl className="mt-5 grid grid-cols-3 gap-3 text-center">
+                {TRUST_STATS.map(stat => <div key={stat.label}>
+                  <dt className="text-xs leading-relaxed text-muted sm:text-sm">{stat.label}</dt>
+                  <dd className="mt-2 text-lg font-semibold text-ink sm:text-2xl">{stat.value}<span className="ml-0.5 text-xs font-medium sm:ml-1 sm:text-base">{stat.unit}</span></dd>
+                </div>)}
+              </dl>
+              <p className="mt-5 text-center text-[12px] text-muted">{TRUST_STATS_SOURCE}</p>
+            </div>
+      </section>
+      <VerifyClinicSection />
       <MobileConsultationBar />
     </div>
   );

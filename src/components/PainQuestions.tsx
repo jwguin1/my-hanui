@@ -1,5 +1,6 @@
 import VisitOpening from "./VisitOpening";
-import { PainLinks } from "./Hero";
+import Image from "next/image";
+import { CLINIC_PHOTOS } from "@/lib/clinic-photos";
 import Link from "next/link";
 import ConsultationActions from "@/components/ConsultationActions";
 import { type LocalBlogPost, getAllPosts } from "@/lib/blog-local";
@@ -15,12 +16,28 @@ const label = (name: string) => name === "손목·손" ? "손목·손가락" : n
 const green = "font-semibold text-[#155449] underline underline-offset-4";
 const regionLink = (name: string) => "/pain#" + PAIN_GROUP_IDS[name];
 
+const options = [
+  ["acupuncture", "침치료", "아픈 곳과 불편한 동작을 확인한 뒤 침을 놓습니다.", "/pain/acute#acupuncture"],
+  ["ict", "물리치료", "기본 물리치료와 추가로 받는 치료를 구분해 드립니다.", "/pain/acute#physical-therapy"],
+  ["chuna", "추나치료", "손으로 움직임을 개선합니다.", "/pain/chuna"],
+  ["ultrasound", "초음파 유도하 약침", "초음파로 바늘 끝을 보면서 약침을 놓습니다.", "/pain/pharmacopuncture"],
+] as const;
+
 export function PainTopics() {
   return <>
     <VisitOpening type="pain">
       <p>네. 담이 결리거나 허리를 삐끗했다면 침과 물리치료로 시작할 수 있습니다. 고개를 돌리거나 허리를 숙일 때 여전히 불편하다면 원장님이 다시 진찰하고 추나나 약침이 필요한지 설명해 드립니다.</p>
     </VisitOpening>
-    <div className="mx-auto max-w-3xl px-5"><PainLinks /></div>
+    <nav aria-label="통증 치료별 안내" className="mx-auto grid max-w-6xl grid-cols-2 gap-x-3 gap-y-6 border-b border-line px-5 pb-9 md:grid-cols-4 md:gap-6">
+      {options.map(([key, title, text, href]) => {
+        const photo = CLINIC_PHOTOS[key];
+        return <Link href={href} key={href} className="group block break-keep">
+          <Image src={photo.src} alt={photo.alt} width={540} height={360} unoptimized className="aspect-[1.35] w-full rounded-lg object-cover"/>
+          <span className="mt-3 block text-base font-semibold text-primary group-hover:underline md:text-lg">{title} <span aria-hidden="true">→</span></span>
+          <p className="mt-1 text-sm leading-6 text-muted md:text-base">{text}</p>
+        </Link>;
+      })}
+    </nav>
     <section id="symptom-finder" className="mx-auto max-w-3xl scroll-mt-28 px-5 pt-7 md:pt-10">
     <p className="font-semibold text-[#32655b]">일산한의원 · 통증 Q&amp;A</p>
     <h2 className="mt-2 text-[28px] font-bold leading-tight text-ink sm:text-4xl">어디가 불편하세요?</h2>
@@ -82,7 +99,7 @@ export function PainCare({ group, slug = "" }: { group?: string; slug?: string }
   return <aside id="pain-visit" className="mx-auto my-7 max-w-3xl scroll-mt-28 rounded-2xl bg-[#eff6f2] p-5 text-base leading-7 text-ink sm:p-7">
     <h2 className="text-xl font-bold">{group ? "다음 진료 때 알려주세요" : "처음 진료를 받으시나요?"}</h2>
     <p className="mt-2">{change
-      ? change + " 진료받은 원장님께 말씀해 주세요. 다음 진료일은 안내받은 문자에서 확인하세요."
+      ? change + " 진료받은 원장님께 말씀해 주세요."
       : "원장님이 직접 진찰하고 진단합니다. 필요한 경우 원내 초음파나 혈액검사를 하고, 추가 검사가 필요한지도 설명해 드립니다."}</p>
     <div className="my-2 flex flex-wrap gap-x-5">
       {(!group || chuna) && <Link href="/pain/chuna" className={green+" py-2"}>추나치료와 비용</Link>}
@@ -92,7 +109,10 @@ export function PainCare({ group, slug = "" }: { group?: string; slug?: string }
       {!group && <Link href="/pain/chronic" className={green+" py-2"}>오래된 통증 진료</Link>}
       {id === "treatment" && <Link href="/examination" className={green+" py-2"}>원내 검사 안내</Link>}
     </div>
-    <p className="text-[15px]">카카오톡으로 문의하시면 진료시간에 담당 원장님과 상담을 연결해 드립니다.</p>
+    <div className="mt-3 border-t border-line pt-3 text-[15px]">
+      {group && <p><strong>다음 진료일</strong>　예약하신 분은 문자로 안내받은 날짜를 확인하세요.</p>}
+      <p><strong>카카오톡 문의</strong>　진료시간에 담당 원장님과 상담을 연결해 드립니다.</p>
+    </div>
     <ConsultationActions kakaoLabel="카카오톡으로 원장님 상담 요청" className="mt-3" />
   </aside>;
 }

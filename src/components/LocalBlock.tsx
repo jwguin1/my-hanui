@@ -1,12 +1,8 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 
 export type LocalFaq = { q: string; a: string };
 
-/**
- * 진료 페이지 하단(CTA 위)에 들어가는 지역 문단 블록.
- * 지역명·교통·주차·야간진료를 본문에 담아 지역 검색 의도를 받는다.
- * FAQ 는 details/summary 가 아닌 dl 구조 — 크롤러가 항상 텍스트를 읽을 수 있게 한다.
- */
 export default function LocalBlock({
   title,
   paragraphs: [intro, access],
@@ -27,7 +23,14 @@ export default function LocalBlock({
             <p>{access}</p>
           </div>
 
-          <dl className="mt-6 space-y-4 border-t border-line pt-5">
+          <nav className="mt-4 flex flex-wrap gap-x-5 text-sm font-semibold text-primary">
+          <Link href="/contact#visit-date" className="py-3">오늘 접수 마감 →</Link>
+          <Link href="/contact#parking" className="py-3">주차와 길찾기 →</Link>
+          <Link href="/contact#from-unjeong" className="py-3">파주 운정에서 오는 길 →</Link>
+        </nav>
+        <details className="mt-2 border-t border-line pt-3">
+          <summary className="cursor-pointer py-2 font-semibold">진료와 방문에 관한 질문</summary>
+          <dl className="mt-3 space-y-4">
             {faqs.map((f) => (
               <div key={f.q}>
                 <dt className="text-[14px] font-medium text-ink">{f.q}</dt>
@@ -37,6 +40,7 @@ export default function LocalBlock({
               </div>
             ))}
           </dl>
+        </details>
         </div>
       </div>
     </section>

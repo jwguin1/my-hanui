@@ -24,10 +24,11 @@ export function SkinTreatmentHeader({ kind, title, description, extra }: HeaderP
           <nav aria-label="페이지 바로가기" className="mt-4 flex flex-wrap gap-2 sm:mt-6">
             <a href="#prices" className={jumpClass}>가격·구성</a>
             <a href={kind === "spot" ? "#skin-faq" : "#questions"} className={jumpClass}>궁금한 질문</a>
-            <a href={CLINIC.kakaoHref} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center rounded-full bg-[#fee500] px-3 py-2 text-base font-semibold text-[#3c1e1e] hover:bg-[#f2d900] sm:px-4">카카오톡 상담</a>
+            <a href={CLINIC.kakaoHref} target="_blank" rel="noopener noreferrer" className="hidden min-h-11 items-center justify-center rounded-full bg-[#fee500] md:inline-flex px-3 py-2 text-base font-semibold text-[#3c1e1e] hover:bg-[#f2d900] sm:px-4">카카오톡 상담</a>
           </nav>
         </div>
-        <section aria-label="시술에 쓰는 장비" className={`grid gap-2 ${devices.length > 1 ? "grid-cols-2" : ""}`}>
+        {kind === "spot" ? <Image src="/images/clinic/laser-room.webp" alt="점과 편평사마귀를 제거하는 피부 진료실" width={1280} height={960} unoptimized className="aspect-[2.3] w-full rounded-xl object-cover md:aspect-[1.6]" /> :
+          <section aria-label="시술에 쓰는 장비" className={`grid gap-2 ${devices.length > 1 ? "grid-cols-2" : ""}`}>
           {devices.map((device) => (
             <figure key={device.id} className={`flex items-center justify-center gap-3 rounded-2xl border border-line bg-white p-3 ${devices.length > 1 ? "flex-col text-center" : ""} md:flex-col md:p-4 md:text-center`}>
               <Image src={deviceImage(device.id)} alt={`${device.name} 장비`} width={180} height={180}
@@ -38,7 +39,7 @@ export function SkinTreatmentHeader({ kind, title, description, extra }: HeaderP
               </figcaption>
             </figure>
           ))}
-        </section>
+        </section>}
       </div>
     </header>
   );
@@ -54,8 +55,8 @@ export default function SkinTreatmentLayout({kind,title,description,children}:He
   return <div className="skin-treatment bg-[var(--bg)]">
     <SkinTreatmentHeader kind={kind} title={title} description={description} />
     <div className="mx-auto max-w-4xl px-5 sm:px-6">{children}
-      <section className="py-10"><h2 className="text-xl font-bold">함께 살펴보는 피부 진료</h2><nav aria-label="관련 피부 진료" className="mt-5 grid gap-3 sm:grid-cols-2">{[["/skin/spot","잡티 제거 · 어븀야그·CO₂"],["/skin/pigmentation","흑자·홍조·주근깨 무제한 제거"],["/skin/toning","롱펄스 제네시스 토닝"],["/skin/lifting","슈링크·볼뉴머 · 리프팅"],["/skin/hair-removal","엘리멘트 TL · 얼굴 제모"],["/skin/questions","피부 고민별 질문 · 치료 선택"]].filter(([href])=>href!==`/skin/${kind}`).map(([href,label])=><Link key={href} href={href} className="rounded-xl border border-line bg-white p-5 text-base font-semibold leading-relaxed text-primary">{label} →</Link>)}</nav></section>
-      <section id="consultation" className="scroll-mt-28 border-t border-line py-12 text-center"><h2 className="text-2xl font-bold">내 피부에 맞는 구성, 함께 골라보세요.</h2><p className="mt-4 text-base leading-relaxed text-muted">고민 부위와 이전 시술 이력, 희망 일정을 카카오톡으로 남겨주세요.<br />진료시간 내 의료진이 상담해드립니다.</p><ClinicVisitInfo className="mt-6"/><ConsultationActions directions className="mt-6"/></section>
+      <section className="py-10"><h2 className="text-xl font-bold">다른 피부 진료</h2><nav aria-label="관련 피부 진료" className="mt-5 grid gap-3 sm:grid-cols-2">{[["/skin/spot","잡티 제거 · 어븀야그·CO₂"],["/skin/pigmentation","흑자·홍조·주근깨 무제한 제거"],["/skin/toning","롱펄스 제네시스 토닝"],["/skin/lifting","슈링크·볼뉴머 · 리프팅"],["/skin/hair-removal","엘리멘트 TL · 얼굴 제모"],["/skin/questions","피부 고민별 질문 · 치료 선택"]].filter(([href])=>href!==`/skin/${kind}`).map(([href,label])=><Link key={href} href={href} className="rounded-xl border border-line bg-white p-5 text-base font-semibold leading-relaxed text-primary">{label} →</Link>)}</nav></section>
+      <section id="consultation" className="scroll-mt-28 border-t border-line py-12 text-center"><h2 className="text-2xl font-bold">{kind === "hair-removal" ? "제모 부위와 비용 문의" : kind === "lifting" ? "리프팅 시술 시간 문의" : kind === "toning" ? "다음 토닝은 언제 받을 수 있나요?" : "색소·홍조 진료 예약"}</h2><p className="mt-4 text-base leading-relaxed text-muted">{kind === "toning" ? "최근 레이저 시술 날짜를 카카오톡으로 알려주세요." : "카카오톡으로 시술받고 싶은 부위와 날짜를 알려주세요."} 진료시간에 담당 원장님과 상담을 연결해 드립니다.</p><ClinicVisitInfo className="mt-6"/><ConsultationActions directions className="mt-6"/></section>
     </div>
   </div>;
 }

@@ -58,7 +58,7 @@ export default function ExaminationPage() {
       <JsonLd graph={buildGraph({ path: info.path, name: info.title, description: info.description, type: "MedicalWebPage", faq: faqEntities(questions) })} />
       <PageHeader badge="일산한의원 · 원내 검사" icon={<HeartMonitor size={16} />}
         lead="초음파·혈액검사" accent=" 안내"
-        description="어떤 검사가 필요한지 미리 정하지 않으셔도 됩니다. 불편한 증상과 기존 검사 결과를 살펴 필요한 부위와 검사 항목을 함께 정합니다." />
+        description="원장님이 진찰한 뒤 어떤 검사가 필요한지 설명드립니다. 전에 받은 검사 결과가 있으면 같이 보여주세요." />
       <nav className="mx-auto grid max-w-5xl grid-cols-2 justify-items-center border-b border-line px-5 py-3 text-sm sm:flex sm:justify-center sm:gap-x-6" aria-label="검사 바로가기">
         <a href="#ultrasound" className={linkStyle}>초음파</a>
         <a href="#lab" className={linkStyle}>혈액·소변검사</a>

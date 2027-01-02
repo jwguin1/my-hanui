@@ -95,7 +95,7 @@ const TARGETS = [
   { key: "diet", path: "/diet", title: "일산감비환 · 다이어트 한약 안내" },
   { key: "skin", path: "/skin", heroSrc: "/images/clinic/laser-room.webp", ratio: 4/3, title: "피부 · 레이저 – 잡티제거·토닝·리프팅·제모" },
   { key: "doctor", path: "/doctor", heroSrc: "/images/hero/doctor-seven-natural-hero.jpg", title: "의료진 – 한의사 7인 협진" },
-  { key: "about", path: "/about", title: "병원 소개 – 이마트 풍산점 3층" },
+  { key: "about", path: "/about", heroSrc: "/images/clinic/therapy-hall.webp", ratio: 4/3, title: "병원 소개 – 이마트 풍산점 3층" },
   {
     key: "contact",
     path: "/contact",

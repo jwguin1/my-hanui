@@ -325,7 +325,7 @@ export default function ChronicPainPage() {
             <div className="mx-auto max-w-3xl text-center">
               <SectionBadge icon={<ListCheck size={15} />} label="치료 기준" />
               <div className="mt-4">
-                <TwoTone as="h2" lead="같은 통증이라도 " accent="치료가 다릅니다" />
+                <TwoTone as="h2" lead="지난번 치료 뒤에는 " accent="얼마나 괜찮으셨어요?" />
               </div>
             </div>
 

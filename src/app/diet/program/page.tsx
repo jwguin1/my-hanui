@@ -14,11 +14,9 @@ import ConsultationActions from "@/components/ConsultationActions";
 import type { Metadata } from "next";
 import Link from "next/link";
 import SectionReveal from "@/components/SectionReveal";
-import VisitOpening from "@/components/VisitOpening";
+import Image from "next/image";
 import SectionBadge from "@/components/ui/SectionBadge";
 import TwoTone from "@/components/ui/TwoTone";
-import StatCard from "@/components/ui/StatCard";
-import PillButton from "@/components/ui/PillButton";
 import DefinitionCard from "@/components/ui/DefinitionCard";
 import {
   AlertTriangle,
@@ -45,8 +43,8 @@ const QUESTIONS = [
   { quote: "어떤 약이 맞는지 모르겠는데 상담받아도 되나요?", answer: "네. 체중 변화와 식사·수면, 복용 중인 약부터 말씀해 주세요. 의료진이 건강 상태를 살펴 감비환이 필요한지 판단하고 처방과 복용량을 설명합니다. 식사 조정만으로 충분한 경우에는 그 방법부터 안내합니다." },
   { quote: "식단을 조절하는데 체중이 그대로예요", answer: "최근 식사량과 식사 시간, 수면, 복용 상황을 함께 확인합니다. 체중 변화가 더딘 이유를 살핀 뒤 생활 관리나 처방을 조정하고, 필요한 경우 대사 상태를 확인하는 검사를 안내합니다." },
   { quote: "복용 후 두근거리거나 잠이 안 오면 어떻게 하나요?", answer: "불편한 증상은 참지 말고 의료진에게 알려주세요. 증상이 시작된 시점과 복용량, 함께 드신 약이나 커피를 확인해 복용을 계속할지, 용량을 바꾸거나 중단할지 안내합니다. 흉통·호흡곤란·실신이 동반되면 답변을 기다리지 말고 바로 119에 연락하세요." },
-  { quote: "감량한 뒤에는 어떻게 관리하나요?", answer: "목표에 가까워지면 체중 추이와 식사 습관을 함께 살펴 복용량을 줄이거나 마칠 시점을 정합니다. 감량 중 유지할 수 있었던 식사와 활동을 생활 속에 이어가도록 계획합니다." },
-  { quote: "운동을 많이 못 하는데 상담받아도 되나요?", answer: "네. 현재 가능한 활동량과 식사 패턴을 말씀해 주세요. 무리한 운동을 전제로 계획하지 않고, 생활에 맞는 식사·활동 계획과 처방 필요성을 함께 살핍니다." },
+  { quote: "감량한 뒤에는 어떻게 관리하나요?", answer: "최근 체중과 식사량을 보고 약을 줄이거나 마칠 시점을 정합니다. 약을 줄인 뒤 유독 배고픈 시간이 생기면 말씀해 주세요." },
+  { quote: "운동을 많이 못 하는데 상담받아도 되나요?", answer: "네. 평소 얼마나 걸으시는지, 하루에 몇 끼를 드시는지 말씀해 주세요. 지금 생활에서 바꿀 수 있는 것부터 정해 봅니다." },
 ];
 
 
@@ -67,46 +65,26 @@ export default function DietProgramPage() {
   return (
     <>
       <JsonLd graph={graph} />
-      <VisitOpening type="diet">
-        <p>저녁만 되면 식욕이 늘거나 식사량을 줄여도 체중이 그대로인가요? 평소 식사 시간과 잠드는 시간, 드시는 약을 알려주세요. 원장님이 감비환을 드셔도 될지 진찰하고 복용량을 정해 드립니다.</p>
-      </VisitOpening>
-
-      <DietVisitNotice />
-      <SectionJumpNav label="일산감비환 안내 목차" items={[["prices", "가격·복용 기간"], ["diet-visit", "상담·처방 과정"], ["diet-faq", "복용 전 궁금한 점"], ["patient-faq", "감량 중 궁금한 점"], ["diet-safety", "복용 중 확인"]]} />
-
-      <section id="prices" className="scroll-mt-24 mx-auto max-w-4xl px-6 py-10">
-        <h2 className="font-serif text-2xl font-semibold text-ink">첫 상담과 일산감비환 비용</h2>
-        <p className="mt-4 text-base leading-relaxed text-muted">처음 오시면 원장님과 약 {DIET_PRICES.consultationMinutes}분 동안 상담합니다. 접수나 검사가 필요한 경우에는 시간이 더 걸립니다.</p>
-        <div className="mt-6"><PriceTable caption="일산감비환 · 1상자 100포" rows={[{ name: "노랑", price: won(DIET_PRICES.yellow) }, { name: "핑크", price: won(DIET_PRICES.pink) }]} /></div>
-        <p className="mt-4 text-base leading-relaxed text-muted">1상자 100포는 하루 1포 기준 100일, 하루 2포 기준 50일 분량입니다. 복용량은 진료 후 정합니다.</p>
-        <Link href="/diet/다이어트한약-기간과-비용" className="mt-4 inline-block text-primary underline underline-offset-4">복용 기간과 비용 자세히 보기 →</Link>
-      </section>
-
-      <PatientJourney id="diet-visit" title="첫 상담부터 복용 후 관리까지" intro="언제 가장 배가 고픈지, 식사 시간이 일정한지 여쭤봅니다. 복용 후에는 식욕과 수면에 어떤 변화가 있었는지 알려주세요." steps={DIET_JOURNEY} />
+      <header id="prices" className="mx-auto grid max-w-5xl scroll-mt-32 items-center gap-6 px-5 py-8 md:grid-cols-2 md:gap-12 md:py-14">
+        <div>
+          <Link href="/" className="text-sm font-semibold text-primary">일산한의원　/　다이어트</Link>
+          <h1 className="mt-3 font-serif text-3xl font-semibold text-ink sm:text-4xl">일산감비환</h1>
+          <p className="mt-4 text-base leading-7">처음 오시면 원장님과 약 {DIET_PRICES.consultationMinutes}분 동안 상담합니다. 접수와 검사 시간은 별도입니다.</p>
+          <p className="mt-2 font-semibold text-primary">다이어트 진료와 처방은 한의원에 오셔야 가능합니다.</p>
+          <div className="mt-5"><PriceTable caption={`일산감비환 · 1상자 ${DIET_PRICES.sachets}포`} rows={[{name:"노랑",price:won(DIET_PRICES.yellow)}, {name:"핑크",price:won(DIET_PRICES.pink)}]} /></div>
+          <p className="mt-4 leading-7 text-muted">하루 한 포면 100일, 두 포면 50일 분량입니다. 하루에 몇 포씩 드실지는 진찰 후 정합니다.</p>
+          <Link href="/diet/다이어트한약-기간과-비용" className="mt-3 inline-block py-2 font-semibold text-primary">복용 기간과 비용 자세히 보기 →</Link>
+        </div>
+        <Image src="/visit-media/gambi.webp" alt="핑크와 노랑 일산감비환 한 상자와 낱개 포장" width={678} height={566} unoptimized loading="eager" className="mx-auto w-full max-w-md rounded-xl" />
+      </header>
+      <SectionJumpNav label="일산감비환 안내 목차" items={[["prices", "가격·복용 기간"], ["diet-visit", "상담·처방 과정"], ["diet-faq", "복용 질문"], ["patient-faq", "증상별 질문"], ["diet-safety", "복용 중 주의사항"]]} />
+      <details className="mx-auto max-w-4xl px-5 py-4"><summary className="cursor-pointer py-2 text-sm font-medium text-primary">비대면 진료 종료 공지 보기</summary><DietVisitNotice /></details>
+      <PatientJourney id="diet-visit" title="감비환을 처음 드신다면" intro="평소 드시는 약이 있다면 약 이름이나 약 봉투 사진을 보여주세요." steps={DIET_JOURNEY} />
 
       {/* ── 정의 + 지표 ── */}
       <section className="bg-[var(--bg)]">
         <div className="section-padding">
           <SectionReveal>
-            {/* 전용 페이지 안내 배너 — 하단 CTA 와 함께 상·하 2곳 */}
-            <div className="mx-auto mb-10 flex max-w-3xl flex-col gap-4 rounded-2xl border border-line bg-surface px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
-              <div className="min-w-0">
-                <p className="text-[15px] font-medium text-ink">
-                  일산감비환 성분과 복용법
-                </p>
-                <p className="mt-1 text-[13px] leading-relaxed text-muted">
-                  노랑과 핑크의 차이, 처음 드시는 방법을 자세히 적어 두었습니다.
-                </p>
-              </div>
-              <PillButton
-                href="https://diet.ilsanhan.com"
-                variant="solid"
-                className="w-full shrink-0 sm:w-auto"
-              >
-                일산감비환 안내 보기 &rarr;
-              </PillButton>
-            </div>
-
             <div className="mx-auto max-w-3xl">
               <DefinitionCard
                 title="일산감비환은 어떤 다이어트 한약인가요?"
@@ -118,12 +96,7 @@ export default function DietProgramPage() {
               </div>
             </div>
 
-            <div className="mx-auto mt-10 grid max-w-3xl grid-cols-1 gap-4 md:grid-cols-3">
-              <StatCard value="9,000" unit="건+" label="2023년 개원 이래 누적 처방" />
-              <StatCard value="혈액검사" label="대사 확인" />
-              <StatCard value="고양·파주" label="내원 지역" />
-            </div>
-          </SectionReveal>
+            </SectionReveal>
         </div>
       </section>
 
@@ -137,7 +110,7 @@ export default function DietProgramPage() {
                 label="환자분들의 질문"
               />
               <div className="mt-4">
-                <TwoTone as="h2" lead="복용 전에 " accent="궁금한 점" />
+                <TwoTone as="h2" lead="처방과 복용에 관해 " accent="자주 묻는 질문" />
               </div>
             </div>
 
@@ -175,7 +148,7 @@ export default function DietProgramPage() {
         </div>
       </section>
 
-      <DietQuestionGuide />
+      <details className="mx-auto max-w-4xl border-y border-line px-5 py-5"><summary className="cursor-pointer py-2 font-semibold text-primary">감비환 복용법과 다이어트 관련 글 더 보기</summary><DietQuestionGuide /></details>
       <LocalBlock {...LOCAL_BLOCKS["/diet/program"]} />
 
       {/* ── CTA ── */}
@@ -184,10 +157,10 @@ export default function DietProgramPage() {
           <SectionReveal>
             <div className="mx-auto max-w-3xl text-center">
               <h2 className="text-[22px] font-semibold text-ink">
-                일산감비환 성분과 복용법
+                일산감비환 상담과 예약
               </h2>
               <p className="mt-3 text-[15px] text-muted">
-                복용 중인 약과 식사·수면에서 불편한 점을 남겨주세요. 의료진이 상담해 드립니다.
+                희망 날짜와 시간을 카카오톡으로 알려주시면 진료 가능한 시간을 안내해 드립니다.
               </p>
 
               <div className="mt-6">
@@ -200,7 +173,7 @@ export default function DietProgramPage() {
               </div>
 
               <ConsultationActions kakaoLabel="일산감비환 상담 문의" className="mt-8" />
-              <p className="mt-5"><a href="https://diet.ilsanhan.com" target="_blank" rel="noopener noreferrer" className="text-sm text-primary underline underline-offset-4">일산감비환 프로그램 자세히 보기 →</a></p>
+              <p className="mt-5"><a href="https://diet.ilsanhan.com" target="_blank" rel="noopener noreferrer" className="text-sm text-primary underline underline-offset-4">노랑과 핑크의 차이 · 성분과 복용법 →</a></p>
             </div>
           </SectionReveal>
         </div>

@@ -1,5 +1,4 @@
 import { CLINIC } from "./clinic";
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { PAIN_PRICE_FAQS, HERBAL_PRICE_FAQS } from "@/lib/visit-guide";
 import type { LocalFaq } from "@/components/LocalBlock";
@@ -13,11 +12,7 @@ export type LocalBlockData = {
 };
 
 const ACCESS =
-  "경의중앙선 풍산역 2번 출구에서 도보 1분이며, 이마트 풍산점 4~7층 주차장에서 3시간 무료주차가 가능합니다. 평일 20시까지 진료해 퇴근 후에도 오실 수 있습니다.";
-
-function UnjeongLink() {
-  return <Link href="/contact#from-unjeong" aria-label="파주 운정에서 일산한의원 오시는 길" className="font-semibold text-primary underline underline-offset-4">파주 운정</Link>;
-}
+  "풍산역 2번 출구에서 도보 1분 · 이마트 풍산점 3층 · 4~7층 주차장 3시간 무료";
 
 const FAQ_ACCESS: LocalFaq[] = [
   {
@@ -33,9 +28,9 @@ const FAQ_ACCESS: LocalFaq[] = [
 /** 진료 페이지 경로 → 지역 문단 블록 */
 export const LOCAL_BLOCKS: Record<string, LocalBlockData> = {
   "/pain/acute": {
-    title: "일산·고양에서 오시는 환자분들께",
+    title: "오늘 침치료를 받으려면",
     paragraphs: [
-      <>일산동구, 일산서구, 덕양구, <UnjeongLink />에서 담 결림과 허리 삐끗, 발목 접질림으로 내원하십니다. 다친 당일에 오시는 분이 많아 일산한의원은 당일 침·물리치료가 가능하도록 운영합니다.</>,
+      "예약 없이 오셔도 당일에 침과 물리치료를 받으실 수 있습니다.",
       ACCESS,
     ],
     faqs: [
@@ -49,9 +44,9 @@ export const LOCAL_BLOCKS: Record<string, LocalBlockData> = {
   },
 
   "/pain/chronic": {
-    title: "일산·고양에서 오시는 환자분들께",
+    title: "다시 진료받으러 오실 때",
     paragraphs: [
-      <>일산동구, 일산서구, 덕양구, <UnjeongLink />에서 어깨·무릎·허리 통증으로 내원하십니다. 고양시 안에서 초음파로 확인한 뒤 추나와 약침을 함께 보는 곳을 찾아 일산한의원으로 오시는 경우가 많습니다.</>,
+      "전에 받은 검사 결과가 있다면 가지고 오세요. 어떤 치료를 받았을 때 얼마나 편했는지도 알려주세요.",
       ACCESS,
     ],
     faqs: [
@@ -61,9 +56,9 @@ export const LOCAL_BLOCKS: Record<string, LocalBlockData> = {
   },
 
   "/accident": {
-    title: "일산·고양에서 오시는 환자분들께",
+    title: "교통사고 진료를 받으러 오실 때",
     paragraphs: [
-      "일산동구, 일산서구, 덕양구, 파주 운정에서 교통사고 후 목·허리 통증으로 내원하십니다. 사고로 차를 수리 맡기신 분이 많아, 일산한의원은 차 없이 오실 수 있는 위치가 도움이 됩니다.",
+      "신분증을 챙겨 오시고 데스크에 보험사 이름과 대인 접수번호를 알려주세요.",
       ACCESS,
     ],
     faqs: [
@@ -76,9 +71,9 @@ export const LOCAL_BLOCKS: Record<string, LocalBlockData> = {
   },
 
   "/internal/dyspepsia": {
-    title: "일산·고양에서 오시는 환자분들께",
+    title: "소화불량 진료를 받으러 오실 때",
     paragraphs: [
-      "일산동구, 일산서구, 덕양구, 파주 운정에서 급체와 반복되는 소화불량으로 내원하십니다. 급하게 체하신 경우가 많아 일산한의원은 당일 침 치료가 가능하도록 운영합니다.",
+      "갑자기 체하셨다면 언제부터 명치가 답답했는지 말씀해 주세요. 당일 침 치료도 가능합니다.",
       ACCESS,
     ],
     faqs: [
@@ -92,9 +87,9 @@ export const LOCAL_BLOCKS: Record<string, LocalBlockData> = {
   },
 
   "/autonomic/care": {
-    title: "일산·고양에서 오시는 환자분들께",
+    title: "어지럼·이명 진료를 받으러 오실 때",
     paragraphs: [
-      "일산동구, 일산서구, 덕양구, 파주 운정에서 이명, 어지럼, 두통으로 내원하십니다. 검사에서 이상이 없다는 말을 듣고 고양시 안에서 다른 접근을 찾아 일산한의원으로 오시는 경우가 많습니다.",
+      "언제 처음 불편하셨는지, 증상이 얼마나 이어지는지 말씀해 주세요. 전에 받은 검사 결과가 있다면 함께 봅니다.",
       ACCESS,
     ],
     faqs: [
@@ -107,9 +102,9 @@ export const LOCAL_BLOCKS: Record<string, LocalBlockData> = {
   },
 
   "/diet/program": {
-    title: "일산·고양에서 오시는 환자분들께",
+    title: "감비환 첫 상담 전에",
     paragraphs: [
-      "일산동구, 일산서구, 덕양구, 파주 운정에서 다이어트 한약 상담으로 내원하십니다. 고양시와 파주에서 오시는 분이 많아, 일산한의원은 평일 야간과 토·일·공휴일에도 상담이 가능하도록 운영합니다.",
+      "드시는 약이 있다면 약 봉투나 사진을 챙겨 주세요. 처음 상담은 한의원에서 진행합니다.",
       ACCESS,
     ],
     faqs: [
@@ -122,9 +117,9 @@ export const LOCAL_BLOCKS: Record<string, LocalBlockData> = {
   },
 
   "/skin/spot": {
-    title: "일산·고양에서 오시는 환자분들께",
+    title: "피부 시술을 예약하려면",
     paragraphs: [
-      <>일산동구, 일산서구, 덕양구, <UnjeongLink />에서 점, 편평사마귀, 쥐젖 제거로 내원하십니다. 고양시 안에서 시술 전에 병변을 먼저 확인해 주는 곳을 찾아 일산한의원으로 오시는 경우가 많습니다.</>,
+      "오실 수 있는 날짜와 시술받고 싶은 부위를 카카오톡으로 알려주세요.",
       ACCESS,
     ],
     faqs: [

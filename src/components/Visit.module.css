@@ -85,7 +85,11 @@
  .panels button[aria-expanded=true]{outline:2px solid var(--primary);outline-offset:2px}
  .panels strong,.panels button[aria-expanded=true] strong{bottom:12px;font-size:clamp(16px,4.4vw,21px)}
  .panels span{bottom:12px;width:22px;height:22px}.panels small{top:10px;font-size:13px}
- .answer{display:block;padding:19px 0 15px}.answer div+div{display:flex;gap:14px;margin-top:7px}
+ .answer{display:flex;flex-direction:column-reverse;align-items:stretch;gap:14px;padding:14px 0}
+ .answer div+div{display:flex;gap:8px}
+ .answer div+div a{justify-content:center;background:#fff;border:1px solid #d9cdbf;border-radius:7px;padding:4px;text-align:center}
+ .answer div+div a:last-child{color:#fff;background:var(--primary);border-color:var(--primary)}
+ .answer div+div a span{display:none}
  .answer a{flex:1;gap:4px;font-size:14px}.answer p{font-size:15px}
  .pain{display:grid;grid-template-columns:1fr 1fr}.pain a{padding:6px 2px;font-size:14px}
  .more{gap:0 16px;padding:10px 0 20px;font-size:14px}

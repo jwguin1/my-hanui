@@ -11,7 +11,7 @@ const steps = [
 
 export default function PainVisitSteps() {
   return <>
-    <p className="mt-4 text-center text-base leading-relaxed text-muted">처음 오실 때도, 다시 오실 때도 같은 기준입니다.</p>
+
     <div className="mt-6 grid grid-cols-2 gap-3">
       <div className="rounded-xl bg-surface p-4"><p className="text-base text-muted">접수부터 기본 치료까지</p><p className="mt-2 text-2xl font-semibold text-primary">40분 이내</p></div>
       <div className="rounded-xl bg-surface p-4"><p className="text-base text-muted">추가 물리치료까지 받으면</p><p className="mt-2 text-2xl font-semibold text-primary">약 70분</p></div>

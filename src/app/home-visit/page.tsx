@@ -33,7 +33,7 @@ export default function HomeVisitPage() {
         <div>
           <p className="text-sm font-semibold tracking-wide text-primary">일산한의원 · 한의 방문진료 시범사업 참여기관</p>
           <h1 className="mt-5 font-serif text-[clamp(32px,6vw,48px)] font-semibold leading-[1.35] tracking-tight text-ink">집으로 찾아가는<br /><span className="text-primary">일산한의원 방문진료</span></h1>
-          <p className="mt-6 max-w-xl text-lg leading-[1.9] text-ink">병원에 가는 일부터 힘겨우셨나요?<br />거동이 불편해 치료를 미뤘던 분을 위해<br className="hidden sm:block" /> 한의사가 익숙한 집으로 찾아갑니다.</p>
+          <p className="mt-6 max-w-xl text-lg leading-[1.9] text-ink">거동이 불편하시면 한의사가 집으로 찾아갑니다. 방문할 동네를 먼저 알려주시면 거리와 진료 일정을 보고 방문 가능한 날을 안내해 드립니다.</p>
           <p className="mb-7 mt-4 text-base leading-relaxed text-muted">환자분의 통증과 움직임, 식사·수면과 복용약까지 함께 살핍니다. 부모님을 위한 상담도 편하게 남겨주세요.</p>
           <ApplyButtons />
           <p className="mt-4 text-base leading-relaxed text-muted">신청 양식을 복사해 카카오톡으로 보내주세요.<br />환자 본인이나 보호자 모두 신청하실 수 있습니다.</p>

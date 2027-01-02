@@ -20,7 +20,7 @@ export default function PigmentationPage() {
   const posts = getAllPosts("skin");
   return <><JsonLd graph={buildGraph({ path: "/skin/pigmentation", name: "색소·홍조·재생치료 – 일산한의원", description, faq: faqEntities([...PIGMENTATION_FAQS, ...clinicFaqItems("/skin/pigmentation")]) })} />
     <SkinTreatmentLayout kind="pigmentation" title={<>색소·홍조·재생치료<br /><span className="text-primary">{PIGMENTATION_PRICES.facePackage}</span></>} description={`얼굴 전체 1회 ${painWon(PIGMENTATION_PRICES.single)} · ${SKIN_LASER_AFTERCARE} 포함. 원장이 진찰한 뒤 시술 범위와 레이저를 정합니다.`}>
-      <SkinSection id="treatments" title="고민이 다른 만큼, 치료도 다르게">
+      <SkinSection id="treatments" title="갈색 반점과 볼의 붉은기, 어떻게 치료하나요?">
         <p>얼굴뿐 아니라 겨드랑이·팔·사타구니·다리의 색소와 착색도 진찰합니다. 필요한 부위를 선택하고, 피부 상태에 맞춰 시술 범위와 계획을 정합니다.</p>
         <p>같은 잡티처럼 보여도 색소의 종류와 깊이가 다릅니다. 피부색, 붉은기, 드러난 혈관과 피부결을 함께 살펴 <strong className="text-ink">치료할 부위·파장·강도</strong>를 정합니다.</p>
         <div className="grid gap-4 sm:grid-cols-2">{LASER_TARGETS.map(item => <article key={item.title} className="rounded-2xl border border-line bg-white p-6"><h3 className="text-xl font-bold text-ink">{item.title}</h3><p className="mt-3 font-semibold text-primary">{item.wavelengths}</p><p className="mt-3">{item.body}</p></article>)}</div>

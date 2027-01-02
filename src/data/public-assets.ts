@@ -4039,5 +4039,17 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/research-assets/PMC9861614/preview-ijerph-20-01522-f0A1-1.webp": {
     "width": 750,
     "height": 770
+  },
+  "/visit-media/gambi.webp": {
+    "width": 678,
+    "height": 566
+  },
+  "/visit-media/rooms.webp": {
+    "width": 446,
+    "height": 326
+  },
+  "/visit-media/ultrasound.webp": {
+    "width": 462,
+    "height": 330
   }
 };

@@ -21,7 +21,7 @@ export const metadata = pageMetadata({ path: "/herbal", title, description });
 export default function HerbalPage() {
   return <>
     <JsonLd graph={buildGraph({ path: "/herbal", name: title, description, faq: faqEntities([...HERBAL_OVERVIEW_FAQS, ...HERBAL_CARE_FAQS]) })} />
-    <PageHeader badge="일산한의원 · 맞춤 한약" lead="몸 상태부터 살피고," accent="필요한 한약을 처방합니다" stacked description="피로·소화·수면 중 가장 불편한 점부터 말씀해 주세요. 현재 몸 상태를 진찰하고, 처방 목적과 기간·비용을 설명드립니다." />
+    <PageHeader badge="일산한의원 · 맞춤 한약" lead="한약을 얼마나" accent="먹어야 할까요?" stacked description="피로·소화·수면 중 가장 불편한 점부터 말씀해 주세요. 무슨 약을 얼마나 드실지, 비용은 얼마인지 처방 전에 설명드립니다." />
     <SectionJumpNav label="한약 안내 목차" items={[["herbal-options", "종류·비용"], ["herbal-visit", "진료 과정"], ["herbal-guide", "조제·복용 관리"], ["questions", "궁금한 질문"], ["related-guides", "함께 읽을 글"]]} />
     <section id="herbal-options" className="scroll-mt-28 px-6 py-12 md:py-16">
       <div className="mx-auto max-w-5xl">
@@ -44,7 +44,7 @@ export default function HerbalPage() {
         <p className="mt-4 text-sm leading-7 text-muted">공진단 등 개별 처방은 구성과 복용 기간에 따라 비용을 별도로 안내합니다.</p>
       </div>
     </section>
-    <PatientJourney id="herbal-visit" title="첫 상담부터 복용 후 변화까지 살핍니다" intro="약 봉투나 복용 중인 제품 사진, 기존 검사 결과가 있으면 가져와 주세요. 없더라도 현재 불편한 증상부터 진료받으실 수 있습니다." steps={HERBAL_JOURNEY} />
+    <PatientJourney id="herbal-visit" title="처음 한약을 지으러 오실 때" intro="약 봉투나 복용 중인 제품 사진, 기존 검사 결과가 있으면 가져와 주세요. 없더라도 현재 불편한 증상부터 진료받으실 수 있습니다." steps={HERBAL_JOURNEY} />
     <CareGuide herbal priceHref="#herbal-options" />
     <HerbalQuestions faqs={HERBAL_OVERVIEW_FAQS} title="한약을 처음 고민할 때 궁금한 점" />
     <RelatedPatientGuides title="내 상황과 가까운 질문을 읽어보세요" items={HERBAL_READINGS} />

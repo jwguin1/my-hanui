@@ -147,10 +147,10 @@ export default function SkinSpotPage() {
       <JsonLd graph={graph} />
       <SkinTreatmentHeader
         kind="spot"
-        title={<>점·편평사마귀·쥐젖 제거<br /><span className="text-primary">두 가지 레이저, 동일한 가격</span></>}
-        description="샤인필 어븀야그와 유펄스 CO₂ 중 병변의 종류와 깊이, 피부 상태에 맞는 레이저를 안내합니다. 통증이나 회복 기간이 걱정돼 어븀야그를 원하시면 진료 때 말씀해 주세요."
-        extra={<p className="mt-3 text-base font-semibold leading-relaxed text-ink">레이저 선택에 따른 추가 비용은 없습니다.</p>}
-      />
+        title="점·편평사마귀·쥐젖 제거"
+          description="어븀야그와 CO₂의 기본 제거비는 같습니다. 원장님이 피부를 보고 어느 레이저로 제거할지 설명드립니다."
+          extra={<p className="mt-3 text-base font-semibold leading-relaxed text-ink">돌출점·쥐젖·비립종은 크기와 제거 방법에 따라 비용이 더 들 수 있습니다.</p>}
+        />
       <SectionJumpNav label="잡티 제거 안내 목차" items={[["prices", "시술 비용"], ["lasers", "레이저 비교"], ["skin-visit", "진찰·시술 과정"], ["retouch", "리터치 안내"], ["skin-faq", "자주 묻는 질문"], ["skin-aftercare", "회복 관리"], ["spot-questions", "질문별 글"]]} />
 
       {/* ── 비용 안내 ── */}

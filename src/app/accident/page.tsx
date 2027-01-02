@@ -76,7 +76,7 @@ const RELATED_POSTS: Array<{ slug: string; title: string }> = [
 const QUESTIONS = [
   {
     quote: "보험사에 뭐라고 해야 하나요?",
-    answer: "대인 사고 접수번호와 담당 보험사를 알려주세요. 일산한의원이 지급보증을 확인하고 사고 부위와 증상을 진료기록에 남깁니다.",
+    answer: "보험사에 “한의원에서 진료받으려고 합니다. 대인 접수번호를 알려주세요”라고 말씀하시면 됩니다. 접수번호를 받으시면 한의원 데스크에 보험사 이름과 함께 알려주세요.",
   },
   {
     quote: "치료비가 얼마나 나오나요?",
@@ -92,7 +92,7 @@ const QUESTIONS = [
   },
   {
     quote: "사고 후 이미 치료를 받았다면 무엇을 알려드릴까요?",
-    answer: "지금까지 받은 치료와 복용 중인 약을 알려주세요. 검사 결과가 있으면 함께 봅니다. 이미 받은 치료와 앞으로 필요한 치료를 나눠 설명하고 자동차보험 적용 범위를 안내합니다.",
+    answer: "어떤 치료를 받으셨는지, 지금 드시는 약은 무엇인지 알려주세요. 검사 결과가 있으면 가져오셔도 됩니다. 보험사에서 부담하는 범위는 저희가 확인합니다.",
   },
   {
     quote: "회사 때문에 시간이 안 돼요",
@@ -228,13 +228,14 @@ export default function AccidentPage() {
         <p className="mb-6 border-l-4 border-amber-600 bg-amber-50 px-4 py-3 text-amber-950">
           사고 후 의식을 잃었거나 심한 두통, 구토, 시야 이상, 갑작스러운 팔다리 힘 빠짐, 걷기 어려움 중 하나라도 있으면 <strong>바로 119에 연락하세요.</strong>
         </p>
+      <h2 id="arrival" className="scroll-mt-32 font-serif text-2xl font-bold">자동차보험 접수 준비물</h2>
+        <p className="mt-3 text-lg font-semibold text-primary">보험사 이름 · 대인 사고 접수번호 · 신분증</p>
+        <p className="mt-2">아직 대인 접수번호가 없으세요? <a className="underline underline-offset-4" href={CLINIC.telHref}>접수 방법 전화 문의</a></p>
+        <p className="mt-3">{insuranceNote}</p>
       </VisitOpening>
 
-      <section aria-labelledby="arrival" className="mx-auto max-w-4xl px-5 pb-12 text-base leading-7 text-ink">
-        <h2 id="arrival" className="scroll-mt-32 font-serif text-2xl font-bold">자동차보험 접수 준비물</h2>
-        <p className="mt-3 text-lg font-semibold text-primary">보험사 이름 · 대인 사고 접수번호 · 신분증</p>
-        <p className="mt-2">아직 접수번호를 받지 못하셨다면 전화로 접수 방법을 문의해 주세요.</p>
-        <p className="mt-3">{insuranceNote}</p>
+      <section id="accident-hours" aria-label="교통사고 진료와 접수 시간" className="mx-auto max-w-4xl px-5 pb-12 text-base leading-7 text-ink">
+
         <p className="mt-3">사고 직후에는 괜찮다가 다음 날부터 목이나 허리가 아프기도 합니다. 원장님이 사고 당시 상황을 듣고 움직임과 감각, 근력을 직접 진찰한 뒤 필요한 검사와 치료를 설명합니다.</p>
         <div className="my-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
           <StatCard value={CLINIC.receptionClose.weekday} label="평일 접수 마감" />

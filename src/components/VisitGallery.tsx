@@ -34,7 +34,7 @@ export function RoomGallery() {
 const visits = [
   { name: "피부미용", image: "/images/clinic/laser-room.webp", href: "/skin", cost: "/pricing#skin", price: "시술별 비용",
     title: "얼굴에 오돌토돌한 게 생겼어요. 뭘 예약해야 하나요?",
-    body: "시술을 미리 고르실 필요는 없어요. 신경 쓰이는 곳을 짚어 주시면 원장님이 피부를 보고 어느 부위까지 치료할지, 비용은 얼마인지 설명해 드립니다." },
+    body: "시술 이름은 모르셔도 됩니다. 카카오톡에 ‘눈가에 오돌토돌한 게 생겼어요’라고 적고 오실 날짜와 시간을 알려주세요." },
   { name: "다이어트", image: "/images/hero/diet-hero-768.webp", href: "/diet/program", cost: "/diet/program#prices", price: "감비환 가격",
     title: "감비환 한 상자는 얼마나 먹나요?",
     body: "하루 한 포씩 드시면 100일, 두 포씩 드시면 50일 분량입니다. 처음 오시면 식사 시간과 수면 습관, 드시는 약을 여쭤보고 복용량을 정합니다." },
@@ -48,6 +48,19 @@ const visits = [
 
 export function CareSelector({ children }: { children: React.ReactNode }) {
   const [choice, setChoice] = useState(0);
+  function choose(index: number) {
+    setChoice(index);
+    if (!window.matchMedia("(max-width: 767px)").matches) return;
+    requestAnimationFrame(() => {
+      const panel = document.getElementById("answer-" + index);
+      if (!panel || panel.hidden) return;
+      const bounds = panel.getBoundingClientRect();
+      const bar = document.querySelector("[data-mobile-consultation]");
+      const bottom = bar?.getBoundingClientRect().top || window.innerHeight;
+      const delta = Math.min(bounds.bottom + 12 - bottom, bounds.top - 104);
+      if (delta > 0) window.scrollBy({ top: delta, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+    });
+  }
   return <section id="treatment-guide" className={styles.selector} aria-labelledby="care-title">
     <div className={styles.heading}>
       <h2 id="care-title">어떤 진료를 찾으세요?</h2>
@@ -55,7 +68,7 @@ export function CareSelector({ children }: { children: React.ReactNode }) {
     </div>
     <div className={styles.panels}>
       {visits.map((v, i) => <button key={v.href} type="button" aria-expanded={choice === i} aria-disabled={choice === i}
-        id={"field-"+i} aria-controls={"answer-"+i} onClick={() => setChoice(i)}>
+        id={"field-"+i} aria-controls={"answer-"+i} onClick={() => choose(i)}>
         <Image src={v.image} alt="" width={i===1?768:960} height={i===1?768:i===2?640:720} unoptimized />
         <small aria-hidden="true">0{i+1}</small>
         <strong>{v.name}</strong>
@@ -66,7 +79,7 @@ export function CareSelector({ children }: { children: React.ReactNode }) {
       {visits.map((v,i) => <div role="region" aria-labelledby={"field-"+i} key={v.href} hidden={choice !== i} id={"answer-"+i}>
         <div className={styles.answer}>
           <div><h3>{v.title}</h3><p>{v.body}</p></div>
-          <div><Link href={v.href}>{i===3?"부위별 질문":v.name+" 안내"} <span aria-hidden="true">→</span></Link><Link href={v.cost}>{v.price} <span aria-hidden="true">→</span></Link></div>
+          <div><Link href={v.href}>{i===3?"아픈 곳으로 찾기":v.name+" 안내"} <span aria-hidden="true">→</span></Link><Link href={v.cost}>{v.price} <span aria-hidden="true">→</span></Link></div>
         </div>
         {i === 3 && children}
       </div>)}

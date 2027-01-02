@@ -16,7 +16,7 @@ export default function LiftingPage() {
   const posts = getAllPosts("skin").filter(p => LIFTING_SLUGS.includes(p.slug));
   return <><JsonLd graph={buildGraph({path:"/skin/lifting",name:"더블리프팅·슈링크·볼뉴머 – 일산한의원",description,faq:faqEntities([...LIFTING_FAQS])})}/>
     <SkinTreatmentLayout kind="lifting" title={<><span className="text-[#792d44]">더블리프팅</span><br/>1회 {skinPrice(DOUBLE_LIFTING.single)}</>} description={`${DOUBLE_LIFTING.scope}을 함께 진행합니다. 더블리프팅 시술 간격은 ${DOUBLE_LIFTING.interval}입니다.`}>
-      <SkinSection id="treatments" title="얼굴선과 피부 탄력, 두 가지를 함께 봅니다.">
+      <SkinSection id="treatments" title="턱선과 입 옆 중 어디가 더 신경 쓰이세요?">
         <div className="grid gap-5 sm:grid-cols-2"><div className="rounded-2xl border border-line bg-white p-6"><p className="text-sm font-semibold text-[#792d44]">집속 초음파 · HIFU</p><h3 className="mt-2 text-xl font-bold text-ink">슈링크 유니버스</h3><p className="mt-4">목표 깊이에 초음파 에너지를 모아 열 반응을 유도합니다. 입 옆 처짐과 턱선처럼 얼굴의 윤곽이 달라진 부분을 중심으로 치료 부위를 정합니다.</p></div><div className="rounded-2xl border border-line bg-white p-6"><p className="text-sm font-semibold text-[#792d44]">단극성 고주파 · RF</p><h3 className="mt-2 text-xl font-bold text-ink">볼뉴머</h3><p className="mt-4">6.78MHz 고주파 열에너지를 활용해 피부의 탄력과 잔주름을 관리합니다. 피부 두께와 탄력을 살피고, 쿨링 시스템으로 피부 표면을 보호하며 진행합니다.</p></div></div>
         <p>얼굴에서 볼륨을 유지할 곳과 처짐을 관리할 곳을 나누어 살펴봅니다. 이전 리프팅·필러 시술의 날짜와 부위를 알려주시면 치료 계획에 반영합니다.</p>
       </SkinSection>

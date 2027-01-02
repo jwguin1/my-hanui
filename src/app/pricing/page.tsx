@@ -36,7 +36,11 @@ function DetailLink({ href, children }: { href: string; children: ReactNode }) {
 export default function PricingPage() {
   return <>
     <JsonLd graph={buildGraph({ path: "/pricing", name: "진료비·시간 안내 – 일산한의원", description, faq: faqEntities(PRICING_VISIT_FAQS) })} />
-    <PageHeader badge="방문 전 안내" lead="진료비와 소요 시간," accent="미리 확인하세요" stacked description="받으실 치료의 비용과 포함 항목을 살펴보고, 방문 일정을 편하게 정하세요." />
+    <PageHeader badge="방문 전 안내" lead="진료비와 " accent="소요 시간" description="추나 비용에는 기본 진료비가 포함됩니다. 초음파 유도하 약침은 비급여 비용이 별도로 듭니다." />
+    <nav aria-label="자주 찾는 진료비" className="mx-auto grid max-w-4xl grid-cols-2 gap-2 px-5 py-5 sm:grid-cols-4">
+      {[["#skin", "피부 시술"], ["#diet", "일산감비환"], ["#pain", "통증·추나·약침"], ["/accident#arrival", "자동차보험"]].map(([href,label]) =>
+        <Link key={href} href={href} className="flex min-h-12 items-center justify-center rounded-lg border border-line bg-surface text-sm font-semibold text-primary hover:underline">{label} →</Link>)}
+    </nav>
     <SectionJumpNav label="진료비 안내 항목" items={[["pain", "통증·추나·약침"], ["certificates", "제증명 수수료"], ["questions", "추가 비용·이용 질문"], ["home-visit", "방문진료"], ["herbal", "보험한약·체질보약"], ["diet", "일산감비환"], ["skin", "피부·제모·리프팅"], ["hours", "진료·접수 시간"]]} />
     <div className="mx-auto max-w-4xl px-6">
       <PriceSection id="pain" title="통증치료 · 추나 · 초음파 유도 약침">

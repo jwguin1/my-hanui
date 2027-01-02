@@ -60,17 +60,17 @@ const EMPTY_STATE_LINKS: Record<
   diet: {
     href: "/diet/program",
     title: "일산감비환 처방 안내",
-    blurb: "복용 방식과 확인해야 할 증상을 정리했습니다.",
+    blurb: "한 상자 분량, 복용 시간, 약을 드신 뒤 불편할 때",
   },
   skin: {
     href: "/skin/spot",
     title: "점 · 편평사마귀 · 쥐젖 제거 안내",
-    blurb: "부위별 비용과 시술 후 관리까지 정리했습니다.",
+    blurb: "얼굴과 목의 시술비, 레이저 시술 후 관리",
   },
   autonomic: {
     href: "/autonomic/care",
     title: "이명 · 어지럼 · 두통 치료 안내",
-    blurb: "증상별 치료 기준과 먼저 확인할 것을 정리했습니다.",
+    blurb: "증상이 시작된 시점과 불편한 상황에 따라 진료합니다.",
   },
 };
 
@@ -238,10 +238,10 @@ export default function CategoryListPage({ category }: { category: Category }) {
                 </h2>
                 <p className="mt-2 text-[0.85rem] leading-relaxed text-muted">
                   {category === "diet"
-                    ? "복용 방식과 확인해야 할 증상을 정리했습니다."
+                    ? "한 상자 분량, 복용 시간, 약을 드신 뒤 불편할 때"
                     : category === "skin"
-                      ? "부위별 비용과 시술 후 관리까지 정리했습니다."
-                      : "증상별 치료 기준과 먼저 확인할 것을 정리했습니다."}
+                      ? "얼굴과 목의 시술비, 레이저 시술 후 관리"
+                      : "증상이 시작된 시점과 불편한 상황에 따라 진료합니다."}
                 </p>
               </div>
               <span
@@ -318,7 +318,7 @@ export default function CategoryListPage({ category }: { category: Category }) {
                       </Link>
                     )}
                   </div>
-                  <ul className="mt-4 space-y-2.5">
+                  <QuestionLinks fold={category === "pain"}>
                     {group.items.map((post) => (
                       <li key={post.slug}>
                         <Link
@@ -337,7 +337,7 @@ export default function CategoryListPage({ category }: { category: Category }) {
                         </Link>
                       </li>
                     ))}
-                  </ul>
+                  </QuestionLinks>
                   {category === "pain" && group.name === "어깨" && (
                     <Link href={postPath("pain","목디스크-등통증")} className="mt-3 block rounded-xl bg-[#eff6f2] px-4 py-4 text-[16px] font-semibold text-[#155449]">
                       승모근이 자꾸 뭉쳐요. 목 때문인가요, 어깨 때문인가요? →
@@ -476,4 +476,18 @@ export default function CategoryListPage({ category }: { category: Category }) {
       {category === "pain" && <MobileConsultationBar label="통증 진료 문의" />}
     </>
   );
+}
+
+function QuestionLinks({ children, fold }: { children: React.ReactNode[]; fold: boolean }) {
+  if (!fold || children.length <= 3) return <ul className="mt-4 space-y-2.5">{children}</ul>;
+  return <>
+    <ul className="mt-4 space-y-2.5">{children.slice(0, 3)}</ul>
+    <details className="group mt-2">
+      <summary className="min-h-11 cursor-pointer py-3 font-semibold text-primary">
+        <span className="group-open:hidden">질문 {children.length - 3}개 더 보기</span>
+        <span className="hidden group-open:inline">질문 접기</span>
+      </summary>
+      <ul className="space-y-2.5">{children.slice(3)}</ul>
+    </details>
+  </>;
 }

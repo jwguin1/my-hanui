@@ -71,8 +71,8 @@ export const CAROUSEL_TARGETS = {
     title: "병원 소개 – 이마트 풍산점 3층",
     navLabel: "병원 소개",
     hero: {
-      src: "/images/hero/about-hero.jpg",
-      alt: "일산한의원 병원 소개 – 이마트 풍산점 3층",
+      src: "/images/clinic/therapy-hall.webp",
+      alt: "일산한의원 물리치료실의 치료대와 안마의자",
     },
   },
   contact: {

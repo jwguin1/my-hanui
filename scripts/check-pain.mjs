@@ -87,7 +87,7 @@ if(process.env.BASE){
     assert(!screen.includes("tel:119") && !screen.includes("개별 진단을 대신"), key);
     for(const n of related[key])assert(screen.includes("/pain/"+n),n);
     if(!["손에-힘이-빠질때","다리힘-발끝이-끌릴때"].includes(key)){
-      for(const match of ["tel:031-976-7706","pf.kakao.com/_eXXun/chat","/pricing#pain","/pain/acute#visit-guide","문자에서 확인하세요"])assert(screen.includes(match),key+" "+match);
+      for(const match of ["tel:031-976-7706","pf.kakao.com/_eXXun/chat","/pricing#pain","/pain/acute#visit-guide","예약하신 분은 문자로 안내받은 날짜를 확인하세요.", "진료시간에 담당 원장님과 상담을 연결해 드립니다."])assert(screen.includes(match),key+" "+match);
     }
     for(const [,path] of items.get(key).content.matchAll(/!\[.*?\]\((.*?)\)/g)) assert(screen.includes(path),path);
   };

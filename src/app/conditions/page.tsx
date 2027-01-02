@@ -8,7 +8,7 @@ import JsonLd from "@/components/JsonLd";
 import PageHeader from "@/components/ui/PageHeader";
 import QuestionDirectory from "@/components/QuestionDirectory";
 
-const description = "허리·어깨 통증, 소화불량, 수면·어지럼, 여성 건강과 피부 고민. 증상과 검사별로 필요한 진료, 준비 자료, 일산한의원의 실제 치료를 알아보세요.";
+const description = "허리·어깨 통증, 소화불량, 수면·어지럼, 여성 건강과 피부 고민. 불편한 곳을 고르면 진료 방법과 미리 챙겨 오실 것을 볼 수 있습니다.";
 export const metadata = pageMetadata({ path: "/conditions", title: "일산 증상·검사별 진료 선택 | 환자 질문과 답", description });
 
 export default function ConditionsPage() {
@@ -21,7 +21,7 @@ export default function ConditionsPage() {
   const list = itemListNode("/conditions", "question-list", "증상·검사별 진료 선택 질문", entries.map(e => ({ name: e.title, url: `https://www.ilsanhan.com${e.href}` })));
   return <>
     <JsonLd graph={buildGraph({ path: "/conditions", name: "일산 증상·검사별 진료 선택", description, mainEntity: ref(pageId("/conditions", "question-list")), nodes: [list] })} />
-    <PageHeader badge="증상별 질문과 답" lead="불편한 증상부터," accent="의료진이 함께 살핍니다" stacked description={description} />
+    <PageHeader badge="증상별 질문과 답" lead="어디가" accent="가장 불편하세요?" stacked description={description} />
     <div className="mx-auto max-w-6xl px-6">
       <p className="rounded-2xl border border-line bg-surface p-5 text-[16px] leading-8 text-ink">증상의 원인이나 필요한 검사를 미리 정하지 않고 오셔도 됩니다. 원장님이 직접 진찰하고 필요하면 원내에서 초음파나 혈액검사를 합니다. 추가 검사가 필요할 때는 그 이유를 설명합니다. 각 글에서 증상별 진료 과정과 실제 치료 내용을 확인하세요.</p>
       <nav aria-label="원내 진료와 방문 안내" className="mt-6 flex flex-wrap gap-x-6 gap-y-4 text-primary">

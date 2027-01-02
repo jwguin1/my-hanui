@@ -1,7 +1,7 @@
 /** 원내에서 제공한 공간·진료 사진. */
 export const CLINIC_PHOTOS = {
-  entrance: { src: "/images/clinic/entrance.webp", width: 1280, height: 846, title: "이마트 풍산점 3층에서 만나요", alt: "일산한의원 간판과 정면 출입구", caption: "이마트 풍산점 3층의 일산한의원 입구입니다. 간판을 확인하고 안쪽 데스크에서 접수해 주세요." },
-  reception: { src: "/images/clinic/reception.webp", width: 1280, height: 853, title: "방문하시면 데스크에서 안내합니다", alt: "일산한의원 접수 데스크와 내부 복도", caption: "처음 방문하셨다면 불편한 부위와 원하시는 진료를 알려주세요. 다른 병원 검사 결과를 가져오셨다면 함께 말씀해 주세요." },
+  entrance: { src: "/images/clinic/entrance.webp", width: 1280, height: 846, title: "3층 에스컬레이터 앞", alt: "일산한의원 간판과 정면 출입구", caption: "주차장에서 엘리베이터를 타셨다면 3층에서 내려 왼쪽 끝으로 오세요." },
+  reception: { src: "/images/clinic/reception.webp", width: 1280, height: 853, title: "유리문 안쪽 접수대", alt: "일산한의원 접수 데스크와 내부 복도", caption: "처음 오셨다면 어디가 불편하신지 말씀해 주세요. 전에 받은 검사 결과가 있으면 함께 보여주세요." },
   room: { src: "/images/clinic/treatment-room.webp", width: 1280, height: 853, title: "침·기본 물리치료를 받는 공간", alt: "커튼으로 구분된 일산한의원 치료실과 치료 장비", caption: "침 치료와 기본 ICT 물리치료를 받는 공간입니다. 초진·재진 모두 접수부터 기본 치료까지 40분 이내 소요됩니다." },
   acupuncture: { src: "/images/clinic/acupuncture.webp", width: 1280, height: 853, title: "침치료", alt: "목과 어깨 부위에 침 치료를 진행하는 모습", caption: "어느 쪽으로 목을 돌릴 때 더 아픈지 말씀해 주세요. 침을 맞은 뒤 같은 방향으로 다시 돌려 봅니다." },
   ict: { src: "/images/clinic/ict.webp", width: 1280, height: 853, title: "기본 치료에 포함되는 ICT 물리치료", alt: "목과 어깨 부위에 ICT 물리치료 전극을 부착하는 모습", caption: "ICT는 기본 통증 치료에 포함되는 간섭파 물리치료입니다. 전극을 부착하고 치료 강도를 조절합니다." },
