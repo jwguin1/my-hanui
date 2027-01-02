@@ -148,7 +148,7 @@ const COMPARE_ROWS = [
     left: "근육·근막의 일시적 긴장",
     right: "힘줄·인대·관절·신경",
   },
-  { label: "확인", left: "문진과 이학검사", right: "초음파로 직접 확인" },
+  { label: "확인", left: "문진과 이학검사", right: "진찰 후 필요시 초음파 검사" },
   { label: "치료", left: "침 · 물리치료 · 부항", right: "추나 · 초음파 약침" },
   { label: "경과 확인", left: "3회 치료 후 재평가", right: "주 1~2회, 5회 치료 후 재평가" },
 ];
@@ -215,8 +215,8 @@ export default function ChronicPainPage() {
       <PageHeader
         badge="통증 치료"
         icon={<Stethoscope size={15} />}
-        lead="오래가는 통증,"
-        accent="원인과 치료 계획을 다시 살핍니다"
+        lead="치료를 받아도"
+        accent="같은 곳이 자꾸 아프다면"
         stacked
       />
       <TreatmentPriceLink />
@@ -229,13 +229,12 @@ export default function ChronicPainPage() {
           <SectionReveal>
             <div className="mx-auto max-w-3xl">
               <DefinitionCard
-                title="만성 통증이란?"
-                body="침과 물리치료를 3회 받아도 변화가 없거나, 좋아졌다가 같은 자리가 반복해서 아픈 경우입니다. 이때는 근육이 아니라 힘줄·인대·관절·신경에 원인이 남아 있는 경우가 많습니다. 눈으로 보이지 않으니 초음파로 확인한 뒤 치료 방향을 정합니다."
+                title="다시 진찰할 때 무엇을 보나요?"
+                body="처음 아팠을 때와 지금을 비교합니다. 예를 들어 어깨가 아프다면 팔을 올릴 때 아픈지, 밤에 옆으로 누울 때 아픈지 여쭤봅니다. 필요하면 초음파로 힘줄과 주변 조직을 확인합니다."
               />
 
               <div className="mt-8 text-center text-[15px] leading-relaxed text-muted">
-                <p>원인을 확인하지 않으면 같은 치료를 반복하게 됩니다.</p>
-                <p>초음파로 먼저 보고, 필요한 치료를 정합니다.</p>
+                <p>치료 직후에는 편하다가 다시 아프다면, 며칠 만에 통증이 돌아오는지도 알려주세요.</p>
               </div>
 
               {/* 초음파 서술의 정본. FAQ 에는 짧은 답만 두고 설명은 여기 한 곳에 모은다 —
@@ -267,7 +266,7 @@ export default function ChronicPainPage() {
                 <TwoTone as="h2" lead="이런 말씀을 " accent="많이 하십니다" />
               </div>
               <p className="mt-4 text-[14px] text-muted">
-                진료실에서 실제로 듣는 질문들입니다
+                통증이 오래갈 때 자주 묻는 질문
               </p>
             </div>
 
@@ -290,7 +289,7 @@ export default function ChronicPainPage() {
                 <TwoTone as="h2" lead="이런 " accent="경우입니다" />
               </div>
               <p className="mt-4 text-[14px] text-muted">
-                만성으로 넘어간 통증에서 자주 확인되는 원인입니다
+                어떤 동작이 불편하세요?
               </p>
             </div>
 

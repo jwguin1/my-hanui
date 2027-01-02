@@ -4,7 +4,7 @@ import ConsultationActions from "@/components/ConsultationActions";
 import type { Metadata } from "next";
 import Link from "next/link";
 import SectionReveal from "@/components/SectionReveal";
-import PageHeader from "@/components/ui/PageHeader";
+import VisitOpening from "@/components/VisitOpening";
 import SectionBadge from "@/components/ui/SectionBadge";
 import TwoTone from "@/components/ui/TwoTone";
 import IconTile from "@/components/ui/IconTile";
@@ -24,7 +24,6 @@ import {
   Moon,
   Needle,
   Spine,
-  Stethoscope,
   Zap,
 } from "@/components/ui/icons";
 import { CLINIC } from "@/lib/clinic";
@@ -132,13 +131,13 @@ const SYMPTOMS = [
 const REASONS = [
   {
     no: "01",
-    title: "움직임부터 확인합니다",
+    title: "고개를 돌릴 때 아프다면",
     body: "원장님이 고개를 돌리거나 허리를 숙일 때 아픈 지점을 확인하고 추나가 필요한지 설명합니다.",
   },
   {
     no: "02",
     title: "물리치료실이 따로 있습니다",
-    body: "늘어난 근육을 충분히 이완할 공간과 시간을 확보했습니다.",
+    body: "침치료를 마친 뒤 물리치료실에서 추가로 치료받을 수 있습니다.",
   },
   {
     no: "03",
@@ -157,8 +156,8 @@ const REASONS = [
   },
   {
     no: "06",
-    title: "7인이 나눠 봅니다",
-    body: "진료를 원하는 원장님이 있다면 요일별 진료 시간표를 확인해 주세요.",
+    title: "원장님마다 진료일이 다릅니다",
+    body: "지난번에 진료받은 원장님을 다시 뵙고 싶으시면 요일별 시간표를 확인해 주세요.",
   },
 ];
 
@@ -171,7 +170,7 @@ const TREATMENTS = [
   {
     icon: <Zap />,
     title: "물리치료",
-    body: "별도 물리치료실에서 늘어난 근육을 충분히 이완합니다.",
+    body: "아픈 부위에 전극을 붙이고 불편하지 않도록 강도를 조절합니다.",
   },
   {
     icon: <Needle />,
@@ -225,19 +224,14 @@ export default function AccidentPage() {
   return (
     <>
       <JsonLd graph={graph} />
-      <PageHeader
-        badge="교통사고"
-        icon={<Stethoscope size={15} />}
-        lead="교통사고 진료,"
-        accent="방문 전 확인하세요"
-        stacked
-      />
-
-      <section aria-labelledby="arrival" className="mx-auto max-w-4xl px-5 pb-12 text-base leading-7 text-ink">
+      <VisitOpening type="accident">
         <p className="mb-6 border-l-4 border-amber-600 bg-amber-50 px-4 py-3 text-amber-950">
           사고 후 의식을 잃었거나 심한 두통, 구토, 시야 이상, 갑작스러운 팔다리 힘 빠짐, 걷기 어려움 중 하나라도 있으면 <strong>바로 119에 연락하세요.</strong>
         </p>
-        <h2 id="arrival" className="font-serif text-2xl font-bold">자동차보험 접수 준비물</h2>
+      </VisitOpening>
+
+      <section aria-labelledby="arrival" className="mx-auto max-w-4xl px-5 pb-12 text-base leading-7 text-ink">
+        <h2 id="arrival" className="scroll-mt-32 font-serif text-2xl font-bold">자동차보험 접수 준비물</h2>
         <p className="mt-3 text-lg font-semibold text-primary">보험사 이름 · 대인 사고 접수번호 · 신분증</p>
         <p className="mt-2">아직 접수번호를 받지 못하셨다면 전화로 접수 방법을 문의해 주세요.</p>
         <p className="mt-3">{insuranceNote}</p>
@@ -264,7 +258,7 @@ export default function AccidentPage() {
                 label="환자분들의 질문"
               />
               <div className="mt-4">
-                <TwoTone as="h2" lead="이런 말씀을 " accent="많이 하십니다" />
+                <TwoTone as="h2" lead="보험 접수와 진료, " accent="자주 묻는 질문" />
               </div>
             </div>
 
@@ -314,8 +308,8 @@ export default function AccidentPage() {
               <div className="mt-4">
                 <TwoTone
                   as="h2"
-                  lead="교통사고 환자분들이 "
-                  accent="찾아오시는 이유"
+                  lead="사고 후 진료와 "
+                  accent="방문 안내"
                 />
               </div>
             </div>
@@ -377,7 +371,7 @@ export default function AccidentPage() {
             <div className="mx-auto max-w-3xl text-center">
               <SectionBadge icon={<ListCheck size={15} />} label="접수 안내" />
               <div className="mt-4">
-                <TwoTone as="h2" lead="접수는 " accent="이렇게 하시면 됩니다" />
+                <TwoTone as="h2" lead="사고 접수부터 " accent="첫 진료까지" />
               </div>
             </div>
 

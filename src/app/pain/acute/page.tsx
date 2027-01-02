@@ -172,7 +172,7 @@ const REASONS = [
   {
     no: "03",
     title: "건강보험을 먼저 씁니다",
-    body: "보험 범위에서 되는 치료를 먼저 권해드립니다.",
+    body: "건강보험이 적용되는 치료와 본인부담금을 먼저 알려드립니다.",
   },
   {
     no: "04",
@@ -199,7 +199,7 @@ const PROCESS = [
     body: CARE_GUIDE.acuteReview,
   },
   {
-    title: "종결 또는 정밀 확인",
+    title: "치료를 마쳐도 될까요?",
     body: "편해졌다면 치료를 마무리합니다. 여전히 불편하다면 처음 아팠던 동작을 다시 보고 초음파 등 필요한 검사를 정합니다.",
   },
 ];
@@ -224,8 +224,8 @@ export default function AcutePainPage() {
       <PageHeader
         badge="통증 치료"
         icon={<Stethoscope size={15} />}
-        lead="담 결리고 삐끗한 통증,"
-        accent="아픈 움직임부터 살핍니다"
+        lead="갑자기 목에 담이 결리거나"
+        accent="허리를 삐끗했을 때"
         stacked
       />
       <TreatmentPriceLink />
@@ -239,12 +239,12 @@ export default function AcutePainPage() {
             <div className="mx-auto max-w-3xl">
               <DefinitionCard
                 title="급성 통증이란?"
-                body="자고 일어나 목이 안 돌아가거나, 무거운 걸 들다 허리가 꺾이는 통증입니다. 근육과 근막의 상태를 살피고 침·물리치료로 접근합니다. 처음 3일은 매일 치료를 안내하며, 3회 치료 후 통증과 움직임의 변화를 확인합니다."
+                body="자고 일어나 목이 안 돌아가거나, 무거운 걸 들다 허리가 꺾이는 통증입니다. 근육과 근막의 상태를 살피고 침과 물리치료가 도움이 될지 설명해 드립니다. 처음 3일은 매일 치료를 안내하며, 3회 치료 후 통증과 움직임의 변화를 확인합니다."
               />
 
               <div className="mt-8 text-center text-[15px] leading-relaxed text-muted">
-                <p>증상의 시기에 따라 치료 방법이 달라집니다.</p>
-                <p>먼저 필요한 만큼만, 건강보험 범위에서 진행합니다.</p>
+                <p>다친 날과 지금 가장 아픈 동작을 말씀해 주세요.</p>
+                <p>건강보험이 적용되는 치료부터 설명해 드립니다.</p>
               </div>
             </div>
 
@@ -408,8 +408,8 @@ export default function AcutePainPage() {
               <div className="mt-4">
                 <TwoTone
                   as="h2"
-                  lead="일산한의원 통증 치료가 "
-                  accent="다른 이유"
+                  lead="치료 전에 "
+                  accent="알아두실 점"
                 />
               </div>
             </div>
@@ -441,7 +441,7 @@ export default function AcutePainPage() {
             <div className="mx-auto max-w-3xl text-center">
               <SectionBadge icon={<ListCheck size={15} />} label="치료 과정" />
               <div className="mt-4">
-                <TwoTone as="h2" lead="첫 방문부터 " accent="종결까지" />
+                <TwoTone as="h2" lead="첫 방문부터 " accent="치료를 마칠 때까지" />
               </div>
             </div>
 

@@ -35,8 +35,10 @@ export const SITE_NAV: NavGroup[] = [
     label: "진료",
     sections: [
       {
-        label: "통증 · 근골격",
+        label: "통증진료",
         items: [
+          { href: "/pain/acute#acupuncture", label: "침치료" },
+          { href: "/pain/acute#physical-therapy", label: "물리치료" },
           { href: "/pain/acute", label: "급성 통증" },
           { href: "/pain/chronic", label: "만성 통증" },
           { href: "/pain/chuna", label: "추나치료" },

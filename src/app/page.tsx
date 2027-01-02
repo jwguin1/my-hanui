@@ -1,11 +1,12 @@
 import MobileConsultationBar from "@/components/MobileConsultationBar";
-import ClinicPhoto from "@/components/ClinicPhoto";
+import Image from "next/image";
+import styles from "@/components/Visit.module.css";
 import { PainBodyLinks } from "@/components/PainSymptomFinder";
 import ConsultationActions from "@/components/ConsultationActions";
 import Link from "next/link";
-import { CAROUSEL_TARGETS } from "@/lib/carousel-targets";
+
 import Hero from "@/components/Hero";
-import VideoPoster from "@/components/VideoPoster";
+
 import { VISIT_FAQS } from "@/lib/visit-guide";
 import SectionReveal from "@/components/SectionReveal";
 import VerifyClinicSection from "@/components/VerifyClinicSection";
@@ -16,8 +17,6 @@ import {
   HelpCircle,
   MapPin,
   PlayerPlay,
-  Quote,
-  Stethoscope,
 } from "@/components/ui/icons";
 import { fetchLatestVideos } from "@/lib/youtube";
 import { SITE_URL } from "@/lib/categories";
@@ -68,18 +67,6 @@ const TRUST_STATS = [
  */
 const TRUST_STATS_SOURCE = `${CLINIC.foundingYear}년 개원 이래 누적 · 원내 진료기록(EMR) 기준`;
 
-const WHY_CARDS = [
-  { photo: "ultrasound" as const, heading: "초음파로 확인", body: "필요한 부위를 살펴 통증의 원인과 치료 방향을 설명합니다.", href: "/examination", linkLabel: "초음파·혈액검사 안내" },
-  { photo: "chuna" as const, heading: "7인 한의사 협진", body: "각 원장의 경력과 진료 분야를 확인하세요.", href: "/doctor", linkLabel: "의료진 소개" },
-  { photo: "ict" as const, heading: "경과에 맞춘 치료", body: "통증과 움직임의 변화를 살펴 다음 치료를 정합니다.", href: "/pain/acute#visit-guide", linkLabel: "치료 과정 안내" },
-];
-
-const PHILOSOPHY = [
-  { title: "증상부터 듣습니다", body: "불편한 점과 기존 검사 결과를 함께 살핍니다." },
-  { title: "치료와 비용을 설명합니다", body: "필요한 치료를 이해하고 결정하실 수 있도록 안내합니다." },
-  { title: "치료 후에도 함께합니다", body: "관리 방법과 다음 진료 계획을 알려드립니다." },
-];
-
 // 최신 발행일 대신 첫 방문자의 관심 분야를 기준으로 선택한다.
 // 화면과 ItemList는 같은 배열을 사용한다. 실제 질문 빈도 순위를 의미하지 않는다.
 const RECOMMENDED_READINGS = [
@@ -89,15 +76,15 @@ const RECOMMENDED_READINGS = [
   { category: "피부 · 미용", title: "롱펄스 제네시스 토닝과 색소 치료는 어떻게 다른가요?", href: "/skin/제네시스-색소레이저-차이" },
 ];
 
-// Hero의 8개 진료 바로가기와 대응하는 ItemList 정보.
+// 메인 사진 네 개와 추가 진료 네 개의 순서에 맞춘 ItemList.
 // 상세 진료 안내로 직접 연결하고, 전체 글 목록은 하단과 푸터에서 안내한다.
 const TREATMENT_LINKS = [
-  { href: "/pain", heading: "통증치료", ogImage: "/images/cards/pain-acute.png" },
+  { href: "/skin", heading: "피부·레이저", ogImage: "/images/cards/skin-spot.png" },
+  { href: "/diet/program", heading: "일산감비환", ogImage: "/images/cards/diet-program.png" },
   { href: "/accident", heading: "교통사고", ogImage: "/images/cards/accident.png" },
+  { href: "/pain", heading: "통증치료", ogImage: "/images/cards/pain-acute.png" },
   { href: "/herbal/insurance", heading: "보험한약", ogImage: "/herbal/insurance/opengraph-image" },
   { href: "/herbal/tonic", heading: "체질보약", ogImage: "/herbal/tonic/opengraph-image" },
-  { href: "/diet/program", heading: "일산감비환", ogImage: "/images/cards/diet-program.png" },
-  { href: "/skin", heading: "피부·레이저", ogImage: "/images/cards/skin-spot.png" },
   { href: "/home-visit", heading: "방문진료", ogImage: "/home-visit/opengraph-image" },
   { href: "/herbs", heading: "오늘의 한약", ogImage: "/herbal/tonic/opengraph-image" },
 ] as const;
@@ -121,7 +108,7 @@ export default async function Home() {
     path: "/",
     name: HOME_TITLE,
     description: HOME_DESCRIPTION,
-    image: CAROUSEL_TARGETS.doctor.hero.src,
+    image: "/images/hero/doctor-seven-natural-hero.jpg",
     faq: faqEntities(FAQS),
     nodes: [
       treatmentListNode,
@@ -135,55 +122,34 @@ export default async function Home() {
       {/* ── Hero ── */}
       <Hero />
 
-      <VerifyClinicSection />
-
-      {/* ── 첫 방문 과정과 진료철학 ── */}
-      <section id="philosophy" className="scroll-mt-24 bg-[var(--bg)]">
-        <div id="visit-process" className="section-padding scroll-mt-24 !py-10 md:!py-16">
-          <SectionReveal>
-            <div className="text-center">
-              <SectionBadge icon={<Quote size={15} />} label="진료철학" />
-              <div className="mt-4"><TwoTone as="h2" lead="처음부터 끝까지, " accent="함께" /></div>
-            </div>
-            <ol className="mx-auto mt-7 grid max-w-5xl gap-3 md:grid-cols-3 md:gap-5">
-              {PHILOSOPHY.map((item, index) => <li key={item.title} className="flex gap-4 rounded-2xl border border-line bg-white p-5 md:block md:p-6">
-                <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-surface text-sm font-bold text-primary">0{index + 1}</span>
-                <div className="min-w-0 md:mt-4">
-                  <h3 className="text-base font-semibold text-ink md:text-lg">{item.title}</h3>
-                  <p className="mt-2 text-base leading-7 text-muted">{item.body}</p>
-                </div>
-              </li>)}
-            </ol>
-            <div className="mt-5 text-center"><Link href="/about" className="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4">일산한의원 소개 →</Link></div>
-          </SectionReveal>
+      <section id="philosophy" className="scroll-mt-28 bg-surface">
+        <div id="visit-process" className={styles.story}>
+          <Image src="/images/skin/analysis-hand.webp" alt="피부 사진을 화면에 띄워 설명하는 예시" width={768} height={512} sizes="(max-width: 767px) 92vw, 578px" />
+          <div>
+            <h2>“여기도 다 빼야 하나요?”</h2>
+            <p>거울을 볼 때마다 신경 쓰이는 한두 곳만 골라서 치료하셔도 됩니다.</p>
+            <p>피부 사진을 같이 보면서 어떤 부위를 치료할지 정합니다. 당일 비용과 시술 후 며칠 동안 어떻게 관리할지도 미리 말씀드려요.</p>
+            <Link href="/skin/spot">점·편평사마귀 진료 →</Link>
+            <Link href="/skin/pigmentation">색소·홍조 진료 →</Link>
+          </div>
         </div>
       </section>
-
-      {/* ── Differentiation ── */}
-      <section id="care-approach" className="scroll-mt-24 bg-[var(--surface)]">
-        <div className="section-padding !py-10 md:!py-16">
+      <section id="care-approach" className="scroll-mt-28">
+        <div className={styles.story}>
+          <div>
+            <h2>손으로 움직임을 개선합니다</h2>
+            <p>주차할 때 고개가 잘 돌아가지 않나요? 침과 물리치료를 받고 통증은 줄었는데도 고개를 돌리기 어렵다면, 원장님이 목을 어느 쪽으로 얼마나 돌릴 수 있는지 직접 확인합니다.</p>
+            <p>추나치료가 필요하면 관절을 손으로 부드럽게 움직여 드립니다. 치료가 끝나면 처음 불편했던 동작을 다시 해 봅니다.</p>
+            <Link href="/pain/chuna">추나치료 →</Link>
+            <Link href="/pain/pharmacopuncture">초음파 유도하 약침 →</Link>
+          </div>
+          <Image src="/images/clinic/chuna-home.webp" width={768} height={512} sizes="(max-width: 767px) 92vw, 530px" alt="한의사가 옆으로 누운 환자를 지지하며 추나치료를 하는 모습" />
+        </div>
+        <div className="section-padding !pt-0 !pb-14">
           <SectionReveal>
-            <div className="mx-auto max-w-3xl text-center">
-              <SectionBadge icon={<Stethoscope size={15} />} label="진료 방식" />
-              <div className="mt-4">
-                <TwoTone as="h2" lead="눈으로 확인하는 " accent="진료" />
-              </div>
-            </div>
-
-            <div className="mx-auto mt-7 grid max-w-5xl gap-4 md:grid-cols-3">
-              {WHY_CARDS.map((card) => (
-                <div key={card.href} className="card grid grid-cols-[30%_1fr] overflow-hidden md:block">
-                  <div className="[&>figure]:h-full [&>figure]:rounded-none [&>figure]:border-0 [&_img]:h-full [&_img]:object-cover md:[&_img]:h-auto"><ClinicPhoto photo={card.photo} caption={false} thumbnail /></div>
-                  <div className="min-w-0 p-4 md:p-6">
-                    <h3 className="text-base font-semibold text-ink md:text-lg">{card.heading}</h3>
-                    <p className="mt-2 text-base leading-7 text-muted">{card.body}</p>
-                    <Link href={card.href} className="mt-2 inline-flex min-h-11 items-center text-sm font-medium text-primary underline underline-offset-4">{card.linkLabel} →</Link>
-                  </div>
-                </div>
-              ))}
-            </div>
+            <div className="flex flex-wrap justify-center gap-6 text-primary font-semibold"><Link href="/doctor">의료진 소개 →</Link><Link href="/about">일산한의원 소개 →</Link></div>
             <div className="mx-auto mt-10 max-w-5xl border-t border-line pt-8">
-              <h3 className="text-center text-lg font-semibold text-ink">일산한의원이 쌓아온 진료 경험</h3>
+              <h3 className="text-center text-lg font-semibold text-ink">개원 이후 진료 현황</h3>
               <dl className="mt-5 grid grid-cols-3 gap-3 text-center">
                 {TRUST_STATS.map(stat => <div key={stat.label}>
                   <dt className="text-xs leading-relaxed text-muted sm:text-sm">{stat.label}</dt>
@@ -196,6 +162,8 @@ export default async function Home() {
         </div>
       </section>
 
+      <VerifyClinicSection />
+
       {/* ── FAQ ── */}
       <section id="first-visit" className="scroll-mt-24 bg-[var(--surface)]">
         <div className="section-padding !py-10 md:!py-16">
@@ -203,7 +171,7 @@ export default async function Home() {
           <div className="mx-auto max-w-3xl text-center">
             <SectionBadge icon={<HelpCircle size={15} />} label="처음 방문하시는 분께" />
             <div className="mt-4">
-              <TwoTone as="h2" lead="시간과 비용, " accent="미리 확인하세요" />
+              <TwoTone as="h2" lead="첫 진료는 " accent="얼마나 걸리나요?" />
             </div>
             <Link href="/pricing" className="mt-5 inline-block font-semibold text-primary underline underline-offset-4">진료비·소요 시간 보기 →</Link>
           </div>
@@ -239,7 +207,7 @@ export default async function Home() {
           <SectionReveal>
             <div className="mx-auto max-w-3xl text-center">
               <SectionBadge icon={<HelpCircle size={15} />} label="증상별 질문과 답" />
-              <div className="mt-4"><TwoTone as="h2" lead="궁금한 점, " accent="짧게 살펴보세요" /></div>
+              <div className="mt-4"><TwoTone as="h2" lead="진료실에서 " accent="자주 듣는 질문" /></div>
             </div>
             <div className="mt-7 rounded-2xl bg-surface p-5"><h3 className="mb-3 text-lg font-semibold text-ink">아픈 부위로 찾기</h3><PainBodyLinks /></div>
             <div className="mt-5 grid gap-3 md:grid-cols-2">
@@ -272,10 +240,10 @@ export default async function Home() {
                 href={`https://www.youtube.com/watch?v=${v.id}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="card group grid grid-cols-[35%_1fr] items-center overflow-hidden sm:block"
+                className="group flex items-center gap-4 border-y border-line py-4"
               >
-                <div className="relative aspect-video">
-                  <VideoPoster id={v.id} />
+                <div className="rounded-full bg-primary p-3 text-white">
+                  <PlayerPlay size={20} />
                 </div>
                 <div className="p-5">
                   <h3 className="text-base font-semibold leading-relaxed text-ink group-hover:text-primary">

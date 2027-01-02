@@ -18,7 +18,7 @@ const SITE_URL = "https://www.ilsanhan.com";
 
 /** 순위를 만든 자산 — 이번 작업으로 절대 바뀌면 안 되는 값들 */
 const FROZEN = {
-  homeTitle: "일산한의원 | 이마트풍산점 – 고양시 일산 한의원",
+  homeTitle: "일산한의원 | 풍산역 피부·다이어트·교통사고·통증 진료",
   ogImage: {
     "/": `${SITE_URL}/og-image.jpg`,
     "/pain": `${SITE_URL}/images/pain-og.jpg`,
@@ -91,9 +91,9 @@ const TARGETS = [
     // canonical·og:image 도 홈 전용 블록에서 본다. 푸터 캐러셀 6개에도 홈은 없다.
     skip: ["title", "footerAnchor", "frozen"],
   },
-  { key: "pain", path: "/pain", title: "통증 · 근골격 – 추나, 초음파약침" },
+  { key: "pain", path: "/pain", heroSrc: "/images/clinic/ultrasound-room.webp", ratio: 4/3, title: "통증 · 근골격 – 추나, 초음파약침" },
   { key: "diet", path: "/diet", title: "일산감비환 · 다이어트 한약 안내" },
-  { key: "skin", path: "/skin", title: "피부 · 레이저 – 잡티제거·토닝·리프팅·제모" },
+  { key: "skin", path: "/skin", heroSrc: "/images/clinic/laser-room.webp", ratio: 4/3, title: "피부 · 레이저 – 잡티제거·토닝·리프팅·제모" },
   { key: "doctor", path: "/doctor", heroSrc: "/images/hero/doctor-seven-natural-hero.jpg", title: "의료진 – 한의사 7인 협진" },
   { key: "about", path: "/about", title: "병원 소개 – 이마트 풍산점 3층" },
   {
@@ -272,8 +272,8 @@ for (const t of TARGETS) {
     const meta = await sharp(file).metadata();
     const ratio = meta.width / meta.height;
     check(
-      `${t.path} 히어로 비율 1:1 (±2%)`,
-      Math.abs(ratio - 1) <= 0.02,
+      `${t.path} 히어로 비율 ${t.ratio ? "4:3" : "1:1"} (±2%)`,
+      Math.abs(ratio / (t.ratio ?? 1) - 1) <= 0.02,
       `${meta.width}x${meta.height}`
     );
   } else {

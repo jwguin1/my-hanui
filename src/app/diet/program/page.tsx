@@ -14,14 +14,13 @@ import ConsultationActions from "@/components/ConsultationActions";
 import type { Metadata } from "next";
 import Link from "next/link";
 import SectionReveal from "@/components/SectionReveal";
-import PageHeader from "@/components/ui/PageHeader";
+import VisitOpening from "@/components/VisitOpening";
 import SectionBadge from "@/components/ui/SectionBadge";
 import TwoTone from "@/components/ui/TwoTone";
 import StatCard from "@/components/ui/StatCard";
 import PillButton from "@/components/ui/PillButton";
 import DefinitionCard from "@/components/ui/DefinitionCard";
 import {
-  Activity,
   AlertTriangle,
   HelpCircle,
 } from "@/components/ui/icons";
@@ -68,26 +67,22 @@ export default function DietProgramPage() {
   return (
     <>
       <JsonLd graph={graph} />
-      <PageHeader
-        badge="일산한의원 · 감비환 상담"
-        icon={<Activity size={15} />}
-        lead="일산감비환"
-        subtitle="다이어트"
-        description="내 몸에 맞는지, 얼마나 먹어야 하는지부터 상담하세요. 일산한의원은 식사·수면·건강 상태를 살펴 일산감비환을 처방하고, 복용 중 변화와 감량 이후의 유지 계획까지 함께 봅니다."
-      />
+      <VisitOpening type="diet">
+        <p>저녁만 되면 식욕이 늘거나 식사량을 줄여도 체중이 그대로인가요? 평소 식사 시간과 잠드는 시간, 드시는 약을 알려주세요. 원장님이 감비환을 드셔도 될지 진찰하고 복용량을 정해 드립니다.</p>
+      </VisitOpening>
 
       <DietVisitNotice />
       <SectionJumpNav label="일산감비환 안내 목차" items={[["prices", "가격·복용 기간"], ["diet-visit", "상담·처방 과정"], ["diet-faq", "복용 전 궁금한 점"], ["patient-faq", "감량 중 궁금한 점"], ["diet-safety", "복용 중 확인"]]} />
 
       <section id="prices" className="scroll-mt-24 mx-auto max-w-4xl px-6 py-10">
         <h2 className="font-serif text-2xl font-semibold text-ink">첫 상담과 일산감비환 비용</h2>
-        <p className="mt-4 text-base leading-relaxed text-muted">첫 상담은 약 {DIET_PRICES.consultationMinutes}분입니다. 체중 변화, 식사·수면 패턴과 복용 중인 약을 확인하고 처방을 상담합니다. 접수나 추가 검사 시간은 별도입니다.</p>
+        <p className="mt-4 text-base leading-relaxed text-muted">처음 오시면 원장님과 약 {DIET_PRICES.consultationMinutes}분 동안 상담합니다. 접수나 검사가 필요한 경우에는 시간이 더 걸립니다.</p>
         <div className="mt-6"><PriceTable caption="일산감비환 · 1상자 100포" rows={[{ name: "노랑", price: won(DIET_PRICES.yellow) }, { name: "핑크", price: won(DIET_PRICES.pink) }]} /></div>
         <p className="mt-4 text-base leading-relaxed text-muted">1상자 100포는 하루 1포 기준 100일, 하루 2포 기준 50일 분량입니다. 복용량은 진료 후 정합니다.</p>
         <Link href="/diet/다이어트한약-기간과-비용" className="mt-4 inline-block text-primary underline underline-offset-4">복용 기간과 비용 자세히 보기 →</Link>
       </section>
 
-      <PatientJourney id="diet-visit" title="첫 상담부터 복용 후 관리까지" intro="체중만 보고 같은 양을 처방하지 않습니다. 현재 건강 상태와 생활 패턴을 듣고, 몸의 반응을 보며 복용 계획을 조정합니다." steps={DIET_JOURNEY} />
+      <PatientJourney id="diet-visit" title="첫 상담부터 복용 후 관리까지" intro="언제 가장 배가 고픈지, 식사 시간이 일정한지 여쭤봅니다. 복용 후에는 식욕과 수면에 어떤 변화가 있었는지 알려주세요." steps={DIET_JOURNEY} />
 
       {/* ── 정의 + 지표 ── */}
       <section className="bg-[var(--bg)]">
@@ -97,10 +92,10 @@ export default function DietProgramPage() {
             <div className="mx-auto mb-10 flex max-w-3xl flex-col gap-4 rounded-2xl border border-line bg-surface px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
               <div className="min-w-0">
                 <p className="text-[15px] font-medium text-ink">
-                  일산감비환 상담 신청
+                  일산감비환 성분과 복용법
                 </p>
                 <p className="mt-1 text-[13px] leading-relaxed text-muted">
-                  성분과 자세한 복용 안내는 전용 페이지에서 확인하실 수 있습니다
+                  노랑과 핑크의 차이, 처음 드시는 방법을 자세히 적어 두었습니다.
                 </p>
               </div>
               <PillButton
@@ -119,7 +114,7 @@ export default function DietProgramPage() {
               />
 
               <div className="mt-8 text-center text-[15px] leading-relaxed text-muted">
-                <p>감량하는 동안의 식사와 수면, 복용 후 몸의 반응을 함께 살핍니다.</p>
+                <p>다음 진료 때는 하루에 몇 포를 언제 드셨는지 말씀해 주세요.</p>
               </div>
             </div>
 
@@ -172,7 +167,7 @@ export default function DietProgramPage() {
 
             <div className="mx-auto mt-10 max-w-3xl">
               <DefinitionCard
-                title="복용 중 확인해주세요"
+                title="진료 전에 알려주실 내용"
                 body="복용 중 가슴 두근거림, 불면, 손 떨림, 심한 갈증이 있으면 즉시 알려주세요. 용량을 조절하거나 처방을 변경합니다. 고혈압, 심장질환, 갑상선 질환이 있으시거나 복용 중인 약이 있으면 진료 시 반드시 말씀해주세요."
               />
             </div>
@@ -189,7 +184,7 @@ export default function DietProgramPage() {
           <SectionReveal>
             <div className="mx-auto max-w-3xl text-center">
               <h2 className="text-[22px] font-semibold text-ink">
-                일산감비환 상담 신청
+                일산감비환 성분과 복용법
               </h2>
               <p className="mt-3 text-[15px] text-muted">
                 복용 중인 약과 식사·수면에서 불편한 점을 남겨주세요. 의료진이 상담해 드립니다.

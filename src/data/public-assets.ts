@@ -2324,17 +2324,33 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
     "width": 1280,
     "height": 853
   },
+  "/images/clinic/laser-room.webp": {
+    "width": 1280,
+    "height": 960
+  },
   "/images/clinic/reception.webp": {
     "width": 1280,
     "height": 853
+  },
+  "/images/clinic/therapy-hall.webp": {
+    "width": 1280,
+    "height": 960
   },
   "/images/clinic/treatment-room.webp": {
     "width": 1280,
     "height": 853
   },
+  "/images/clinic/ultrasound-room.webp": {
+    "width": 1280,
+    "height": 960
+  },
   "/images/clinic/ultrasound.webp": {
     "width": 1280,
     "height": 853
+  },
+  "/images/clinic/visit-entrance.webp": {
+    "width": 1280,
+    "height": 846
   },
   "/images/devices/element-tl.webp": {
     "width": 720,
@@ -3463,6 +3479,10 @@ export const publicAssets: Record<string, {width:number;height:number}|null> = {
   "/images/skin-og.jpg": {
     "width": 1200,
     "height": 630
+  },
+  "/images/skin/analysis-hand.webp": {
+    "width": 1536,
+    "height": 1024
   },
   "/images/skin/consultation.webp": {
     "width": 1200,

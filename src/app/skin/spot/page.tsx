@@ -207,12 +207,12 @@ export default function SkinSpotPage() {
         </div>
       </section>
 
-      <PatientJourney id="skin-visit" title="제거 전 진찰부터 회복 확인까지" intro="처음 받는 시술이라면 통증과 자국, 다시 올라오는 병변이 걱정될 수 있습니다. 시술 전 설명부터 이후 관리까지 순서대로 안내합니다." steps={SKIN_JOURNEY} />
+      <PatientJourney id="skin-visit" title="제거 전 진찰부터 회복 확인까지" intro="마취는 어떻게 하는지, 언제부터 세안할 수 있는지, 자국이 남으면 어떻게 관리할지 차례로 설명해 드립니다." steps={SKIN_JOURNEY} />
 
-      <section aria-label="잡티제거 상담과 시술 모습" className="section-padding !py-8">
+      <section aria-label="잡티제거 상담과 시술 공간" className="section-padding !py-8">
         <div className="grid gap-6 sm:grid-cols-2">
-          <figure className="overflow-hidden rounded-2xl border border-line bg-card"><Image src="/images/skin/consultation.webp" width={1200} height={800} sizes="(max-width: 640px) 100vw, 520px" alt="피부 분석 화면을 보며 환자에게 피부 상태와 치료 방향을 설명하는 모습" className="aspect-[3/2] w-full object-cover" /><figcaption className="p-5"><h3 className="text-lg font-bold">01 · 피부를 살피고 설명합니다</h3><p className="mt-2 text-base leading-relaxed text-muted">병변과 피부 상태를 확인하고, 제거할 범위와 시술 방법을 함께 정합니다.</p></figcaption></figure>
-          <figure className="overflow-hidden rounded-2xl border border-line bg-card"><Image src="/images/skin/procedure.webp" width={1200} height={716} sizes="(max-width: 640px) 100vw, 520px" alt="보호안경을 착용한 환자에게 의료진이 얼굴 레이저 시술을 진행하는 모습" className="aspect-[3/2] w-full object-cover" /><figcaption className="p-5"><h3 className="text-lg font-bold">02 · 필요한 부위를 시술합니다</h3><p className="mt-2 text-base leading-relaxed text-muted">눈을 보호하고 피부 반응을 확인하며 진행합니다. 시술 후 관리 방법까지 안내합니다.</p></figcaption></figure>
+          <figure className="overflow-hidden rounded-2xl border border-line bg-card"><Image src="/images/skin/analysis-hand.webp" width={1536} height={1024} sizes="(max-width: 640px) 100vw, 520px" alt="피부 사진에서 치료 부위를 짚어 설명하는 예시" className="aspect-[3/2] w-full object-cover" /><figcaption className="p-5"><h3 className="text-lg font-bold">01 · 어느 부위까지 뺄까요?</h3><p className="mt-2 text-base leading-relaxed text-muted">화면에서 신경 쓰이는 곳을 짚어 주세요. 원장님이 제거할 부위와 비용을 먼저 말씀드립니다.</p></figcaption></figure>
+          <figure className="overflow-hidden rounded-2xl border border-line bg-card"><Image src="/images/clinic/laser-room.webp" width={1280} height={960} sizes="(max-width: 640px) 100vw, 520px" alt="일산한의원 피부 진료실의 레이저 장비와 시술대" className="aspect-[3/2] w-full object-cover" /><figcaption className="p-5"><h3 className="text-lg font-bold">02 · 진찰한 원장님이 시술합니다</h3><p className="mt-2 text-base leading-relaxed text-muted">눈을 보호한 뒤 시술합니다. 집에 돌아가서 언제 세안하고 어떻게 관리할지도 알려드려요.</p></figcaption></figure>
         </div>
       </section>
       <section id="retouch" className="section-padding scroll-mt-28 !py-10">

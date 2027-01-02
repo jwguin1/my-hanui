@@ -1,3 +1,5 @@
+import VisitOpening from "./VisitOpening";
+import { PainLinks } from "./Hero";
 import Link from "next/link";
 import ConsultationActions from "@/components/ConsultationActions";
 import { type LocalBlogPost, getAllPosts } from "@/lib/blog-local";
@@ -14,9 +16,14 @@ const green = "font-semibold text-[#155449] underline underline-offset-4";
 const regionLink = (name: string) => "/pain#" + PAIN_GROUP_IDS[name];
 
 export function PainTopics() {
-  return <section id="symptom-finder" className="mx-auto max-w-3xl scroll-mt-28 px-5 pt-7 md:pt-10">
+  return <>
+    <VisitOpening type="pain">
+      <p>네. 담이 결리거나 허리를 삐끗했다면 침과 물리치료로 시작할 수 있습니다. 고개를 돌리거나 허리를 숙일 때 여전히 불편하다면 원장님이 다시 진찰하고 추나나 약침이 필요한지 설명해 드립니다.</p>
+    </VisitOpening>
+    <div className="mx-auto max-w-3xl px-5"><PainLinks /></div>
+    <section id="symptom-finder" className="mx-auto max-w-3xl scroll-mt-28 px-5 pt-7 md:pt-10">
     <p className="font-semibold text-[#32655b]">일산한의원 · 통증 Q&amp;A</p>
-    <h1 className="mt-2 text-[28px] font-bold leading-tight text-ink sm:text-4xl">어디가 불편하세요?</h1>
+    <h2 className="mt-2 text-[28px] font-bold leading-tight text-ink sm:text-4xl">어디가 불편하세요?</h2>
     <nav aria-label="부위별 질문" className="mt-5 grid grid-cols-4 gap-1.5 rounded-2xl bg-[#eaf3ee] p-1.5">
       {groups.map(name => <a key={name} href={regionLink(name)} className="flex min-h-12 items-center justify-center rounded-xl bg-white px-1 text-center text-[clamp(14px,3.7vw,17px)] font-semibold leading-5 text-[#155449] hover:bg-[#155449] hover:text-white">
         {name.split("·")[0]}
@@ -30,11 +37,9 @@ export function PainTopics() {
       <a href="#sleepcare" className={green+" py-2"}>수면과 통증</a>
       <a href="#treatment" className={green+" py-2"}>검사와 치료</a>
       <a href="#accident" className={green+" py-2"}>교통사고</a>
-      <Link href="/pain/chuna" className={green+" py-2"}>추나치료</Link>
-      <Link href="/pain/pharmacopuncture" className={green+" py-2"}>초음파 유도하 약침치료</Link>
       <a href="#pain-visit" className={green+" py-2"}>검사와 진료비</a>
     </div>
-  </section>;
+  </section></>;
 }
 
 export const painConsultation = "문자로 안내받은 다음 진료일에 달라진 점이나 여전히 불편한 점을 말씀해 주세요. 그전에 궁금한 점은 카카오톡으로 남겨 주세요. 진료시간에 담당 원장님과 상담하실 수 있도록 연결해 드릴게요.";

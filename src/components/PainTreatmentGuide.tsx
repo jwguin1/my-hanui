@@ -64,7 +64,7 @@ export default function PainTreatmentGuide({ guide: g }: { guide: TreatmentGuide
       </section>
       <div className="mx-auto max-w-3xl space-y-12 px-5 py-12 sm:px-8 sm:py-16">
         <section id="care" className="scroll-mt-28">
-          <h2 className={heading}>진료실에서 이렇게 살펴봅니다</h2>
+          <h2 className={heading}>{g.name} 과정</h2>
           <ol className="mt-6 space-y-6">
             {g.steps.map(([title, body], i) => <li key={title} className="flex gap-4">
               <span className="font-serif text-2xl font-semibold text-primary" aria-hidden="true">0{i+1}</span>
